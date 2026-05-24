@@ -1,0 +1,231 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic "Gudang PH" [ref=e4]:
+      - img "Logo Website" [ref=e6]
+    - navigation "Navigasi utama" [ref=e7]:
+      - paragraph [ref=e8]: Utama
+      - link "Dasbor" [ref=e9] [cursor=pointer]:
+        - /url: http://localhost:8000/dasbor
+        - img [ref=e11]
+        - generic [ref=e16]: Dasbor
+      - paragraph [ref=e17]: Inventaris
+      - link "Kategori" [ref=e18] [cursor=pointer]:
+        - /url: http://localhost:8000/kategori
+        - img [ref=e20]
+        - generic [ref=e22]: Kategori
+      - link "Barang" [ref=e23] [cursor=pointer]:
+        - /url: http://localhost:8000/barang
+        - img [ref=e25]
+        - generic [ref=e28]: Barang
+      - link "Barang Masuk" [ref=e29] [cursor=pointer]:
+        - /url: http://localhost:8000/barang-masuk
+        - img [ref=e31]
+        - generic [ref=e34]: Barang Masuk
+      - link "Barang Keluar" [ref=e35] [cursor=pointer]:
+        - /url: http://localhost:8000/barang-keluar
+        - img [ref=e37]
+        - generic [ref=e40]: Barang Keluar
+      - link "Stok Opname" [ref=e41] [cursor=pointer]:
+        - /url: http://localhost:8000/stok-opname
+        - img [ref=e43]
+        - generic [ref=e47]: Stok Opname
+      - link "Permintaan Keluar" [ref=e48] [cursor=pointer]:
+        - /url: http://localhost:8000/barang-keluar/permintaan
+        - img [ref=e50]
+        - generic [ref=e53]: Permintaan Keluar
+      - paragraph [ref=e54]: Laporan
+      - link "Log Tambah" [ref=e55] [cursor=pointer]:
+        - /url: http://localhost:8000/log-tambah
+        - img [ref=e57]
+        - generic [ref=e60]: Log Tambah
+      - link "Log Edit" [ref=e61] [cursor=pointer]:
+        - /url: http://localhost:8000/log-edit
+        - img [ref=e63]
+        - generic [ref=e66]: Log Edit
+      - link "Log Hapus" [ref=e67] [cursor=pointer]:
+        - /url: http://localhost:8000/log-hapus
+        - img [ref=e69]
+        - generic [ref=e72]: Log Hapus
+      - paragraph [ref=e73]: ADMIN
+      - link "Akun" [ref=e74] [cursor=pointer]:
+        - /url: http://localhost:8000/akun
+        - img [ref=e76]
+        - generic [ref=e79]: Akun
+      - link "Log Reset Akun" [ref=e80] [cursor=pointer]:
+        - /url: http://localhost:8000/akun/log-reset
+        - img [ref=e82]
+        - generic [ref=e85]: Log Reset Akun
+      - link "Log Hapus Akun" [ref=e86] [cursor=pointer]:
+        - /url: http://localhost:8000/akun/log-hapus
+        - img [ref=e88]
+        - generic [ref=e91]: Log Hapus Akun
+  - generic [ref=e92]:
+    - banner [ref=e93]:
+      - generic [ref=e94]:
+        - heading "Kategori" [level=1] [ref=e97]
+        - generic [ref=e98]:
+          - button "AI Chat" [ref=e99] [cursor=pointer]:
+            - img [ref=e100]
+            - text: AI Chat
+          - button "admin Admin" [ref=e103] [cursor=pointer]:
+            - generic [ref=e104]:
+              - generic [ref=e105]: admin
+              - generic [ref=e106]: Admin
+            - img [ref=e107]
+    - main [ref=e109]:
+      - generic [ref=e111]:
+        - generic [ref=e112]:
+          - heading "Manajemen Kategori" [level=2] [ref=e114]
+          - generic [ref=e115]:
+            - link "Export DOCX" [ref=e116] [cursor=pointer]:
+              - /url: http://localhost:8000/kategori/export/docx
+            - link "Export PDF" [ref=e117] [cursor=pointer]:
+              - /url: http://localhost:8000/kategori/export/pdf
+            - link "Tambah Kategori" [ref=e118] [cursor=pointer]:
+              - /url: http://localhost:8000/kategori/tambah
+        - generic [ref=e120]:
+          - generic [ref=e122]:
+            - generic [ref=e123]: Cari kategori
+            - generic [ref=e124]:
+              - img
+              - textbox "Cari kategori Cari kategori dengan suara" [ref=e125]:
+                - /placeholder: Cari kategori...
+              - button "Cari kategori dengan suara" [ref=e126] [cursor=pointer]:
+                - img [ref=e127]
+          - generic [ref=e130]:
+            - generic [ref=e131]:
+              - generic [ref=e132]: Stok Min
+              - spinbutton "Stok Min" [ref=e133]
+            - generic [ref=e134]:
+              - generic [ref=e135]: Stok Max
+              - spinbutton "Stok Max" [ref=e136]
+          - generic [ref=e137]:
+            - generic [ref=e138]:
+              - generic [ref=e139]: Mulai
+              - textbox "Mulai" [ref=e140]
+            - generic [ref=e141]:
+              - generic [ref=e142]: Selesai
+              - textbox "Selesai" [ref=e143]
+          - generic [ref=e144]:
+            - generic [ref=e145]:
+              - generic [ref=e146]:
+                - generic [ref=e147]: Urutkan Berdasarkan
+                - combobox [ref=e148]:
+                  - option "Terbaru" [selected]
+                  - option "Jumlah Barang"
+                  - option "Nama Kategori"
+              - generic [ref=e150]:
+                - button "↑ Naik" [ref=e151] [cursor=pointer]
+                - button "↓ Turun" [ref=e152] [cursor=pointer]
+            - link "Reset" [ref=e154] [cursor=pointer]:
+              - /url: http://localhost:8000/kategori
+        - table [ref=e156]:
+          - rowgroup [ref=e157]:
+            - row "No Tanggal Nama Kategori Jumlah Barang Aksi" [ref=e158]:
+              - columnheader "No" [ref=e159]
+              - columnheader "Tanggal" [ref=e160]
+              - columnheader "Nama Kategori" [ref=e161]
+              - columnheader "Jumlah Barang" [ref=e162]
+              - columnheader "Aksi" [ref=e163]
+          - rowgroup [ref=e164]:
+            - row "1 30/04/2026 11:37 test123 1 Detail" [ref=e165]:
+              - cell "1" [ref=e166]
+              - cell "30/04/2026 11:37" [ref=e167]
+              - cell "test123" [ref=e168]
+              - cell "1" [ref=e169]
+              - cell "Detail" [ref=e170]:
+                - link "Detail" [ref=e172] [cursor=pointer]:
+                  - /url: http://localhost:8000/kategori/detail/16
+            - row "2 30/04/2026 11:30 test 0 Detail" [ref=e173]:
+              - cell "2" [ref=e174]
+              - cell "30/04/2026 11:30" [ref=e175]
+              - cell "test" [ref=e176]
+              - cell "0" [ref=e177]
+              - cell "Detail" [ref=e178]:
+                - link "Detail" [ref=e180] [cursor=pointer]:
+                  - /url: http://localhost:8000/kategori/detail/15
+            - row "3 30/04/2026 10:19 lab kom 1 1 Detail" [ref=e181]:
+              - cell "3" [ref=e182]
+              - cell "30/04/2026 10:19" [ref=e183]
+              - cell "lab kom 1" [ref=e184]
+              - cell "1" [ref=e185]
+              - cell "Detail" [ref=e186]:
+                - link "Detail" [ref=e188] [cursor=pointer]:
+                  - /url: http://localhost:8000/kategori/detail/14
+            - row "4 30/04/2026 10:17 RPL XI 0 Detail" [ref=e189]:
+              - cell "4" [ref=e190]
+              - cell "30/04/2026 10:17" [ref=e191]
+              - cell "RPL XI" [ref=e192]
+              - cell "0" [ref=e193]
+              - cell "Detail" [ref=e194]:
+                - link "Detail" [ref=e196] [cursor=pointer]:
+                  - /url: http://localhost:8000/kategori/detail/13
+            - row "5 11/01/2025 09:03 Administrasi Area 8 8 Detail" [ref=e197]:
+              - cell "5" [ref=e198]
+              - cell "11/01/2025 09:03" [ref=e199]
+              - cell "Administrasi Area 8" [ref=e200]
+              - cell "8" [ref=e201]
+              - cell "Detail" [ref=e202]:
+                - link "Detail" [ref=e204] [cursor=pointer]:
+                  - /url: http://localhost:8000/kategori/detail/8
+            - row "6 09/01/2025 08:45 Perpustakaan Area 6 9 Detail" [ref=e205]:
+              - cell "6" [ref=e206]
+              - cell "09/01/2025 08:45" [ref=e207]
+              - cell "Perpustakaan Area 6" [ref=e208]
+              - cell "9" [ref=e209]
+              - cell "Detail" [ref=e210]:
+                - link "Detail" [ref=e212] [cursor=pointer]:
+                  - /url: http://localhost:8000/kategori/detail/6
+            - row "7 07/01/2025 08:27 Kebersihan Area 4 9 Detail" [ref=e213]:
+              - cell "7" [ref=e214]
+              - cell "07/01/2025 08:27" [ref=e215]
+              - cell "Kebersihan Area 4" [ref=e216]
+              - cell "9" [ref=e217]
+              - cell "Detail" [ref=e218]:
+                - link "Detail" [ref=e220] [cursor=pointer]:
+                  - /url: http://localhost:8000/kategori/detail/4
+            - row "8 06/01/2025 08:18 Elektronik Area 3 8 Detail" [ref=e221]:
+              - cell "8" [ref=e222]
+              - cell "06/01/2025 08:18" [ref=e223]
+              - cell "Elektronik Area 3" [ref=e224]
+              - cell "8" [ref=e225]
+              - cell "Detail" [ref=e226]:
+                - link "Detail" [ref=e228] [cursor=pointer]:
+                  - /url: http://localhost:8000/kategori/detail/3
+            - row "9 04/01/2025 08:00 ATK Area 1 9 Detail" [ref=e229]:
+              - cell "9" [ref=e230]
+              - cell "04/01/2025 08:00" [ref=e231]
+              - cell "ATK Area 1" [ref=e232]
+              - cell "9" [ref=e233]
+              - cell "Detail" [ref=e234]:
+                - link "Detail" [ref=e236] [cursor=pointer]:
+                  - /url: http://localhost:8000/kategori/detail/1
+            - row "10 03/01/2025 09:30 Pramuka 8 Detail" [ref=e237]:
+              - cell "10" [ref=e238]
+              - cell "03/01/2025 09:30" [ref=e239]
+              - cell "Pramuka" [ref=e240]
+              - cell "8" [ref=e241]
+              - cell "Detail" [ref=e242]:
+                - link "Detail" [ref=e244] [cursor=pointer]:
+                  - /url: http://localhost:8000/kategori/detail/11
+            - row "11 03/01/2025 09:21 Seni Budaya 9 Detail" [ref=e245]:
+              - cell "11" [ref=e246]
+              - cell "03/01/2025 09:21" [ref=e247]
+              - cell "Seni Budaya" [ref=e248]
+              - cell "9" [ref=e249]
+              - cell "Detail" [ref=e250]:
+                - link "Detail" [ref=e252] [cursor=pointer]:
+                  - /url: http://localhost:8000/kategori/detail/10
+            - row "12 03/01/2025 09:12 Laboratorium 9 Detail" [ref=e253]:
+              - cell "12" [ref=e254]
+              - cell "03/01/2025 09:12" [ref=e255]
+              - cell "Laboratorium" [ref=e256]
+              - cell "9" [ref=e257]
+              - cell "Detail" [ref=e258]:
+                - link "Detail" [ref=e260] [cursor=pointer]:
+                  - /url: http://localhost:8000/kategori/detail/9
+        - generic [ref=e262]:
+          - button "Sebelumnya" [disabled] [ref=e263]
+          - spinbutton "Jumlah baris per halaman" [ref=e264]: "0"
+          - generic [ref=e265]: 1 / 1
+          - button "Berikutnya" [disabled] [ref=e266]

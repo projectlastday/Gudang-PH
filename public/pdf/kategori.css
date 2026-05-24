@@ -1,0 +1,8 @@
+body { font-family: DejaVu Sans, sans-serif; color: #1e293b; font-size: 12px; }
+h1 { font-size: 20px; margin-bottom: 4px; }
+p { margin: 0 0 6px; }
+.meta { margin-bottom: 16px; color: #475569; }
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { border: 1px solid #cbd5e1; padding: 8px; text-align: left; }
+th { background: #1e293b; color: #fff; }
+.filters { margin-top: 10px; padding: 10px; background: #f8fafc; border: 1px solid #e2e8f0; }

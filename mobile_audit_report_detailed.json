@@ -1,0 +1,290 @@
+[
+  {
+    "page": "Dasbor",
+    "viewport": "iPhone 13",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Kategori",
+    "viewport": "iPhone 13",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Barang",
+    "viewport": "iPhone 13",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Barang Masuk",
+    "viewport": "iPhone 13",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Barang Keluar",
+    "viewport": "iPhone 13",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Stok Opname",
+    "viewport": "iPhone 13",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Ruangan",
+    "viewport": "iPhone 13",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Pindah Barang",
+    "viewport": "iPhone 13",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Log Tambah",
+    "viewport": "iPhone 13",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Log Edit",
+    "viewport": "iPhone 13",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Log Hapus",
+    "viewport": "iPhone 13",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Kelola Akun",
+    "viewport": "iPhone 13",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Edit Akun (Log Modifikasi)",
+    "viewport": "iPhone 13",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Log Reset Akun",
+    "viewport": "iPhone 13",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Log Hapus Akun",
+    "viewport": "iPhone 13",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Pengaturan Sistem",
+    "viewport": "iPhone 13",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Dasbor",
+    "viewport": "iPhone SE",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Kategori",
+    "viewport": "iPhone SE",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Barang",
+    "viewport": "iPhone SE",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Barang Masuk",
+    "viewport": "iPhone SE",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Barang Keluar",
+    "viewport": "iPhone SE",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Stok Opname",
+    "viewport": "iPhone SE",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Ruangan",
+    "viewport": "iPhone SE",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Pindah Barang",
+    "viewport": "iPhone SE",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Log Tambah",
+    "viewport": "iPhone SE",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Log Edit",
+    "viewport": "iPhone SE",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Log Hapus",
+    "viewport": "iPhone SE",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Kelola Akun",
+    "viewport": "iPhone SE",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Edit Akun (Log Modifikasi)",
+    "viewport": "iPhone SE",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Log Reset Akun",
+    "viewport": "iPhone SE",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Log Hapus Akun",
+    "viewport": "iPhone SE",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Pengaturan Sistem",
+    "viewport": "iPhone SE",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Dasbor",
+    "viewport": "Pixel 5",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Kategori",
+    "viewport": "Pixel 5",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Barang",
+    "viewport": "Pixel 5",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Barang Masuk",
+    "viewport": "Pixel 5",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Barang Keluar",
+    "viewport": "Pixel 5",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Stok Opname",
+    "viewport": "Pixel 5",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Ruangan",
+    "viewport": "Pixel 5",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Pindah Barang",
+    "viewport": "Pixel 5",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Log Tambah",
+    "viewport": "Pixel 5",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Log Edit",
+    "viewport": "Pixel 5",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Log Hapus",
+    "viewport": "Pixel 5",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Kelola Akun",
+    "viewport": "Pixel 5",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Edit Akun (Log Modifikasi)",
+    "viewport": "Pixel 5",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Log Reset Akun",
+    "viewport": "Pixel 5",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Log Hapus Akun",
+    "viewport": "Pixel 5",
+    "status": "PASS",
+    "issues": []
+  },
+  {
+    "page": "Pengaturan Sistem",
+    "viewport": "Pixel 5",
+    "status": "PASS",
+    "issues": []
+  }
+]

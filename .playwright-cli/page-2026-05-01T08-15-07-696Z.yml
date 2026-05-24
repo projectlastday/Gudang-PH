@@ -1,0 +1,2699 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic "Gudang PH" [ref=e4]:
+      - img "Logo Website" [ref=e6]
+    - navigation "Navigasi utama" [ref=e7]:
+      - paragraph [ref=e8]: Utama
+      - link "Dasbor" [ref=e9] [cursor=pointer]:
+        - /url: http://localhost:8000/dasbor
+        - img [ref=e11]
+        - generic [ref=e16]: Dasbor
+      - paragraph [ref=e17]: Inventaris
+      - link "Kategori" [ref=e18] [cursor=pointer]:
+        - /url: http://localhost:8000/kategori
+        - img [ref=e20]
+        - generic [ref=e22]: Kategori
+      - link "Barang" [ref=e23] [cursor=pointer]:
+        - /url: http://localhost:8000/barang
+        - img [ref=e25]
+        - generic [ref=e28]: Barang
+      - link "Barang Masuk" [ref=e29] [cursor=pointer]:
+        - /url: http://localhost:8000/barang-masuk
+        - img [ref=e31]
+        - generic [ref=e34]: Barang Masuk
+      - link "Barang Keluar" [ref=e35] [cursor=pointer]:
+        - /url: http://localhost:8000/barang-keluar
+        - img [ref=e37]
+        - generic [ref=e40]: Barang Keluar
+      - link "Stok Opname" [ref=e41] [cursor=pointer]:
+        - /url: http://localhost:8000/stok-opname
+        - img [ref=e43]
+        - generic [ref=e47]: Stok Opname
+      - link "Permintaan Keluar" [ref=e48] [cursor=pointer]:
+        - /url: http://localhost:8000/barang-keluar/permintaan
+        - img [ref=e50]
+        - generic [ref=e53]: Permintaan Keluar
+      - paragraph [ref=e54]: Laporan
+      - link "Log Tambah" [ref=e55] [cursor=pointer]:
+        - /url: http://localhost:8000/log-tambah
+        - img [ref=e57]
+        - generic [ref=e60]: Log Tambah
+      - link "Log Edit" [ref=e61] [cursor=pointer]:
+        - /url: http://localhost:8000/log-edit
+        - img [ref=e63]
+        - generic [ref=e66]: Log Edit
+      - link "Log Hapus" [ref=e67] [cursor=pointer]:
+        - /url: http://localhost:8000/log-hapus
+        - img [ref=e69]
+        - generic [ref=e72]: Log Hapus
+      - paragraph [ref=e73]: ADMIN
+      - link "Akun" [ref=e74] [cursor=pointer]:
+        - /url: http://localhost:8000/akun
+        - img [ref=e76]
+        - generic [ref=e79]: Akun
+      - link "Log Reset Akun" [ref=e80] [cursor=pointer]:
+        - /url: http://localhost:8000/akun/log-reset
+        - img [ref=e82]
+        - generic [ref=e85]: Log Reset Akun
+      - link "Log Hapus Akun" [ref=e86] [cursor=pointer]:
+        - /url: http://localhost:8000/akun/log-hapus
+        - img [ref=e88]
+        - generic [ref=e91]: Log Hapus Akun
+  - generic [ref=e92]:
+    - banner [ref=e93]:
+      - generic [ref=e94]:
+        - heading "Barang Masuk" [level=1] [ref=e97]
+        - generic [ref=e98]:
+          - button "AI Chat" [ref=e99] [cursor=pointer]:
+            - img [ref=e100]
+            - text: AI Chat
+          - button "admin Admin" [ref=e103] [cursor=pointer]:
+            - generic [ref=e104]:
+              - generic [ref=e105]: admin
+              - generic [ref=e106]: Admin
+            - img [ref=e107]
+    - main [ref=e109]:
+      - generic [ref=e111]:
+        - generic [ref=e112]:
+          - heading "Riwayat Barang Masuk" [level=2] [ref=e114]
+          - generic [ref=e115]:
+            - link "Export DOCX" [ref=e116] [cursor=pointer]:
+              - /url: http://localhost:8000/barang-masuk/export/docx
+            - link "Export PDF" [ref=e117] [cursor=pointer]:
+              - /url: http://localhost:8000/barang-masuk/export/pdf
+            - link "Tambah Barang Masuk" [ref=e118] [cursor=pointer]:
+              - /url: http://localhost:8000/barang-masuk/tambah
+        - generic [ref=e120]:
+          - generic [ref=e121]:
+            - generic [ref=e122]:
+              - generic [ref=e123]: Cari Sumber
+              - generic [ref=e124]:
+                - img
+                - combobox "Cari Sumber Cari sumber dengan suara" [ref=e125]
+                - button "Cari sumber dengan suara" [ref=e126] [cursor=pointer]:
+                  - img [ref=e127]
+            - generic [ref=e130]:
+              - generic [ref=e131]: Kategori
+              - generic [ref=e132]:
+                - img
+                - combobox "Kategori Cari kategori dengan suara" [ref=e133]
+                - button "Cari kategori dengan suara" [ref=e134] [cursor=pointer]:
+                  - img [ref=e135]
+          - generic [ref=e138]:
+            - generic [ref=e139]:
+              - generic [ref=e140]: Dana Min
+              - spinbutton "Dana Min" [ref=e141]
+            - generic [ref=e142]:
+              - generic [ref=e143]: Dana Max
+              - spinbutton "Dana Max" [ref=e144]
+          - generic [ref=e145]:
+            - generic [ref=e146]:
+              - generic [ref=e147]: Mulai
+              - textbox "Mulai" [ref=e148]
+            - generic [ref=e149]:
+              - generic [ref=e150]: Selesai
+              - textbox "Selesai" [ref=e151]
+            - link "Reset" [ref=e154] [cursor=pointer]:
+              - /url: http://localhost:8000/barang-masuk
+        - table [ref=e156]:
+          - rowgroup [ref=e157]:
+            - row "No Tanggal Sumber Dana Aksi" [ref=e158]:
+              - columnheader "No" [ref=e159]
+              - columnheader "Tanggal" [ref=e160]
+              - columnheader "Sumber" [ref=e161]
+              - columnheader "Dana" [ref=e162]
+              - columnheader "Aksi" [ref=e163]
+          - rowgroup [ref=e164]:
+            - row "1 30/04/2026 10:21 dana bos Rp 300.000.000 Detail" [ref=e165]:
+              - cell "1" [ref=e166]
+              - cell "30/04/2026 10:21" [ref=e167]
+              - cell "dana bos" [ref=e168]
+              - cell "Rp 300.000.000" [ref=e169]
+              - cell "Detail" [ref=e170]:
+                - link "Detail" [ref=e172] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/321
+            - row "2 23/07/2025 19:00 Sehat Sentosa Rp 3.468.280 Detail" [ref=e173]:
+              - cell "2" [ref=e174]
+              - cell "23/07/2025 19:00" [ref=e175]
+              - cell "Sehat Sentosa" [ref=e176]
+              - cell "Rp 3.468.280" [ref=e177]
+              - cell "Detail" [ref=e178]:
+                - link "Detail" [ref=e180] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/320
+            - row "3 23/07/2025 13:00 Sport Center Solo Rp 2.663.087 Detail" [ref=e181]:
+              - cell "3" [ref=e182]
+              - cell "23/07/2025 13:00" [ref=e183]
+              - cell "Sport Center Solo" [ref=e184]
+              - cell "Rp 2.663.087" [ref=e185]
+              - cell "Detail" [ref=e186]:
+                - link "Detail" [ref=e188] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/319
+            - row "4 22/07/2025 22:00 Sport Center Solo Rp 3.400.534 Detail" [ref=e189]:
+              - cell "4" [ref=e190]
+              - cell "22/07/2025 22:00" [ref=e191]
+              - cell "Sport Center Solo" [ref=e192]
+              - cell "Rp 3.400.534" [ref=e193]
+              - cell "Detail" [ref=e194]:
+                - link "Detail" [ref=e196] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/318
+            - row "5 22/07/2025 15:00 Prima Office Stationery Rp 6.112.769 Detail" [ref=e197]:
+              - cell "5" [ref=e198]
+              - cell "22/07/2025 15:00" [ref=e199]
+              - cell "Prima Office Stationery" [ref=e200]
+              - cell "Rp 6.112.769" [ref=e201]
+              - cell "Detail" [ref=e202]:
+                - link "Detail" [ref=e204] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/317
+            - row "6 22/07/2025 05:00 Seni Kreatif Jaya Rp 3.807.606 Detail" [ref=e205]:
+              - cell "6" [ref=e206]
+              - cell "22/07/2025 05:00" [ref=e207]
+              - cell "Seni Kreatif Jaya" [ref=e208]
+              - cell "Rp 3.807.606" [ref=e209]
+              - cell "Detail" [ref=e210]:
+                - link "Detail" [ref=e212] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/316
+            - row "7 21/07/2025 12:00 Sentra Perpustakaan Rp 2.787.476 Detail" [ref=e213]:
+              - cell "7" [ref=e214]
+              - cell "21/07/2025 12:00" [ref=e215]
+              - cell "Sentra Perpustakaan" [ref=e216]
+              - cell "Rp 2.787.476" [ref=e217]
+              - cell "Detail" [ref=e218]:
+                - link "Detail" [ref=e220] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/315
+            - row "8 21/07/2025 03:00 CV Mitra Kantor Rp 1.683.645 Detail" [ref=e221]:
+              - cell "8" [ref=e222]
+              - cell "21/07/2025 03:00" [ref=e223]
+              - cell "CV Mitra Kantor" [ref=e224]
+              - cell "Rp 1.683.645" [ref=e225]
+              - cell "Detail" [ref=e226]:
+                - link "Detail" [ref=e228] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/314
+            - row "9 20/07/2025 15:00 Sahabat Multimedia Rp 6.353.282 Detail" [ref=e229]:
+              - cell "9" [ref=e230]
+              - cell "20/07/2025 15:00" [ref=e231]
+              - cell "Sahabat Multimedia" [ref=e232]
+              - cell "Rp 6.353.282" [ref=e233]
+              - cell "Detail" [ref=e234]:
+                - link "Detail" [ref=e236] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/313
+            - row "10 19/07/2025 18:00 Toko Buku Pelajar Rp 3.847.129 Detail" [ref=e237]:
+              - cell "10" [ref=e238]
+              - cell "19/07/2025 18:00" [ref=e239]
+              - cell "Toko Buku Pelajar" [ref=e240]
+              - cell "Rp 3.847.129" [ref=e241]
+              - cell "Detail" [ref=e242]:
+                - link "Detail" [ref=e244] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/312
+            - row "11 19/07/2025 11:00 Surya Perkakas Rp 6.151.591 Detail" [ref=e245]:
+              - cell "11" [ref=e246]
+              - cell "19/07/2025 11:00" [ref=e247]
+              - cell "Surya Perkakas" [ref=e248]
+              - cell "Rp 6.151.591" [ref=e249]
+              - cell "Detail" [ref=e250]:
+                - link "Detail" [ref=e252] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/311
+            - row "12 18/07/2025 18:00 Media Kreasi Digital Rp 3.605.835 Detail" [ref=e253]:
+              - cell "12" [ref=e254]
+              - cell "18/07/2025 18:00" [ref=e255]
+              - cell "Media Kreasi Digital" [ref=e256]
+              - cell "Rp 3.605.835" [ref=e257]
+              - cell "Detail" [ref=e258]:
+                - link "Detail" [ref=e260] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/310
+            - row "13 18/07/2025 12:00 Lab Prima Sains Rp 2.556.882 Detail" [ref=e261]:
+              - cell "13" [ref=e262]
+              - cell "18/07/2025 12:00" [ref=e263]
+              - cell "Lab Prima Sains" [ref=e264]
+              - cell "Rp 2.556.882" [ref=e265]
+              - cell "Detail" [ref=e266]:
+                - link "Detail" [ref=e268] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/309
+            - row "14 17/07/2025 22:00 PT Edukasi Nusantara Rp 2.338.391 Detail" [ref=e269]:
+              - cell "14" [ref=e270]
+              - cell "17/07/2025 22:00" [ref=e271]
+              - cell "PT Edukasi Nusantara" [ref=e272]
+              - cell "Rp 2.338.391" [ref=e273]
+              - cell "Detail" [ref=e274]:
+                - link "Detail" [ref=e276] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/308
+            - row "15 17/07/2025 00:00 Seni Kreatif Jaya Rp 2.043.139 Detail" [ref=e277]:
+              - cell "15" [ref=e278]
+              - cell "17/07/2025 00:00" [ref=e279]
+              - cell "Seni Kreatif Jaya" [ref=e280]
+              - cell "Rp 2.043.139" [ref=e281]
+              - cell "Detail" [ref=e282]:
+                - link "Detail" [ref=e284] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/307
+            - row "16 16/07/2025 06:00 Toko Sinar Ilmu Rp 4.907.583 Detail" [ref=e285]:
+              - cell "16" [ref=e286]
+              - cell "16/07/2025 06:00" [ref=e287]
+              - cell "Toko Sinar Ilmu" [ref=e288]
+              - cell "Rp 4.907.583" [ref=e289]
+              - cell "Detail" [ref=e290]:
+                - link "Detail" [ref=e292] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/306
+            - row "17 15/07/2025 23:00 Lab Prima Sains Rp 3.260.471 Detail" [ref=e293]:
+              - cell "17" [ref=e294]
+              - cell "15/07/2025 23:00" [ref=e295]
+              - cell "Lab Prima Sains" [ref=e296]
+              - cell "Rp 3.260.471" [ref=e297]
+              - cell "Detail" [ref=e298]:
+                - link "Detail" [ref=e300] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/305
+            - row "18 15/07/2025 03:00 Toko Serba Sekolah Rp 1.422.399 Detail" [ref=e301]:
+              - cell "18" [ref=e302]
+              - cell "15/07/2025 03:00" [ref=e303]
+              - cell "Toko Serba Sekolah" [ref=e304]
+              - cell "Rp 1.422.399" [ref=e305]
+              - cell "Detail" [ref=e306]:
+                - link "Detail" [ref=e308] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/304
+            - row "19 14/07/2025 12:00 Prima Office Stationery Rp 1.842.311 Detail" [ref=e309]:
+              - cell "19" [ref=e310]
+              - cell "14/07/2025 12:00" [ref=e311]
+              - cell "Prima Office Stationery" [ref=e312]
+              - cell "Rp 1.842.311" [ref=e313]
+              - cell "Detail" [ref=e314]:
+                - link "Detail" [ref=e316] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/303
+            - row "20 14/07/2025 04:00 Toko Sinar Ilmu Rp 6.112.515 Detail" [ref=e317]:
+              - cell "20" [ref=e318]
+              - cell "14/07/2025 04:00" [ref=e319]
+              - cell "Toko Sinar Ilmu" [ref=e320]
+              - cell "Rp 6.112.515" [ref=e321]
+              - cell "Detail" [ref=e322]:
+                - link "Detail" [ref=e324] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/302
+            - row "21 13/07/2025 05:00 Toko Serba Sekolah Rp 6.249.157 Detail" [ref=e325]:
+              - cell "21" [ref=e326]
+              - cell "13/07/2025 05:00" [ref=e327]
+              - cell "Toko Serba Sekolah" [ref=e328]
+              - cell "Rp 6.249.157" [ref=e329]
+              - cell "Detail" [ref=e330]:
+                - link "Detail" [ref=e332] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/301
+            - row "22 12/07/2025 11:00 Toko Serba Sekolah Rp 2.322.733 Detail" [ref=e333]:
+              - cell "22" [ref=e334]
+              - cell "12/07/2025 11:00" [ref=e335]
+              - cell "Toko Serba Sekolah" [ref=e336]
+              - cell "Rp 2.322.733" [ref=e337]
+              - cell "Detail" [ref=e338]:
+                - link "Detail" [ref=e340] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/300
+            - row "23 12/07/2025 04:00 Toko Serba Sekolah Rp 5.192.528 Detail" [ref=e341]:
+              - cell "23" [ref=e342]
+              - cell "12/07/2025 04:00" [ref=e343]
+              - cell "Toko Serba Sekolah" [ref=e344]
+              - cell "Rp 5.192.528" [ref=e345]
+              - cell "Detail" [ref=e346]:
+                - link "Detail" [ref=e348] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/299
+            - row "24 11/07/2025 10:00 Prima Office Stationery Rp 2.578.987 Detail" [ref=e349]:
+              - cell "24" [ref=e350]
+              - cell "11/07/2025 10:00" [ref=e351]
+              - cell "Prima Office Stationery" [ref=e352]
+              - cell "Rp 2.578.987" [ref=e353]
+              - cell "Detail" [ref=e354]:
+                - link "Detail" [ref=e356] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/298
+            - row "25 10/07/2025 12:00 Sport Center Solo Rp 1.601.974 Detail" [ref=e357]:
+              - cell "25" [ref=e358]
+              - cell "10/07/2025 12:00" [ref=e359]
+              - cell "Sport Center Solo" [ref=e360]
+              - cell "Rp 1.601.974" [ref=e361]
+              - cell "Detail" [ref=e362]:
+                - link "Detail" [ref=e364] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/297
+            - row "26 10/07/2025 02:00 Bersih Jaya Rp 5.372.639 Detail" [ref=e365]:
+              - cell "26" [ref=e366]
+              - cell "10/07/2025 02:00" [ref=e367]
+              - cell "Bersih Jaya" [ref=e368]
+              - cell "Rp 5.372.639" [ref=e369]
+              - cell "Detail" [ref=e370]:
+                - link "Detail" [ref=e372] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/296
+            - row "27 09/07/2025 14:00 Sport Center Solo Rp 6.493.468 Detail" [ref=e373]:
+              - cell "27" [ref=e374]
+              - cell "09/07/2025 14:00" [ref=e375]
+              - cell "Sport Center Solo" [ref=e376]
+              - cell "Rp 6.493.468" [ref=e377]
+              - cell "Detail" [ref=e378]:
+                - link "Detail" [ref=e380] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/295
+            - row "28 08/07/2025 18:00 Lab Prima Sains Rp 1.133.109 Detail" [ref=e381]:
+              - cell "28" [ref=e382]
+              - cell "08/07/2025 18:00" [ref=e383]
+              - cell "Lab Prima Sains" [ref=e384]
+              - cell "Rp 1.133.109" [ref=e385]
+              - cell "Detail" [ref=e386]:
+                - link "Detail" [ref=e388] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/294
+            - row "29 08/07/2025 04:00 Media Kreasi Digital Rp 4.345.810 Detail" [ref=e389]:
+              - cell "29" [ref=e390]
+              - cell "08/07/2025 04:00" [ref=e391]
+              - cell "Media Kreasi Digital" [ref=e392]
+              - cell "Rp 4.345.810" [ref=e393]
+              - cell "Detail" [ref=e394]:
+                - link "Detail" [ref=e396] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/293
+            - row "30 07/07/2025 06:00 CV Mitra Kantor Rp 4.977.380 Detail" [ref=e397]:
+              - cell "30" [ref=e398]
+              - cell "07/07/2025 06:00" [ref=e399]
+              - cell "CV Mitra Kantor" [ref=e400]
+              - cell "Rp 4.977.380" [ref=e401]
+              - cell "Detail" [ref=e402]:
+                - link "Detail" [ref=e404] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/292
+            - row "31 06/07/2025 21:00 Pramuka Mandiri Rp 4.537.458 Detail" [ref=e405]:
+              - cell "31" [ref=e406]
+              - cell "06/07/2025 21:00" [ref=e407]
+              - cell "Pramuka Mandiri" [ref=e408]
+              - cell "Rp 4.537.458" [ref=e409]
+              - cell "Detail" [ref=e410]:
+                - link "Detail" [ref=e412] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/291
+            - row "32 06/07/2025 11:00 Toko Sinar Ilmu Rp 3.036.864 Detail" [ref=e413]:
+              - cell "32" [ref=e414]
+              - cell "06/07/2025 11:00" [ref=e415]
+              - cell "Toko Sinar Ilmu" [ref=e416]
+              - cell "Rp 3.036.864" [ref=e417]
+              - cell "Detail" [ref=e418]:
+                - link "Detail" [ref=e420] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/290
+            - row "33 06/07/2025 00:00 Pramuka Mandiri Rp 6.098.479 Detail" [ref=e421]:
+              - cell "33" [ref=e422]
+              - cell "06/07/2025 00:00" [ref=e423]
+              - cell "Pramuka Mandiri" [ref=e424]
+              - cell "Rp 6.098.479" [ref=e425]
+              - cell "Detail" [ref=e426]:
+                - link "Detail" [ref=e428] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/289
+            - row "34 05/07/2025 12:00 Lab Prima Sains Rp 2.353.970 Detail" [ref=e429]:
+              - cell "34" [ref=e430]
+              - cell "05/07/2025 12:00" [ref=e431]
+              - cell "Lab Prima Sains" [ref=e432]
+              - cell "Rp 2.353.970" [ref=e433]
+              - cell "Detail" [ref=e434]:
+                - link "Detail" [ref=e436] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/288
+            - row "35 05/07/2025 01:00 Sentra Perpustakaan Rp 6.193.228 Detail" [ref=e437]:
+              - cell "35" [ref=e438]
+              - cell "05/07/2025 01:00" [ref=e439]
+              - cell "Sentra Perpustakaan" [ref=e440]
+              - cell "Rp 6.193.228" [ref=e441]
+              - cell "Detail" [ref=e442]:
+                - link "Detail" [ref=e444] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/287
+            - row "36 04/07/2025 07:00 Toko Buku Pelajar Rp 2.848.370 Detail" [ref=e445]:
+              - cell "36" [ref=e446]
+              - cell "04/07/2025 07:00" [ref=e447]
+              - cell "Toko Buku Pelajar" [ref=e448]
+              - cell "Rp 2.848.370" [ref=e449]
+              - cell "Detail" [ref=e450]:
+                - link "Detail" [ref=e452] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/286
+            - row "37 03/07/2025 22:00 Toko Serba Sekolah Rp 4.934.372 Detail" [ref=e453]:
+              - cell "37" [ref=e454]
+              - cell "03/07/2025 22:00" [ref=e455]
+              - cell "Toko Serba Sekolah" [ref=e456]
+              - cell "Rp 4.934.372" [ref=e457]
+              - cell "Detail" [ref=e458]:
+                - link "Detail" [ref=e460] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/285
+            - row "38 03/07/2025 02:00 PT Edukasi Nusantara Rp 3.604.475 Detail" [ref=e461]:
+              - cell "38" [ref=e462]
+              - cell "03/07/2025 02:00" [ref=e463]
+              - cell "PT Edukasi Nusantara" [ref=e464]
+              - cell "Rp 3.604.475" [ref=e465]
+              - cell "Detail" [ref=e466]:
+                - link "Detail" [ref=e468] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/284
+            - row "39 02/07/2025 05:00 Surya Perkakas Rp 2.794.788 Detail" [ref=e469]:
+              - cell "39" [ref=e470]
+              - cell "02/07/2025 05:00" [ref=e471]
+              - cell "Surya Perkakas" [ref=e472]
+              - cell "Rp 2.794.788" [ref=e473]
+              - cell "Detail" [ref=e474]:
+                - link "Detail" [ref=e476] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/283
+            - row "40 01/07/2025 22:00 Sentra Perpustakaan Rp 6.419.148 Detail" [ref=e477]:
+              - cell "40" [ref=e478]
+              - cell "01/07/2025 22:00" [ref=e479]
+              - cell "Sentra Perpustakaan" [ref=e480]
+              - cell "Rp 6.419.148" [ref=e481]
+              - cell "Detail" [ref=e482]:
+                - link "Detail" [ref=e484] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/282
+            - row "41 01/07/2025 11:00 Global Tech Supply Rp 5.195.763 Detail" [ref=e485]:
+              - cell "41" [ref=e486]
+              - cell "01/07/2025 11:00" [ref=e487]
+              - cell "Global Tech Supply" [ref=e488]
+              - cell "Rp 5.195.763" [ref=e489]
+              - cell "Detail" [ref=e490]:
+                - link "Detail" [ref=e492] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/281
+            - row "42 01/07/2025 03:00 Sentra Perpustakaan Rp 5.902.961 Detail" [ref=e493]:
+              - cell "42" [ref=e494]
+              - cell "01/07/2025 03:00" [ref=e495]
+              - cell "Sentra Perpustakaan" [ref=e496]
+              - cell "Rp 5.902.961" [ref=e497]
+              - cell "Detail" [ref=e498]:
+                - link "Detail" [ref=e500] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/280
+            - row "43 30/06/2025 16:00 Bersih Jaya Rp 2.147.766 Detail" [ref=e501]:
+              - cell "43" [ref=e502]
+              - cell "30/06/2025 16:00" [ref=e503]
+              - cell "Bersih Jaya" [ref=e504]
+              - cell "Rp 2.147.766" [ref=e505]
+              - cell "Detail" [ref=e506]:
+                - link "Detail" [ref=e508] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/279
+            - row "44 29/06/2025 16:00 Toko Buku Pelajar Rp 4.527.680 Detail" [ref=e509]:
+              - cell "44" [ref=e510]
+              - cell "29/06/2025 16:00" [ref=e511]
+              - cell "Toko Buku Pelajar" [ref=e512]
+              - cell "Rp 4.527.680" [ref=e513]
+              - cell "Detail" [ref=e514]:
+                - link "Detail" [ref=e516] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/278
+            - row "45 28/06/2025 17:00 Toko Sinar Ilmu Rp 4.936.674 Detail" [ref=e517]:
+              - cell "45" [ref=e518]
+              - cell "28/06/2025 17:00" [ref=e519]
+              - cell "Toko Sinar Ilmu" [ref=e520]
+              - cell "Rp 4.936.674" [ref=e521]
+              - cell "Detail" [ref=e522]:
+                - link "Detail" [ref=e524] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/277
+            - row "46 27/06/2025 18:00 Sport Center Solo Rp 629.322 Detail" [ref=e525]:
+              - cell "46" [ref=e526]
+              - cell "27/06/2025 18:00" [ref=e527]
+              - cell "Sport Center Solo" [ref=e528]
+              - cell "Rp 629.322" [ref=e529]
+              - cell "Detail" [ref=e530]:
+                - link "Detail" [ref=e532] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/276
+            - row "47 27/06/2025 10:00 Sahabat Multimedia Rp 725.121 Detail" [ref=e533]:
+              - cell "47" [ref=e534]
+              - cell "27/06/2025 10:00" [ref=e535]
+              - cell "Sahabat Multimedia" [ref=e536]
+              - cell "Rp 725.121" [ref=e537]
+              - cell "Detail" [ref=e538]:
+                - link "Detail" [ref=e540] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/275
+            - row "48 26/06/2025 15:00 Koperasi Pendidikan Rp 3.857.613 Detail" [ref=e541]:
+              - cell "48" [ref=e542]
+              - cell "26/06/2025 15:00" [ref=e543]
+              - cell "Koperasi Pendidikan" [ref=e544]
+              - cell "Rp 3.857.613" [ref=e545]
+              - cell "Detail" [ref=e546]:
+                - link "Detail" [ref=e548] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/274
+            - row "49 26/06/2025 01:00 Seni Kreatif Jaya Rp 5.586.514 Detail" [ref=e549]:
+              - cell "49" [ref=e550]
+              - cell "26/06/2025 01:00" [ref=e551]
+              - cell "Seni Kreatif Jaya" [ref=e552]
+              - cell "Rp 5.586.514" [ref=e553]
+              - cell "Detail" [ref=e554]:
+                - link "Detail" [ref=e556] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/273
+            - row "50 25/06/2025 07:00 Toko Sinar Ilmu Rp 3.326.637 Detail" [ref=e557]:
+              - cell "50" [ref=e558]
+              - cell "25/06/2025 07:00" [ref=e559]
+              - cell "Toko Sinar Ilmu" [ref=e560]
+              - cell "Rp 3.326.637" [ref=e561]
+              - cell "Detail" [ref=e562]:
+                - link "Detail" [ref=e564] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/272
+            - row "51 24/06/2025 18:00 Media Kreasi Digital Rp 6.202.755 Detail" [ref=e565]:
+              - cell "51" [ref=e566]
+              - cell "24/06/2025 18:00" [ref=e567]
+              - cell "Media Kreasi Digital" [ref=e568]
+              - cell "Rp 6.202.755" [ref=e569]
+              - cell "Detail" [ref=e570]:
+                - link "Detail" [ref=e572] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/271
+            - row "52 24/06/2025 00:00 Bersih Jaya Rp 5.409.594 Detail" [ref=e573]:
+              - cell "52" [ref=e574]
+              - cell "24/06/2025 00:00" [ref=e575]
+              - cell "Bersih Jaya" [ref=e576]
+              - cell "Rp 5.409.594" [ref=e577]
+              - cell "Detail" [ref=e578]:
+                - link "Detail" [ref=e580] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/270
+            - row "53 23/06/2025 09:00 Global Tech Supply Rp 569.311 Detail" [ref=e581]:
+              - cell "53" [ref=e582]
+              - cell "23/06/2025 09:00" [ref=e583]
+              - cell "Global Tech Supply" [ref=e584]
+              - cell "Rp 569.311" [ref=e585]
+              - cell "Detail" [ref=e586]:
+                - link "Detail" [ref=e588] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/269
+            - row "54 23/06/2025 03:00 Prima Office Stationery Rp 5.953.860 Detail" [ref=e589]:
+              - cell "54" [ref=e590]
+              - cell "23/06/2025 03:00" [ref=e591]
+              - cell "Prima Office Stationery" [ref=e592]
+              - cell "Rp 5.953.860" [ref=e593]
+              - cell "Detail" [ref=e594]:
+                - link "Detail" [ref=e596] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/268
+            - row "55 22/06/2025 16:00 PT Edukasi Nusantara Rp 5.555.235 Detail" [ref=e597]:
+              - cell "55" [ref=e598]
+              - cell "22/06/2025 16:00" [ref=e599]
+              - cell "PT Edukasi Nusantara" [ref=e600]
+              - cell "Rp 5.555.235" [ref=e601]
+              - cell "Detail" [ref=e602]:
+                - link "Detail" [ref=e604] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/267
+            - row "56 21/06/2025 22:00 Bersih Jaya Rp 435.030 Detail" [ref=e605]:
+              - cell "56" [ref=e606]
+              - cell "21/06/2025 22:00" [ref=e607]
+              - cell "Bersih Jaya" [ref=e608]
+              - cell "Rp 435.030" [ref=e609]
+              - cell "Detail" [ref=e610]:
+                - link "Detail" [ref=e612] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/266
+            - row "57 20/06/2025 23:00 Seni Kreatif Jaya Rp 4.085.212 Detail" [ref=e613]:
+              - cell "57" [ref=e614]
+              - cell "20/06/2025 23:00" [ref=e615]
+              - cell "Seni Kreatif Jaya" [ref=e616]
+              - cell "Rp 4.085.212" [ref=e617]
+              - cell "Detail" [ref=e618]:
+                - link "Detail" [ref=e620] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/265
+            - row "58 20/06/2025 07:00 Toko Sinar Ilmu Rp 324.454 Detail" [ref=e621]:
+              - cell "58" [ref=e622]
+              - cell "20/06/2025 07:00" [ref=e623]
+              - cell "Toko Sinar Ilmu" [ref=e624]
+              - cell "Rp 324.454" [ref=e625]
+              - cell "Detail" [ref=e626]:
+                - link "Detail" [ref=e628] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/264
+            - row "59 19/06/2025 21:00 Seni Kreatif Jaya Rp 5.399.528 Detail" [ref=e629]:
+              - cell "59" [ref=e630]
+              - cell "19/06/2025 21:00" [ref=e631]
+              - cell "Seni Kreatif Jaya" [ref=e632]
+              - cell "Rp 5.399.528" [ref=e633]
+              - cell "Detail" [ref=e634]:
+                - link "Detail" [ref=e636] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/263
+            - row "60 19/06/2025 04:00 Pramuka Mandiri Rp 2.410.078 Detail" [ref=e637]:
+              - cell "60" [ref=e638]
+              - cell "19/06/2025 04:00" [ref=e639]
+              - cell "Pramuka Mandiri" [ref=e640]
+              - cell "Rp 2.410.078" [ref=e641]
+              - cell "Detail" [ref=e642]:
+                - link "Detail" [ref=e644] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/262
+            - row "61 18/06/2025 12:00 Toko Sinar Ilmu Rp 3.955.830 Detail" [ref=e645]:
+              - cell "61" [ref=e646]
+              - cell "18/06/2025 12:00" [ref=e647]
+              - cell "Toko Sinar Ilmu" [ref=e648]
+              - cell "Rp 3.955.830" [ref=e649]
+              - cell "Detail" [ref=e650]:
+                - link "Detail" [ref=e652] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/261
+            - row "62 17/06/2025 18:00 Prima Office Stationery Rp 4.494.436 Detail" [ref=e653]:
+              - cell "62" [ref=e654]
+              - cell "17/06/2025 18:00" [ref=e655]
+              - cell "Prima Office Stationery" [ref=e656]
+              - cell "Rp 4.494.436" [ref=e657]
+              - cell "Detail" [ref=e658]:
+                - link "Detail" [ref=e660] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/260
+            - row "63 17/06/2025 00:00 Bersih Jaya Rp 1.542.545 Detail" [ref=e661]:
+              - cell "63" [ref=e662]
+              - cell "17/06/2025 00:00" [ref=e663]
+              - cell "Bersih Jaya" [ref=e664]
+              - cell "Rp 1.542.545" [ref=e665]
+              - cell "Detail" [ref=e666]:
+                - link "Detail" [ref=e668] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/259
+            - row "64 16/06/2025 05:00 Lab Prima Sains Rp 5.538.813 Detail" [ref=e669]:
+              - cell "64" [ref=e670]
+              - cell "16/06/2025 05:00" [ref=e671]
+              - cell "Lab Prima Sains" [ref=e672]
+              - cell "Rp 5.538.813" [ref=e673]
+              - cell "Detail" [ref=e674]:
+                - link "Detail" [ref=e676] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/258
+            - row "65 15/06/2025 11:00 Sentra Perpustakaan Rp 5.901.632 Detail" [ref=e677]:
+              - cell "65" [ref=e678]
+              - cell "15/06/2025 11:00" [ref=e679]
+              - cell "Sentra Perpustakaan" [ref=e680]
+              - cell "Rp 5.901.632" [ref=e681]
+              - cell "Detail" [ref=e682]:
+                - link "Detail" [ref=e684] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/257
+            - row "66 15/06/2025 00:00 Prima Office Stationery Rp 5.639.648 Detail" [ref=e685]:
+              - cell "66" [ref=e686]
+              - cell "15/06/2025 00:00" [ref=e687]
+              - cell "Prima Office Stationery" [ref=e688]
+              - cell "Rp 5.639.648" [ref=e689]
+              - cell "Detail" [ref=e690]:
+                - link "Detail" [ref=e692] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/256
+            - row "67 14/06/2025 10:00 Pramuka Mandiri Rp 6.251.168 Detail" [ref=e693]:
+              - cell "67" [ref=e694]
+              - cell "14/06/2025 10:00" [ref=e695]
+              - cell "Pramuka Mandiri" [ref=e696]
+              - cell "Rp 6.251.168" [ref=e697]
+              - cell "Detail" [ref=e698]:
+                - link "Detail" [ref=e700] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/255
+            - row "68 14/06/2025 02:00 Toko Buku Pelajar Rp 4.991.807 Detail" [ref=e701]:
+              - cell "68" [ref=e702]
+              - cell "14/06/2025 02:00" [ref=e703]
+              - cell "Toko Buku Pelajar" [ref=e704]
+              - cell "Rp 4.991.807" [ref=e705]
+              - cell "Detail" [ref=e706]:
+                - link "Detail" [ref=e708] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/254
+            - row "69 13/06/2025 10:00 Seni Kreatif Jaya Rp 4.925.958 Detail" [ref=e709]:
+              - cell "69" [ref=e710]
+              - cell "13/06/2025 10:00" [ref=e711]
+              - cell "Seni Kreatif Jaya" [ref=e712]
+              - cell "Rp 4.925.958" [ref=e713]
+              - cell "Detail" [ref=e714]:
+                - link "Detail" [ref=e716] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/253
+            - row "70 13/06/2025 03:00 Global Tech Supply Rp 4.150.521 Detail" [ref=e717]:
+              - cell "70" [ref=e718]
+              - cell "13/06/2025 03:00" [ref=e719]
+              - cell "Global Tech Supply" [ref=e720]
+              - cell "Rp 4.150.521" [ref=e721]
+              - cell "Detail" [ref=e722]:
+                - link "Detail" [ref=e724] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/252
+            - row "71 12/06/2025 17:00 Seni Kreatif Jaya Rp 4.336.121 Detail" [ref=e725]:
+              - cell "71" [ref=e726]
+              - cell "12/06/2025 17:00" [ref=e727]
+              - cell "Seni Kreatif Jaya" [ref=e728]
+              - cell "Rp 4.336.121" [ref=e729]
+              - cell "Detail" [ref=e730]:
+                - link "Detail" [ref=e732] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/251
+            - row "72 11/06/2025 21:00 Koperasi Pendidikan Rp 6.443.363 Detail" [ref=e733]:
+              - cell "72" [ref=e734]
+              - cell "11/06/2025 21:00" [ref=e735]
+              - cell "Koperasi Pendidikan" [ref=e736]
+              - cell "Rp 6.443.363" [ref=e737]
+              - cell "Detail" [ref=e738]:
+                - link "Detail" [ref=e740] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/250
+            - row "73 11/06/2025 10:00 Pramuka Mandiri Rp 2.414.572 Detail" [ref=e741]:
+              - cell "73" [ref=e742]
+              - cell "11/06/2025 10:00" [ref=e743]
+              - cell "Pramuka Mandiri" [ref=e744]
+              - cell "Rp 2.414.572" [ref=e745]
+              - cell "Detail" [ref=e746]:
+                - link "Detail" [ref=e748] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/249
+            - row "74 10/06/2025 20:00 PT Edukasi Nusantara Rp 5.818.133 Detail" [ref=e749]:
+              - cell "74" [ref=e750]
+              - cell "10/06/2025 20:00" [ref=e751]
+              - cell "PT Edukasi Nusantara" [ref=e752]
+              - cell "Rp 5.818.133" [ref=e753]
+              - cell "Detail" [ref=e754]:
+                - link "Detail" [ref=e756] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/248
+            - row "75 10/06/2025 11:00 Sehat Sentosa Rp 5.951.599 Detail" [ref=e757]:
+              - cell "75" [ref=e758]
+              - cell "10/06/2025 11:00" [ref=e759]
+              - cell "Sehat Sentosa" [ref=e760]
+              - cell "Rp 5.951.599" [ref=e761]
+              - cell "Detail" [ref=e762]:
+                - link "Detail" [ref=e764] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/247
+            - row "76 09/06/2025 18:00 Surya Perkakas Rp 1.439.533 Detail" [ref=e765]:
+              - cell "76" [ref=e766]
+              - cell "09/06/2025 18:00" [ref=e767]
+              - cell "Surya Perkakas" [ref=e768]
+              - cell "Rp 1.439.533" [ref=e769]
+              - cell "Detail" [ref=e770]:
+                - link "Detail" [ref=e772] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/246
+            - row "77 09/06/2025 10:00 Media Kreasi Digital Rp 1.376.116 Detail" [ref=e773]:
+              - cell "77" [ref=e774]
+              - cell "09/06/2025 10:00" [ref=e775]
+              - cell "Media Kreasi Digital" [ref=e776]
+              - cell "Rp 1.376.116" [ref=e777]
+              - cell "Detail" [ref=e778]:
+                - link "Detail" [ref=e780] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/245
+            - row "78 09/06/2025 03:00 Koperasi Pendidikan Rp 1.776.888 Detail" [ref=e781]:
+              - cell "78" [ref=e782]
+              - cell "09/06/2025 03:00" [ref=e783]
+              - cell "Koperasi Pendidikan" [ref=e784]
+              - cell "Rp 1.776.888" [ref=e785]
+              - cell "Detail" [ref=e786]:
+                - link "Detail" [ref=e788] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/244
+            - row "79 08/06/2025 10:00 Sahabat Multimedia Rp 3.205.695 Detail" [ref=e789]:
+              - cell "79" [ref=e790]
+              - cell "08/06/2025 10:00" [ref=e791]
+              - cell "Sahabat Multimedia" [ref=e792]
+              - cell "Rp 3.205.695" [ref=e793]
+              - cell "Detail" [ref=e794]:
+                - link "Detail" [ref=e796] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/243
+            - row "80 08/06/2025 03:00 CV Mitra Kantor Rp 1.963.813 Detail" [ref=e797]:
+              - cell "80" [ref=e798]
+              - cell "08/06/2025 03:00" [ref=e799]
+              - cell "CV Mitra Kantor" [ref=e800]
+              - cell "Rp 1.963.813" [ref=e801]
+              - cell "Detail" [ref=e802]:
+                - link "Detail" [ref=e804] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/242
+            - row "81 07/06/2025 14:00 Koperasi Pendidikan Rp 2.827.440 Detail" [ref=e805]:
+              - cell "81" [ref=e806]
+              - cell "07/06/2025 14:00" [ref=e807]
+              - cell "Koperasi Pendidikan" [ref=e808]
+              - cell "Rp 2.827.440" [ref=e809]
+              - cell "Detail" [ref=e810]:
+                - link "Detail" [ref=e812] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/241
+            - row "82 07/06/2025 05:00 Global Tech Supply Rp 4.580.204 Detail" [ref=e813]:
+              - cell "82" [ref=e814]
+              - cell "07/06/2025 05:00" [ref=e815]
+              - cell "Global Tech Supply" [ref=e816]
+              - cell "Rp 4.580.204" [ref=e817]
+              - cell "Detail" [ref=e818]:
+                - link "Detail" [ref=e820] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/240
+            - row "83 06/06/2025 07:00 Media Kreasi Digital Rp 4.915.671 Detail" [ref=e821]:
+              - cell "83" [ref=e822]
+              - cell "06/06/2025 07:00" [ref=e823]
+              - cell "Media Kreasi Digital" [ref=e824]
+              - cell "Rp 4.915.671" [ref=e825]
+              - cell "Detail" [ref=e826]:
+                - link "Detail" [ref=e828] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/239
+            - row "84 05/06/2025 23:00 Sahabat Multimedia Rp 3.224.654 Detail" [ref=e829]:
+              - cell "84" [ref=e830]
+              - cell "05/06/2025 23:00" [ref=e831]
+              - cell "Sahabat Multimedia" [ref=e832]
+              - cell "Rp 3.224.654" [ref=e833]
+              - cell "Detail" [ref=e834]:
+                - link "Detail" [ref=e836] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/238
+            - row "85 05/06/2025 16:00 Sentra Perpustakaan Rp 4.991.182 Detail" [ref=e837]:
+              - cell "85" [ref=e838]
+              - cell "05/06/2025 16:00" [ref=e839]
+              - cell "Sentra Perpustakaan" [ref=e840]
+              - cell "Rp 4.991.182" [ref=e841]
+              - cell "Detail" [ref=e842]:
+                - link "Detail" [ref=e844] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/237
+            - row "86 05/06/2025 07:00 Bersih Jaya Rp 5.584.447 Detail" [ref=e845]:
+              - cell "86" [ref=e846]
+              - cell "05/06/2025 07:00" [ref=e847]
+              - cell "Bersih Jaya" [ref=e848]
+              - cell "Rp 5.584.447" [ref=e849]
+              - cell "Detail" [ref=e850]:
+                - link "Detail" [ref=e852] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/236
+            - row "87 04/06/2025 12:00 Global Tech Supply Rp 4.847.496 Detail" [ref=e853]:
+              - cell "87" [ref=e854]
+              - cell "04/06/2025 12:00" [ref=e855]
+              - cell "Global Tech Supply" [ref=e856]
+              - cell "Rp 4.847.496" [ref=e857]
+              - cell "Detail" [ref=e858]:
+                - link "Detail" [ref=e860] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/235
+            - row "88 04/06/2025 02:00 Pramuka Mandiri Rp 4.584.797 Detail" [ref=e861]:
+              - cell "88" [ref=e862]
+              - cell "04/06/2025 02:00" [ref=e863]
+              - cell "Pramuka Mandiri" [ref=e864]
+              - cell "Rp 4.584.797" [ref=e865]
+              - cell "Detail" [ref=e866]:
+                - link "Detail" [ref=e868] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/234
+            - row "89 03/06/2025 05:00 Sentra Perpustakaan Rp 923.506 Detail" [ref=e869]:
+              - cell "89" [ref=e870]
+              - cell "03/06/2025 05:00" [ref=e871]
+              - cell "Sentra Perpustakaan" [ref=e872]
+              - cell "Rp 923.506" [ref=e873]
+              - cell "Detail" [ref=e874]:
+                - link "Detail" [ref=e876] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/233
+            - row "90 02/06/2025 17:00 PT Edukasi Nusantara Rp 3.738.855 Detail" [ref=e877]:
+              - cell "90" [ref=e878]
+              - cell "02/06/2025 17:00" [ref=e879]
+              - cell "PT Edukasi Nusantara" [ref=e880]
+              - cell "Rp 3.738.855" [ref=e881]
+              - cell "Detail" [ref=e882]:
+                - link "Detail" [ref=e884] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/232
+            - row "91 02/06/2025 03:00 Toko Serba Sekolah Rp 874.939 Detail" [ref=e885]:
+              - cell "91" [ref=e886]
+              - cell "02/06/2025 03:00" [ref=e887]
+              - cell "Toko Serba Sekolah" [ref=e888]
+              - cell "Rp 874.939" [ref=e889]
+              - cell "Detail" [ref=e890]:
+                - link "Detail" [ref=e892] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/231
+            - row "92 01/06/2025 21:00 Surya Perkakas Rp 6.468.647 Detail" [ref=e893]:
+              - cell "92" [ref=e894]
+              - cell "01/06/2025 21:00" [ref=e895]
+              - cell "Surya Perkakas" [ref=e896]
+              - cell "Rp 6.468.647" [ref=e897]
+              - cell "Detail" [ref=e898]:
+                - link "Detail" [ref=e900] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/230
+            - row "93 01/06/2025 10:00 Sentra Perpustakaan Rp 2.071.231 Detail" [ref=e901]:
+              - cell "93" [ref=e902]
+              - cell "01/06/2025 10:00" [ref=e903]
+              - cell "Sentra Perpustakaan" [ref=e904]
+              - cell "Rp 2.071.231" [ref=e905]
+              - cell "Detail" [ref=e906]:
+                - link "Detail" [ref=e908] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/229
+            - row "94 31/05/2025 11:00 Seni Kreatif Jaya Rp 2.862.813 Detail" [ref=e909]:
+              - cell "94" [ref=e910]
+              - cell "31/05/2025 11:00" [ref=e911]
+              - cell "Seni Kreatif Jaya" [ref=e912]
+              - cell "Rp 2.862.813" [ref=e913]
+              - cell "Detail" [ref=e914]:
+                - link "Detail" [ref=e916] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/228
+            - row "95 31/05/2025 04:00 Bersih Jaya Rp 2.954.562 Detail" [ref=e917]:
+              - cell "95" [ref=e918]
+              - cell "31/05/2025 04:00" [ref=e919]
+              - cell "Bersih Jaya" [ref=e920]
+              - cell "Rp 2.954.562" [ref=e921]
+              - cell "Detail" [ref=e922]:
+                - link "Detail" [ref=e924] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/227
+            - row "96 30/05/2025 11:00 Media Kreasi Digital Rp 4.499.983 Detail" [ref=e925]:
+              - cell "96" [ref=e926]
+              - cell "30/05/2025 11:00" [ref=e927]
+              - cell "Media Kreasi Digital" [ref=e928]
+              - cell "Rp 4.499.983" [ref=e929]
+              - cell "Detail" [ref=e930]:
+                - link "Detail" [ref=e932] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/226
+            - row "97 30/05/2025 04:00 Surya Perkakas Rp 5.504.005 Detail" [ref=e933]:
+              - cell "97" [ref=e934]
+              - cell "30/05/2025 04:00" [ref=e935]
+              - cell "Surya Perkakas" [ref=e936]
+              - cell "Rp 5.504.005" [ref=e937]
+              - cell "Detail" [ref=e938]:
+                - link "Detail" [ref=e940] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/225
+            - row "98 29/05/2025 12:00 PT Edukasi Nusantara Rp 4.097.417 Detail" [ref=e941]:
+              - cell "98" [ref=e942]
+              - cell "29/05/2025 12:00" [ref=e943]
+              - cell "PT Edukasi Nusantara" [ref=e944]
+              - cell "Rp 4.097.417" [ref=e945]
+              - cell "Detail" [ref=e946]:
+                - link "Detail" [ref=e948] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/224
+            - row "99 28/05/2025 19:00 PT Edukasi Nusantara Rp 2.771.373 Detail" [ref=e949]:
+              - cell "99" [ref=e950]
+              - cell "28/05/2025 19:00" [ref=e951]
+              - cell "PT Edukasi Nusantara" [ref=e952]
+              - cell "Rp 2.771.373" [ref=e953]
+              - cell "Detail" [ref=e954]:
+                - link "Detail" [ref=e956] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/223
+            - row "100 28/05/2025 00:00 PT Edukasi Nusantara Rp 3.725.483 Detail" [ref=e957]:
+              - cell "100" [ref=e958]
+              - cell "28/05/2025 00:00" [ref=e959]
+              - cell "PT Edukasi Nusantara" [ref=e960]
+              - cell "Rp 3.725.483" [ref=e961]
+              - cell "Detail" [ref=e962]:
+                - link "Detail" [ref=e964] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/222
+            - row "101 27/05/2025 09:00 Global Tech Supply Rp 3.471.510 Detail" [ref=e965]:
+              - cell "101" [ref=e966]
+              - cell "27/05/2025 09:00" [ref=e967]
+              - cell "Global Tech Supply" [ref=e968]
+              - cell "Rp 3.471.510" [ref=e969]
+              - cell "Detail" [ref=e970]:
+                - link "Detail" [ref=e972] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/221
+            - row "102 26/05/2025 23:00 Media Kreasi Digital Rp 1.860.220 Detail" [ref=e973]:
+              - cell "102" [ref=e974]
+              - cell "26/05/2025 23:00" [ref=e975]
+              - cell "Media Kreasi Digital" [ref=e976]
+              - cell "Rp 1.860.220" [ref=e977]
+              - cell "Detail" [ref=e978]:
+                - link "Detail" [ref=e980] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/220
+            - row "103 26/05/2025 03:00 Global Tech Supply Rp 722.992 Detail" [ref=e981]:
+              - cell "103" [ref=e982]
+              - cell "26/05/2025 03:00" [ref=e983]
+              - cell "Global Tech Supply" [ref=e984]
+              - cell "Rp 722.992" [ref=e985]
+              - cell "Detail" [ref=e986]:
+                - link "Detail" [ref=e988] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/219
+            - row "104 25/05/2025 16:00 Koperasi Pendidikan Rp 3.745.506 Detail" [ref=e989]:
+              - cell "104" [ref=e990]
+              - cell "25/05/2025 16:00" [ref=e991]
+              - cell "Koperasi Pendidikan" [ref=e992]
+              - cell "Rp 3.745.506" [ref=e993]
+              - cell "Detail" [ref=e994]:
+                - link "Detail" [ref=e996] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/218
+            - row "105 25/05/2025 04:00 Prima Office Stationery Rp 305.737 Detail" [ref=e997]:
+              - cell "105" [ref=e998]
+              - cell "25/05/2025 04:00" [ref=e999]
+              - cell "Prima Office Stationery" [ref=e1000]
+              - cell "Rp 305.737" [ref=e1001]
+              - cell "Detail" [ref=e1002]:
+                - link "Detail" [ref=e1004] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/217
+            - row "106 24/05/2025 17:00 Bersih Jaya Rp 565.661 Detail" [ref=e1005]:
+              - cell "106" [ref=e1006]
+              - cell "24/05/2025 17:00" [ref=e1007]
+              - cell "Bersih Jaya" [ref=e1008]
+              - cell "Rp 565.661" [ref=e1009]
+              - cell "Detail" [ref=e1010]:
+                - link "Detail" [ref=e1012] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/216
+            - row "107 23/05/2025 19:00 Sentra Perpustakaan Rp 6.462.141 Detail" [ref=e1013]:
+              - cell "107" [ref=e1014]
+              - cell "23/05/2025 19:00" [ref=e1015]
+              - cell "Sentra Perpustakaan" [ref=e1016]
+              - cell "Rp 6.462.141" [ref=e1017]
+              - cell "Detail" [ref=e1018]:
+                - link "Detail" [ref=e1020] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/215
+            - row "108 23/05/2025 08:00 Toko Sinar Ilmu Rp 4.732.779 Detail" [ref=e1021]:
+              - cell "108" [ref=e1022]
+              - cell "23/05/2025 08:00" [ref=e1023]
+              - cell "Toko Sinar Ilmu" [ref=e1024]
+              - cell "Rp 4.732.779" [ref=e1025]
+              - cell "Detail" [ref=e1026]:
+                - link "Detail" [ref=e1028] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/214
+            - row "109 22/05/2025 19:00 Toko Serba Sekolah Rp 4.946.890 Detail" [ref=e1029]:
+              - cell "109" [ref=e1030]
+              - cell "22/05/2025 19:00" [ref=e1031]
+              - cell "Toko Serba Sekolah" [ref=e1032]
+              - cell "Rp 4.946.890" [ref=e1033]
+              - cell "Detail" [ref=e1034]:
+                - link "Detail" [ref=e1036] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/213
+            - row "110 22/05/2025 03:00 Global Tech Supply Rp 3.757.932 Detail" [ref=e1037]:
+              - cell "110" [ref=e1038]
+              - cell "22/05/2025 03:00" [ref=e1039]
+              - cell "Global Tech Supply" [ref=e1040]
+              - cell "Rp 3.757.932" [ref=e1041]
+              - cell "Detail" [ref=e1042]:
+                - link "Detail" [ref=e1044] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/212
+            - row "111 21/05/2025 21:00 Surya Perkakas Rp 1.539.411 Detail" [ref=e1045]:
+              - cell "111" [ref=e1046]
+              - cell "21/05/2025 21:00" [ref=e1047]
+              - cell "Surya Perkakas" [ref=e1048]
+              - cell "Rp 1.539.411" [ref=e1049]
+              - cell "Detail" [ref=e1050]:
+                - link "Detail" [ref=e1052] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/211
+            - row "112 21/05/2025 11:00 Media Kreasi Digital Rp 5.054.899 Detail" [ref=e1053]:
+              - cell "112" [ref=e1054]
+              - cell "21/05/2025 11:00" [ref=e1055]
+              - cell "Media Kreasi Digital" [ref=e1056]
+              - cell "Rp 5.054.899" [ref=e1057]
+              - cell "Detail" [ref=e1058]:
+                - link "Detail" [ref=e1060] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/210
+            - row "113 20/05/2025 23:00 Pramuka Mandiri Rp 5.829.849 Detail" [ref=e1061]:
+              - cell "113" [ref=e1062]
+              - cell "20/05/2025 23:00" [ref=e1063]
+              - cell "Pramuka Mandiri" [ref=e1064]
+              - cell "Rp 5.829.849" [ref=e1065]
+              - cell "Detail" [ref=e1066]:
+                - link "Detail" [ref=e1068] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/209
+            - row "114 20/05/2025 08:00 Sehat Sentosa Rp 4.527.986 Detail" [ref=e1069]:
+              - cell "114" [ref=e1070]
+              - cell "20/05/2025 08:00" [ref=e1071]
+              - cell "Sehat Sentosa" [ref=e1072]
+              - cell "Rp 4.527.986" [ref=e1073]
+              - cell "Detail" [ref=e1074]:
+                - link "Detail" [ref=e1076] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/208
+            - row "115 19/05/2025 11:00 Pramuka Mandiri Rp 2.343.079 Detail" [ref=e1077]:
+              - cell "115" [ref=e1078]
+              - cell "19/05/2025 11:00" [ref=e1079]
+              - cell "Pramuka Mandiri" [ref=e1080]
+              - cell "Rp 2.343.079" [ref=e1081]
+              - cell "Detail" [ref=e1082]:
+                - link "Detail" [ref=e1084] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/207
+            - row "116 18/05/2025 14:00 Sport Center Solo Rp 731.425 Detail" [ref=e1085]:
+              - cell "116" [ref=e1086]
+              - cell "18/05/2025 14:00" [ref=e1087]
+              - cell "Sport Center Solo" [ref=e1088]
+              - cell "Rp 731.425" [ref=e1089]
+              - cell "Detail" [ref=e1090]:
+                - link "Detail" [ref=e1092] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/206
+            - row "117 17/05/2025 20:00 Sport Center Solo Rp 1.890.190 Detail" [ref=e1093]:
+              - cell "117" [ref=e1094]
+              - cell "17/05/2025 20:00" [ref=e1095]
+              - cell "Sport Center Solo" [ref=e1096]
+              - cell "Rp 1.890.190" [ref=e1097]
+              - cell "Detail" [ref=e1098]:
+                - link "Detail" [ref=e1100] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/205
+            - row "118 17/05/2025 11:00 Sehat Sentosa Rp 5.972.128 Detail" [ref=e1101]:
+              - cell "118" [ref=e1102]
+              - cell "17/05/2025 11:00" [ref=e1103]
+              - cell "Sehat Sentosa" [ref=e1104]
+              - cell "Rp 5.972.128" [ref=e1105]
+              - cell "Detail" [ref=e1106]:
+                - link "Detail" [ref=e1108] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/204
+            - row "119 16/05/2025 22:00 Global Tech Supply Rp 5.510.645 Detail" [ref=e1109]:
+              - cell "119" [ref=e1110]
+              - cell "16/05/2025 22:00" [ref=e1111]
+              - cell "Global Tech Supply" [ref=e1112]
+              - cell "Rp 5.510.645" [ref=e1113]
+              - cell "Detail" [ref=e1114]:
+                - link "Detail" [ref=e1116] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/203
+            - row "120 16/05/2025 15:00 Lab Prima Sains Rp 4.467.398 Detail" [ref=e1117]:
+              - cell "120" [ref=e1118]
+              - cell "16/05/2025 15:00" [ref=e1119]
+              - cell "Lab Prima Sains" [ref=e1120]
+              - cell "Rp 4.467.398" [ref=e1121]
+              - cell "Detail" [ref=e1122]:
+                - link "Detail" [ref=e1124] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/202
+            - row "121 16/05/2025 09:00 PT Edukasi Nusantara Rp 3.581.520 Detail" [ref=e1125]:
+              - cell "121" [ref=e1126]
+              - cell "16/05/2025 09:00" [ref=e1127]
+              - cell "PT Edukasi Nusantara" [ref=e1128]
+              - cell "Rp 3.581.520" [ref=e1129]
+              - cell "Detail" [ref=e1130]:
+                - link "Detail" [ref=e1132] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/201
+            - row "122 15/05/2025 20:00 Sport Center Solo Rp 5.439.490 Detail" [ref=e1133]:
+              - cell "122" [ref=e1134]
+              - cell "15/05/2025 20:00" [ref=e1135]
+              - cell "Sport Center Solo" [ref=e1136]
+              - cell "Rp 5.439.490" [ref=e1137]
+              - cell "Detail" [ref=e1138]:
+                - link "Detail" [ref=e1140] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/200
+            - row "123 15/05/2025 06:00 Koperasi Pendidikan Rp 5.076.408 Detail" [ref=e1141]:
+              - cell "123" [ref=e1142]
+              - cell "15/05/2025 06:00" [ref=e1143]
+              - cell "Koperasi Pendidikan" [ref=e1144]
+              - cell "Rp 5.076.408" [ref=e1145]
+              - cell "Detail" [ref=e1146]:
+                - link "Detail" [ref=e1148] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/199
+            - row "124 14/05/2025 17:00 Media Kreasi Digital Rp 2.843.592 Detail" [ref=e1149]:
+              - cell "124" [ref=e1150]
+              - cell "14/05/2025 17:00" [ref=e1151]
+              - cell "Media Kreasi Digital" [ref=e1152]
+              - cell "Rp 2.843.592" [ref=e1153]
+              - cell "Detail" [ref=e1154]:
+                - link "Detail" [ref=e1156] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/198
+            - row "125 14/05/2025 10:00 Bersih Jaya Rp 446.692 Detail" [ref=e1157]:
+              - cell "125" [ref=e1158]
+              - cell "14/05/2025 10:00" [ref=e1159]
+              - cell "Bersih Jaya" [ref=e1160]
+              - cell "Rp 446.692" [ref=e1161]
+              - cell "Detail" [ref=e1162]:
+                - link "Detail" [ref=e1164] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/197
+            - row "126 14/05/2025 01:00 Global Tech Supply Rp 3.421.498 Detail" [ref=e1165]:
+              - cell "126" [ref=e1166]
+              - cell "14/05/2025 01:00" [ref=e1167]
+              - cell "Global Tech Supply" [ref=e1168]
+              - cell "Rp 3.421.498" [ref=e1169]
+              - cell "Detail" [ref=e1170]:
+                - link "Detail" [ref=e1172] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/196
+            - row "127 13/05/2025 10:00 Seni Kreatif Jaya Rp 4.039.125 Detail" [ref=e1173]:
+              - cell "127" [ref=e1174]
+              - cell "13/05/2025 10:00" [ref=e1175]
+              - cell "Seni Kreatif Jaya" [ref=e1176]
+              - cell "Rp 4.039.125" [ref=e1177]
+              - cell "Detail" [ref=e1178]:
+                - link "Detail" [ref=e1180] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/195
+            - row "128 12/05/2025 16:00 Koperasi Pendidikan Rp 3.086.088 Detail" [ref=e1181]:
+              - cell "128" [ref=e1182]
+              - cell "12/05/2025 16:00" [ref=e1183]
+              - cell "Koperasi Pendidikan" [ref=e1184]
+              - cell "Rp 3.086.088" [ref=e1185]
+              - cell "Detail" [ref=e1186]:
+                - link "Detail" [ref=e1188] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/194
+            - row "129 12/05/2025 05:00 PT Edukasi Nusantara Rp 635.262 Detail" [ref=e1189]:
+              - cell "129" [ref=e1190]
+              - cell "12/05/2025 05:00" [ref=e1191]
+              - cell "PT Edukasi Nusantara" [ref=e1192]
+              - cell "Rp 635.262" [ref=e1193]
+              - cell "Detail" [ref=e1194]:
+                - link "Detail" [ref=e1196] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/193
+            - row "130 11/05/2025 10:00 Sport Center Solo Rp 3.305.460 Detail" [ref=e1197]:
+              - cell "130" [ref=e1198]
+              - cell "11/05/2025 10:00" [ref=e1199]
+              - cell "Sport Center Solo" [ref=e1200]
+              - cell "Rp 3.305.460" [ref=e1201]
+              - cell "Detail" [ref=e1202]:
+                - link "Detail" [ref=e1204] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/192
+            - row "131 10/05/2025 19:00 Prima Office Stationery Rp 5.368.048 Detail" [ref=e1205]:
+              - cell "131" [ref=e1206]
+              - cell "10/05/2025 19:00" [ref=e1207]
+              - cell "Prima Office Stationery" [ref=e1208]
+              - cell "Rp 5.368.048" [ref=e1209]
+              - cell "Detail" [ref=e1210]:
+                - link "Detail" [ref=e1212] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/191
+            - row "132 10/05/2025 06:00 Koperasi Pendidikan Rp 2.146.640 Detail" [ref=e1213]:
+              - cell "132" [ref=e1214]
+              - cell "10/05/2025 06:00" [ref=e1215]
+              - cell "Koperasi Pendidikan" [ref=e1216]
+              - cell "Rp 2.146.640" [ref=e1217]
+              - cell "Detail" [ref=e1218]:
+                - link "Detail" [ref=e1220] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/190
+            - row "133 09/05/2025 13:00 Lab Prima Sains Rp 3.222.211 Detail" [ref=e1221]:
+              - cell "133" [ref=e1222]
+              - cell "09/05/2025 13:00" [ref=e1223]
+              - cell "Lab Prima Sains" [ref=e1224]
+              - cell "Rp 3.222.211" [ref=e1225]
+              - cell "Detail" [ref=e1226]:
+                - link "Detail" [ref=e1228] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/189
+            - row "134 09/05/2025 04:00 Pramuka Mandiri Rp 6.348.400 Detail" [ref=e1229]:
+              - cell "134" [ref=e1230]
+              - cell "09/05/2025 04:00" [ref=e1231]
+              - cell "Pramuka Mandiri" [ref=e1232]
+              - cell "Rp 6.348.400" [ref=e1233]
+              - cell "Detail" [ref=e1234]:
+                - link "Detail" [ref=e1236] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/188
+            - row "135 08/05/2025 10:00 Pramuka Mandiri Rp 3.752.752 Detail" [ref=e1237]:
+              - cell "135" [ref=e1238]
+              - cell "08/05/2025 10:00" [ref=e1239]
+              - cell "Pramuka Mandiri" [ref=e1240]
+              - cell "Rp 3.752.752" [ref=e1241]
+              - cell "Detail" [ref=e1242]:
+                - link "Detail" [ref=e1244] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/187
+            - row "136 07/05/2025 18:00 Prima Office Stationery Rp 1.064.321 Detail" [ref=e1245]:
+              - cell "136" [ref=e1246]
+              - cell "07/05/2025 18:00" [ref=e1247]
+              - cell "Prima Office Stationery" [ref=e1248]
+              - cell "Rp 1.064.321" [ref=e1249]
+              - cell "Detail" [ref=e1250]:
+                - link "Detail" [ref=e1252] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/186
+            - row "137 07/05/2025 08:00 Surya Perkakas Rp 3.691.256 Detail" [ref=e1253]:
+              - cell "137" [ref=e1254]
+              - cell "07/05/2025 08:00" [ref=e1255]
+              - cell "Surya Perkakas" [ref=e1256]
+              - cell "Rp 3.691.256" [ref=e1257]
+              - cell "Detail" [ref=e1258]:
+                - link "Detail" [ref=e1260] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/185
+            - row "138 06/05/2025 17:00 Toko Buku Pelajar Rp 4.414.552 Detail" [ref=e1261]:
+              - cell "138" [ref=e1262]
+              - cell "06/05/2025 17:00" [ref=e1263]
+              - cell "Toko Buku Pelajar" [ref=e1264]
+              - cell "Rp 4.414.552" [ref=e1265]
+              - cell "Detail" [ref=e1266]:
+                - link "Detail" [ref=e1268] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/184
+            - row "139 05/05/2025 20:00 Surya Perkakas Rp 3.841.144 Detail" [ref=e1269]:
+              - cell "139" [ref=e1270]
+              - cell "05/05/2025 20:00" [ref=e1271]
+              - cell "Surya Perkakas" [ref=e1272]
+              - cell "Rp 3.841.144" [ref=e1273]
+              - cell "Detail" [ref=e1274]:
+                - link "Detail" [ref=e1276] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/183
+            - row "140 05/05/2025 09:00 Surya Perkakas Rp 4.287.470 Detail" [ref=e1277]:
+              - cell "140" [ref=e1278]
+              - cell "05/05/2025 09:00" [ref=e1279]
+              - cell "Surya Perkakas" [ref=e1280]
+              - cell "Rp 4.287.470" [ref=e1281]
+              - cell "Detail" [ref=e1282]:
+                - link "Detail" [ref=e1284] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/182
+            - row "141 04/05/2025 20:00 Sahabat Multimedia Rp 4.722.339 Detail" [ref=e1285]:
+              - cell "141" [ref=e1286]
+              - cell "04/05/2025 20:00" [ref=e1287]
+              - cell "Sahabat Multimedia" [ref=e1288]
+              - cell "Rp 4.722.339" [ref=e1289]
+              - cell "Detail" [ref=e1290]:
+                - link "Detail" [ref=e1292] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/181
+            - row "142 03/05/2025 20:00 Bersih Jaya Rp 6.371.264 Detail" [ref=e1293]:
+              - cell "142" [ref=e1294]
+              - cell "03/05/2025 20:00" [ref=e1295]
+              - cell "Bersih Jaya" [ref=e1296]
+              - cell "Rp 6.371.264" [ref=e1297]
+              - cell "Detail" [ref=e1298]:
+                - link "Detail" [ref=e1300] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/180
+            - row "143 03/05/2025 12:00 Pramuka Mandiri Rp 5.762.608 Detail" [ref=e1301]:
+              - cell "143" [ref=e1302]
+              - cell "03/05/2025 12:00" [ref=e1303]
+              - cell "Pramuka Mandiri" [ref=e1304]
+              - cell "Rp 5.762.608" [ref=e1305]
+              - cell "Detail" [ref=e1306]:
+                - link "Detail" [ref=e1308] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/179
+            - row "144 02/05/2025 21:00 CV Mitra Kantor Rp 2.602.668 Detail" [ref=e1309]:
+              - cell "144" [ref=e1310]
+              - cell "02/05/2025 21:00" [ref=e1311]
+              - cell "CV Mitra Kantor" [ref=e1312]
+              - cell "Rp 2.602.668" [ref=e1313]
+              - cell "Detail" [ref=e1314]:
+                - link "Detail" [ref=e1316] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/178
+            - row "145 02/05/2025 13:00 Pramuka Mandiri Rp 488.156 Detail" [ref=e1317]:
+              - cell "145" [ref=e1318]
+              - cell "02/05/2025 13:00" [ref=e1319]
+              - cell "Pramuka Mandiri" [ref=e1320]
+              - cell "Rp 488.156" [ref=e1321]
+              - cell "Detail" [ref=e1322]:
+                - link "Detail" [ref=e1324] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/177
+            - row "146 01/05/2025 21:00 Prima Office Stationery Rp 4.593.471 Detail" [ref=e1325]:
+              - cell "146" [ref=e1326]
+              - cell "01/05/2025 21:00" [ref=e1327]
+              - cell "Prima Office Stationery" [ref=e1328]
+              - cell "Rp 4.593.471" [ref=e1329]
+              - cell "Detail" [ref=e1330]:
+                - link "Detail" [ref=e1332] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/176
+            - row "147 30/04/2025 23:00 Sport Center Solo Rp 1.966.900 Detail" [ref=e1333]:
+              - cell "147" [ref=e1334]
+              - cell "30/04/2025 23:00" [ref=e1335]
+              - cell "Sport Center Solo" [ref=e1336]
+              - cell "Rp 1.966.900" [ref=e1337]
+              - cell "Detail" [ref=e1338]:
+                - link "Detail" [ref=e1340] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/175
+            - row "148 30/04/2025 13:00 CV Mitra Kantor Rp 1.108.727 Detail" [ref=e1341]:
+              - cell "148" [ref=e1342]
+              - cell "30/04/2025 13:00" [ref=e1343]
+              - cell "CV Mitra Kantor" [ref=e1344]
+              - cell "Rp 1.108.727" [ref=e1345]
+              - cell "Detail" [ref=e1346]:
+                - link "Detail" [ref=e1348] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/174
+            - row "149 29/04/2025 14:00 Seni Kreatif Jaya Rp 6.149.081 Detail" [ref=e1349]:
+              - cell "149" [ref=e1350]
+              - cell "29/04/2025 14:00" [ref=e1351]
+              - cell "Seni Kreatif Jaya" [ref=e1352]
+              - cell "Rp 6.149.081" [ref=e1353]
+              - cell "Detail" [ref=e1354]:
+                - link "Detail" [ref=e1356] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/173
+            - row "150 29/04/2025 05:00 Global Tech Supply Rp 5.067.242 Detail" [ref=e1357]:
+              - cell "150" [ref=e1358]
+              - cell "29/04/2025 05:00" [ref=e1359]
+              - cell "Global Tech Supply" [ref=e1360]
+              - cell "Rp 5.067.242" [ref=e1361]
+              - cell "Detail" [ref=e1362]:
+                - link "Detail" [ref=e1364] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/172
+            - row "151 28/04/2025 06:00 Surya Perkakas Rp 4.366.719 Detail" [ref=e1365]:
+              - cell "151" [ref=e1366]
+              - cell "28/04/2025 06:00" [ref=e1367]
+              - cell "Surya Perkakas" [ref=e1368]
+              - cell "Rp 4.366.719" [ref=e1369]
+              - cell "Detail" [ref=e1370]:
+                - link "Detail" [ref=e1372] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/171
+            - row "152 27/04/2025 13:00 Toko Sinar Ilmu Rp 2.544.808 Detail" [ref=e1373]:
+              - cell "152" [ref=e1374]
+              - cell "27/04/2025 13:00" [ref=e1375]
+              - cell "Toko Sinar Ilmu" [ref=e1376]
+              - cell "Rp 2.544.808" [ref=e1377]
+              - cell "Detail" [ref=e1378]:
+                - link "Detail" [ref=e1380] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/170
+            - row "153 27/04/2025 02:00 Toko Buku Pelajar Rp 6.349.358 Detail" [ref=e1381]:
+              - cell "153" [ref=e1382]
+              - cell "27/04/2025 02:00" [ref=e1383]
+              - cell "Toko Buku Pelajar" [ref=e1384]
+              - cell "Rp 6.349.358" [ref=e1385]
+              - cell "Detail" [ref=e1386]:
+                - link "Detail" [ref=e1388] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/169
+            - row "154 26/04/2025 11:00 Prima Office Stationery Rp 3.967.852 Detail" [ref=e1389]:
+              - cell "154" [ref=e1390]
+              - cell "26/04/2025 11:00" [ref=e1391]
+              - cell "Prima Office Stationery" [ref=e1392]
+              - cell "Rp 3.967.852" [ref=e1393]
+              - cell "Detail" [ref=e1394]:
+                - link "Detail" [ref=e1396] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/168
+            - row "155 26/04/2025 04:00 Sport Center Solo Rp 2.429.340 Detail" [ref=e1397]:
+              - cell "155" [ref=e1398]
+              - cell "26/04/2025 04:00" [ref=e1399]
+              - cell "Sport Center Solo" [ref=e1400]
+              - cell "Rp 2.429.340" [ref=e1401]
+              - cell "Detail" [ref=e1402]:
+                - link "Detail" [ref=e1404] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/167
+            - row "156 25/04/2025 19:00 Lab Prima Sains Rp 2.367.444 Detail" [ref=e1405]:
+              - cell "156" [ref=e1406]
+              - cell "25/04/2025 19:00" [ref=e1407]
+              - cell "Lab Prima Sains" [ref=e1408]
+              - cell "Rp 2.367.444" [ref=e1409]
+              - cell "Detail" [ref=e1410]:
+                - link "Detail" [ref=e1412] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/166
+            - row "157 25/04/2025 00:00 Pramuka Mandiri Rp 436.817 Detail" [ref=e1413]:
+              - cell "157" [ref=e1414]
+              - cell "25/04/2025 00:00" [ref=e1415]
+              - cell "Pramuka Mandiri" [ref=e1416]
+              - cell "Rp 436.817" [ref=e1417]
+              - cell "Detail" [ref=e1418]:
+                - link "Detail" [ref=e1420] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/165
+            - row "158 24/04/2025 01:00 CV Mitra Kantor Rp 6.241.679 Detail" [ref=e1421]:
+              - cell "158" [ref=e1422]
+              - cell "24/04/2025 01:00" [ref=e1423]
+              - cell "CV Mitra Kantor" [ref=e1424]
+              - cell "Rp 6.241.679" [ref=e1425]
+              - cell "Detail" [ref=e1426]:
+                - link "Detail" [ref=e1428] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/164
+            - row "159 23/04/2025 18:00 Sahabat Multimedia Rp 1.839.204 Detail" [ref=e1429]:
+              - cell "159" [ref=e1430]
+              - cell "23/04/2025 18:00" [ref=e1431]
+              - cell "Sahabat Multimedia" [ref=e1432]
+              - cell "Rp 1.839.204" [ref=e1433]
+              - cell "Detail" [ref=e1434]:
+                - link "Detail" [ref=e1436] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/163
+            - row "160 23/04/2025 03:00 Sahabat Multimedia Rp 2.068.097 Detail" [ref=e1437]:
+              - cell "160" [ref=e1438]
+              - cell "23/04/2025 03:00" [ref=e1439]
+              - cell "Sahabat Multimedia" [ref=e1440]
+              - cell "Rp 2.068.097" [ref=e1441]
+              - cell "Detail" [ref=e1442]:
+                - link "Detail" [ref=e1444] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/162
+            - row "161 22/04/2025 21:00 Toko Buku Pelajar Rp 4.452.462 Detail" [ref=e1445]:
+              - cell "161" [ref=e1446]
+              - cell "22/04/2025 21:00" [ref=e1447]
+              - cell "Toko Buku Pelajar" [ref=e1448]
+              - cell "Rp 4.452.462" [ref=e1449]
+              - cell "Detail" [ref=e1450]:
+                - link "Detail" [ref=e1452] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/161
+            - row "162 22/04/2025 04:00 Toko Sinar Ilmu Rp 1.915.107 Detail" [ref=e1453]:
+              - cell "162" [ref=e1454]
+              - cell "22/04/2025 04:00" [ref=e1455]
+              - cell "Toko Sinar Ilmu" [ref=e1456]
+              - cell "Rp 1.915.107" [ref=e1457]
+              - cell "Detail" [ref=e1458]:
+                - link "Detail" [ref=e1460] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/160
+            - row "163 21/04/2025 10:00 Toko Sinar Ilmu Rp 5.399.036 Detail" [ref=e1461]:
+              - cell "163" [ref=e1462]
+              - cell "21/04/2025 10:00" [ref=e1463]
+              - cell "Toko Sinar Ilmu" [ref=e1464]
+              - cell "Rp 5.399.036" [ref=e1465]
+              - cell "Detail" [ref=e1466]:
+                - link "Detail" [ref=e1468] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/159
+            - row "164 21/04/2025 00:00 Sentra Perpustakaan Rp 1.313.627 Detail" [ref=e1469]:
+              - cell "164" [ref=e1470]
+              - cell "21/04/2025 00:00" [ref=e1471]
+              - cell "Sentra Perpustakaan" [ref=e1472]
+              - cell "Rp 1.313.627" [ref=e1473]
+              - cell "Detail" [ref=e1474]:
+                - link "Detail" [ref=e1476] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/158
+            - row "165 20/04/2025 08:00 CV Mitra Kantor Rp 2.524.712 Detail" [ref=e1477]:
+              - cell "165" [ref=e1478]
+              - cell "20/04/2025 08:00" [ref=e1479]
+              - cell "CV Mitra Kantor" [ref=e1480]
+              - cell "Rp 2.524.712" [ref=e1481]
+              - cell "Detail" [ref=e1482]:
+                - link "Detail" [ref=e1484] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/157
+            - row "166 19/04/2025 19:00 Sentra Perpustakaan Rp 1.299.903 Detail" [ref=e1485]:
+              - cell "166" [ref=e1486]
+              - cell "19/04/2025 19:00" [ref=e1487]
+              - cell "Sentra Perpustakaan" [ref=e1488]
+              - cell "Rp 1.299.903" [ref=e1489]
+              - cell "Detail" [ref=e1490]:
+                - link "Detail" [ref=e1492] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/156
+            - row "167 19/04/2025 00:00 Seni Kreatif Jaya Rp 4.091.773 Detail" [ref=e1493]:
+              - cell "167" [ref=e1494]
+              - cell "19/04/2025 00:00" [ref=e1495]
+              - cell "Seni Kreatif Jaya" [ref=e1496]
+              - cell "Rp 4.091.773" [ref=e1497]
+              - cell "Detail" [ref=e1498]:
+                - link "Detail" [ref=e1500] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/155
+            - row "168 18/04/2025 04:00 Sahabat Multimedia Rp 5.186.443 Detail" [ref=e1501]:
+              - cell "168" [ref=e1502]
+              - cell "18/04/2025 04:00" [ref=e1503]
+              - cell "Sahabat Multimedia" [ref=e1504]
+              - cell "Rp 5.186.443" [ref=e1505]
+              - cell "Detail" [ref=e1506]:
+                - link "Detail" [ref=e1508] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/154
+            - row "169 17/04/2025 11:00 Surya Perkakas Rp 5.138.448 Detail" [ref=e1509]:
+              - cell "169" [ref=e1510]
+              - cell "17/04/2025 11:00" [ref=e1511]
+              - cell "Surya Perkakas" [ref=e1512]
+              - cell "Rp 5.138.448" [ref=e1513]
+              - cell "Detail" [ref=e1514]:
+                - link "Detail" [ref=e1516] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/153
+            - row "170 16/04/2025 17:00 Toko Serba Sekolah Rp 5.589.559 Detail" [ref=e1517]:
+              - cell "170" [ref=e1518]
+              - cell "16/04/2025 17:00" [ref=e1519]
+              - cell "Toko Serba Sekolah" [ref=e1520]
+              - cell "Rp 5.589.559" [ref=e1521]
+              - cell "Detail" [ref=e1522]:
+                - link "Detail" [ref=e1524] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/152
+            - row "171 16/04/2025 07:00 PT Edukasi Nusantara Rp 756.456 Detail" [ref=e1525]:
+              - cell "171" [ref=e1526]
+              - cell "16/04/2025 07:00" [ref=e1527]
+              - cell "PT Edukasi Nusantara" [ref=e1528]
+              - cell "Rp 756.456" [ref=e1529]
+              - cell "Detail" [ref=e1530]:
+                - link "Detail" [ref=e1532] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/151
+            - row "172 15/04/2025 21:00 Sport Center Solo Rp 1.830.702 Detail" [ref=e1533]:
+              - cell "172" [ref=e1534]
+              - cell "15/04/2025 21:00" [ref=e1535]
+              - cell "Sport Center Solo" [ref=e1536]
+              - cell "Rp 1.830.702" [ref=e1537]
+              - cell "Detail" [ref=e1538]:
+                - link "Detail" [ref=e1540] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/150
+            - row "173 14/04/2025 21:00 PT Edukasi Nusantara Rp 2.216.787 Detail" [ref=e1541]:
+              - cell "173" [ref=e1542]
+              - cell "14/04/2025 21:00" [ref=e1543]
+              - cell "PT Edukasi Nusantara" [ref=e1544]
+              - cell "Rp 2.216.787" [ref=e1545]
+              - cell "Detail" [ref=e1546]:
+                - link "Detail" [ref=e1548] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/149
+            - row "174 14/04/2025 04:00 Sentra Perpustakaan Rp 354.282 Detail" [ref=e1549]:
+              - cell "174" [ref=e1550]
+              - cell "14/04/2025 04:00" [ref=e1551]
+              - cell "Sentra Perpustakaan" [ref=e1552]
+              - cell "Rp 354.282" [ref=e1553]
+              - cell "Detail" [ref=e1554]:
+                - link "Detail" [ref=e1556] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/148
+            - row "175 13/04/2025 08:00 Sahabat Multimedia Rp 5.636.097 Detail" [ref=e1557]:
+              - cell "175" [ref=e1558]
+              - cell "13/04/2025 08:00" [ref=e1559]
+              - cell "Sahabat Multimedia" [ref=e1560]
+              - cell "Rp 5.636.097" [ref=e1561]
+              - cell "Detail" [ref=e1562]:
+                - link "Detail" [ref=e1564] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/147
+            - row "176 12/04/2025 10:00 Global Tech Supply Rp 791.590 Detail" [ref=e1565]:
+              - cell "176" [ref=e1566]
+              - cell "12/04/2025 10:00" [ref=e1567]
+              - cell "Global Tech Supply" [ref=e1568]
+              - cell "Rp 791.590" [ref=e1569]
+              - cell "Detail" [ref=e1570]:
+                - link "Detail" [ref=e1572] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/146
+            - row "177 12/04/2025 03:00 Media Kreasi Digital Rp 5.421.483 Detail" [ref=e1573]:
+              - cell "177" [ref=e1574]
+              - cell "12/04/2025 03:00" [ref=e1575]
+              - cell "Media Kreasi Digital" [ref=e1576]
+              - cell "Rp 5.421.483" [ref=e1577]
+              - cell "Detail" [ref=e1578]:
+                - link "Detail" [ref=e1580] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/145
+            - row "178 11/04/2025 16:00 Seni Kreatif Jaya Rp 1.999.687 Detail" [ref=e1581]:
+              - cell "178" [ref=e1582]
+              - cell "11/04/2025 16:00" [ref=e1583]
+              - cell "Seni Kreatif Jaya" [ref=e1584]
+              - cell "Rp 1.999.687" [ref=e1585]
+              - cell "Detail" [ref=e1586]:
+                - link "Detail" [ref=e1588] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/144
+            - row "179 10/04/2025 23:00 PT Edukasi Nusantara Rp 774.035 Detail" [ref=e1589]:
+              - cell "179" [ref=e1590]
+              - cell "10/04/2025 23:00" [ref=e1591]
+              - cell "PT Edukasi Nusantara" [ref=e1592]
+              - cell "Rp 774.035" [ref=e1593]
+              - cell "Detail" [ref=e1594]:
+                - link "Detail" [ref=e1596] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/143
+            - row "180 10/04/2025 11:00 Lab Prima Sains Rp 3.550.937 Detail" [ref=e1597]:
+              - cell "180" [ref=e1598]
+              - cell "10/04/2025 11:00" [ref=e1599]
+              - cell "Lab Prima Sains" [ref=e1600]
+              - cell "Rp 3.550.937" [ref=e1601]
+              - cell "Detail" [ref=e1602]:
+                - link "Detail" [ref=e1604] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/142
+            - row "181 09/04/2025 11:00 Sport Center Solo Rp 1.774.053 Detail" [ref=e1605]:
+              - cell "181" [ref=e1606]
+              - cell "09/04/2025 11:00" [ref=e1607]
+              - cell "Sport Center Solo" [ref=e1608]
+              - cell "Rp 1.774.053" [ref=e1609]
+              - cell "Detail" [ref=e1610]:
+                - link "Detail" [ref=e1612] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/141
+            - row "182 08/04/2025 15:00 CV Mitra Kantor Rp 5.605.166 Detail" [ref=e1613]:
+              - cell "182" [ref=e1614]
+              - cell "08/04/2025 15:00" [ref=e1615]
+              - cell "CV Mitra Kantor" [ref=e1616]
+              - cell "Rp 5.605.166" [ref=e1617]
+              - cell "Detail" [ref=e1618]:
+                - link "Detail" [ref=e1620] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/140
+            - row "183 08/04/2025 03:00 Bersih Jaya Rp 3.329.899 Detail" [ref=e1621]:
+              - cell "183" [ref=e1622]
+              - cell "08/04/2025 03:00" [ref=e1623]
+              - cell "Bersih Jaya" [ref=e1624]
+              - cell "Rp 3.329.899" [ref=e1625]
+              - cell "Detail" [ref=e1626]:
+                - link "Detail" [ref=e1628] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/139
+            - row "184 07/04/2025 12:00 Bersih Jaya Rp 1.864.616 Detail" [ref=e1629]:
+              - cell "184" [ref=e1630]
+              - cell "07/04/2025 12:00" [ref=e1631]
+              - cell "Bersih Jaya" [ref=e1632]
+              - cell "Rp 1.864.616" [ref=e1633]
+              - cell "Detail" [ref=e1634]:
+                - link "Detail" [ref=e1636] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/138
+            - row "185 06/04/2025 12:00 Lab Prima Sains Rp 2.285.455 Detail" [ref=e1637]:
+              - cell "185" [ref=e1638]
+              - cell "06/04/2025 12:00" [ref=e1639]
+              - cell "Lab Prima Sains" [ref=e1640]
+              - cell "Rp 2.285.455" [ref=e1641]
+              - cell "Detail" [ref=e1642]:
+                - link "Detail" [ref=e1644] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/137
+            - row "186 05/04/2025 17:00 Sentra Perpustakaan Rp 3.507.028 Detail" [ref=e1645]:
+              - cell "186" [ref=e1646]
+              - cell "05/04/2025 17:00" [ref=e1647]
+              - cell "Sentra Perpustakaan" [ref=e1648]
+              - cell "Rp 3.507.028" [ref=e1649]
+              - cell "Detail" [ref=e1650]:
+                - link "Detail" [ref=e1652] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/136
+            - row "187 05/04/2025 08:00 Sahabat Multimedia Rp 555.168 Detail" [ref=e1653]:
+              - cell "187" [ref=e1654]
+              - cell "05/04/2025 08:00" [ref=e1655]
+              - cell "Sahabat Multimedia" [ref=e1656]
+              - cell "Rp 555.168" [ref=e1657]
+              - cell "Detail" [ref=e1658]:
+                - link "Detail" [ref=e1660] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/135
+            - row "188 04/04/2025 19:00 Prima Office Stationery Rp 2.219.807 Detail" [ref=e1661]:
+              - cell "188" [ref=e1662]
+              - cell "04/04/2025 19:00" [ref=e1663]
+              - cell "Prima Office Stationery" [ref=e1664]
+              - cell "Rp 2.219.807" [ref=e1665]
+              - cell "Detail" [ref=e1666]:
+                - link "Detail" [ref=e1668] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/134
+            - row "189 04/04/2025 01:00 Toko Sinar Ilmu Rp 3.706.314 Detail" [ref=e1669]:
+              - cell "189" [ref=e1670]
+              - cell "04/04/2025 01:00" [ref=e1671]
+              - cell "Toko Sinar Ilmu" [ref=e1672]
+              - cell "Rp 3.706.314" [ref=e1673]
+              - cell "Detail" [ref=e1674]:
+                - link "Detail" [ref=e1676] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/133
+            - row "190 03/04/2025 11:00 Toko Serba Sekolah Rp 3.184.709 Detail" [ref=e1677]:
+              - cell "190" [ref=e1678]
+              - cell "03/04/2025 11:00" [ref=e1679]
+              - cell "Toko Serba Sekolah" [ref=e1680]
+              - cell "Rp 3.184.709" [ref=e1681]
+              - cell "Detail" [ref=e1682]:
+                - link "Detail" [ref=e1684] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/132
+            - row "191 03/04/2025 02:00 Sentra Perpustakaan Rp 1.459.564 Detail" [ref=e1685]:
+              - cell "191" [ref=e1686]
+              - cell "03/04/2025 02:00" [ref=e1687]
+              - cell "Sentra Perpustakaan" [ref=e1688]
+              - cell "Rp 1.459.564" [ref=e1689]
+              - cell "Detail" [ref=e1690]:
+                - link "Detail" [ref=e1692] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/131
+            - row "192 02/04/2025 03:00 Global Tech Supply Rp 1.170.050 Detail" [ref=e1693]:
+              - cell "192" [ref=e1694]
+              - cell "02/04/2025 03:00" [ref=e1695]
+              - cell "Global Tech Supply" [ref=e1696]
+              - cell "Rp 1.170.050" [ref=e1697]
+              - cell "Detail" [ref=e1698]:
+                - link "Detail" [ref=e1700] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/130
+            - row "193 01/04/2025 17:00 Pramuka Mandiri Rp 996.634 Detail" [ref=e1701]:
+              - cell "193" [ref=e1702]
+              - cell "01/04/2025 17:00" [ref=e1703]
+              - cell "Pramuka Mandiri" [ref=e1704]
+              - cell "Rp 996.634" [ref=e1705]
+              - cell "Detail" [ref=e1706]:
+                - link "Detail" [ref=e1708] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/129
+            - row "194 01/04/2025 03:00 Surya Perkakas Rp 6.480.452 Detail" [ref=e1709]:
+              - cell "194" [ref=e1710]
+              - cell "01/04/2025 03:00" [ref=e1711]
+              - cell "Surya Perkakas" [ref=e1712]
+              - cell "Rp 6.480.452" [ref=e1713]
+              - cell "Detail" [ref=e1714]:
+                - link "Detail" [ref=e1716] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/128
+            - row "195 31/03/2025 09:00 Lab Prima Sains Rp 4.088.839 Detail" [ref=e1717]:
+              - cell "195" [ref=e1718]
+              - cell "31/03/2025 09:00" [ref=e1719]
+              - cell "Lab Prima Sains" [ref=e1720]
+              - cell "Rp 4.088.839" [ref=e1721]
+              - cell "Detail" [ref=e1722]:
+                - link "Detail" [ref=e1724] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/127
+            - row "196 30/03/2025 13:00 Lab Prima Sains Rp 6.396.617 Detail" [ref=e1725]:
+              - cell "196" [ref=e1726]
+              - cell "30/03/2025 13:00" [ref=e1727]
+              - cell "Lab Prima Sains" [ref=e1728]
+              - cell "Rp 6.396.617" [ref=e1729]
+              - cell "Detail" [ref=e1730]:
+                - link "Detail" [ref=e1732] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/126
+            - row "197 30/03/2025 04:00 Sentra Perpustakaan Rp 6.104.881 Detail" [ref=e1733]:
+              - cell "197" [ref=e1734]
+              - cell "30/03/2025 04:00" [ref=e1735]
+              - cell "Sentra Perpustakaan" [ref=e1736]
+              - cell "Rp 6.104.881" [ref=e1737]
+              - cell "Detail" [ref=e1738]:
+                - link "Detail" [ref=e1740] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/125
+            - row "198 29/03/2025 09:00 Global Tech Supply Rp 4.549.482 Detail" [ref=e1741]:
+              - cell "198" [ref=e1742]
+              - cell "29/03/2025 09:00" [ref=e1743]
+              - cell "Global Tech Supply" [ref=e1744]
+              - cell "Rp 4.549.482" [ref=e1745]
+              - cell "Detail" [ref=e1746]:
+                - link "Detail" [ref=e1748] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/124
+            - row "199 28/03/2025 16:00 Sentra Perpustakaan Rp 1.283.818 Detail" [ref=e1749]:
+              - cell "199" [ref=e1750]
+              - cell "28/03/2025 16:00" [ref=e1751]
+              - cell "Sentra Perpustakaan" [ref=e1752]
+              - cell "Rp 1.283.818" [ref=e1753]
+              - cell "Detail" [ref=e1754]:
+                - link "Detail" [ref=e1756] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/123
+            - row "200 28/03/2025 05:00 Toko Serba Sekolah Rp 5.396.492 Detail" [ref=e1757]:
+              - cell "200" [ref=e1758]
+              - cell "28/03/2025 05:00" [ref=e1759]
+              - cell "Toko Serba Sekolah" [ref=e1760]
+              - cell "Rp 5.396.492" [ref=e1761]
+              - cell "Detail" [ref=e1762]:
+                - link "Detail" [ref=e1764] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/122
+            - row "201 27/03/2025 05:00 Sehat Sentosa Rp 966.407 Detail" [ref=e1765]:
+              - cell "201" [ref=e1766]
+              - cell "27/03/2025 05:00" [ref=e1767]
+              - cell "Sehat Sentosa" [ref=e1768]
+              - cell "Rp 966.407" [ref=e1769]
+              - cell "Detail" [ref=e1770]:
+                - link "Detail" [ref=e1772] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/121
+            - row "202 26/03/2025 18:00 Toko Serba Sekolah Rp 2.064.272 Detail" [ref=e1773]:
+              - cell "202" [ref=e1774]
+              - cell "26/03/2025 18:00" [ref=e1775]
+              - cell "Toko Serba Sekolah" [ref=e1776]
+              - cell "Rp 2.064.272" [ref=e1777]
+              - cell "Detail" [ref=e1778]:
+                - link "Detail" [ref=e1780] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/120
+            - row "203 25/03/2025 22:00 Lab Prima Sains Rp 4.437.747 Detail" [ref=e1781]:
+              - cell "203" [ref=e1782]
+              - cell "25/03/2025 22:00" [ref=e1783]
+              - cell "Lab Prima Sains" [ref=e1784]
+              - cell "Rp 4.437.747" [ref=e1785]
+              - cell "Detail" [ref=e1786]:
+                - link "Detail" [ref=e1788] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/119
+            - row "204 25/03/2025 02:00 Toko Serba Sekolah Rp 4.545.801 Detail" [ref=e1789]:
+              - cell "204" [ref=e1790]
+              - cell "25/03/2025 02:00" [ref=e1791]
+              - cell "Toko Serba Sekolah" [ref=e1792]
+              - cell "Rp 4.545.801" [ref=e1793]
+              - cell "Detail" [ref=e1794]:
+                - link "Detail" [ref=e1796] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/118
+            - row "205 24/03/2025 03:00 CV Mitra Kantor Rp 1.032.789 Detail" [ref=e1797]:
+              - cell "205" [ref=e1798]
+              - cell "24/03/2025 03:00" [ref=e1799]
+              - cell "CV Mitra Kantor" [ref=e1800]
+              - cell "Rp 1.032.789" [ref=e1801]
+              - cell "Detail" [ref=e1802]:
+                - link "Detail" [ref=e1804] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/117
+            - row "206 23/03/2025 05:00 Sentra Perpustakaan Rp 5.683.239 Detail" [ref=e1805]:
+              - cell "206" [ref=e1806]
+              - cell "23/03/2025 05:00" [ref=e1807]
+              - cell "Sentra Perpustakaan" [ref=e1808]
+              - cell "Rp 5.683.239" [ref=e1809]
+              - cell "Detail" [ref=e1810]:
+                - link "Detail" [ref=e1812] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/116
+            - row "207 22/03/2025 23:00 CV Mitra Kantor Rp 4.829.151 Detail" [ref=e1813]:
+              - cell "207" [ref=e1814]
+              - cell "22/03/2025 23:00" [ref=e1815]
+              - cell "CV Mitra Kantor" [ref=e1816]
+              - cell "Rp 4.829.151" [ref=e1817]
+              - cell "Detail" [ref=e1818]:
+                - link "Detail" [ref=e1820] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/115
+            - row "208 22/03/2025 08:00 Lab Prima Sains Rp 4.116.143 Detail" [ref=e1821]:
+              - cell "208" [ref=e1822]
+              - cell "22/03/2025 08:00" [ref=e1823]
+              - cell "Lab Prima Sains" [ref=e1824]
+              - cell "Rp 4.116.143" [ref=e1825]
+              - cell "Detail" [ref=e1826]:
+                - link "Detail" [ref=e1828] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/114
+            - row "209 21/03/2025 17:00 Sahabat Multimedia Rp 5.398.482 Detail" [ref=e1829]:
+              - cell "209" [ref=e1830]
+              - cell "21/03/2025 17:00" [ref=e1831]
+              - cell "Sahabat Multimedia" [ref=e1832]
+              - cell "Rp 5.398.482" [ref=e1833]
+              - cell "Detail" [ref=e1834]:
+                - link "Detail" [ref=e1836] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/113
+            - row "210 21/03/2025 09:00 Bersih Jaya Rp 5.728.908 Detail" [ref=e1837]:
+              - cell "210" [ref=e1838]
+              - cell "21/03/2025 09:00" [ref=e1839]
+              - cell "Bersih Jaya" [ref=e1840]
+              - cell "Rp 5.728.908" [ref=e1841]
+              - cell "Detail" [ref=e1842]:
+                - link "Detail" [ref=e1844] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/112
+            - row "211 20/03/2025 09:00 Lab Prima Sains Rp 1.281.956 Detail" [ref=e1845]:
+              - cell "211" [ref=e1846]
+              - cell "20/03/2025 09:00" [ref=e1847]
+              - cell "Lab Prima Sains" [ref=e1848]
+              - cell "Rp 1.281.956" [ref=e1849]
+              - cell "Detail" [ref=e1850]:
+                - link "Detail" [ref=e1852] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/111
+            - row "212 19/03/2025 21:00 Toko Sinar Ilmu Rp 2.405.472 Detail" [ref=e1853]:
+              - cell "212" [ref=e1854]
+              - cell "19/03/2025 21:00" [ref=e1855]
+              - cell "Toko Sinar Ilmu" [ref=e1856]
+              - cell "Rp 2.405.472" [ref=e1857]
+              - cell "Detail" [ref=e1858]:
+                - link "Detail" [ref=e1860] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/110
+            - row "213 19/03/2025 03:00 Toko Sinar Ilmu Rp 2.421.039 Detail" [ref=e1861]:
+              - cell "213" [ref=e1862]
+              - cell "19/03/2025 03:00" [ref=e1863]
+              - cell "Toko Sinar Ilmu" [ref=e1864]
+              - cell "Rp 2.421.039" [ref=e1865]
+              - cell "Detail" [ref=e1866]:
+                - link "Detail" [ref=e1868] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/109
+            - row "214 18/03/2025 21:00 Seni Kreatif Jaya Rp 2.347.277 Detail" [ref=e1869]:
+              - cell "214" [ref=e1870]
+              - cell "18/03/2025 21:00" [ref=e1871]
+              - cell "Seni Kreatif Jaya" [ref=e1872]
+              - cell "Rp 2.347.277" [ref=e1873]
+              - cell "Detail" [ref=e1874]:
+                - link "Detail" [ref=e1876] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/108
+            - row "215 18/03/2025 04:00 Toko Buku Pelajar Rp 4.841.616 Detail" [ref=e1877]:
+              - cell "215" [ref=e1878]
+              - cell "18/03/2025 04:00" [ref=e1879]
+              - cell "Toko Buku Pelajar" [ref=e1880]
+              - cell "Rp 4.841.616" [ref=e1881]
+              - cell "Detail" [ref=e1882]:
+                - link "Detail" [ref=e1884] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/107
+            - row "216 17/03/2025 14:00 Toko Buku Pelajar Rp 726.574 Detail" [ref=e1885]:
+              - cell "216" [ref=e1886]
+              - cell "17/03/2025 14:00" [ref=e1887]
+              - cell "Toko Buku Pelajar" [ref=e1888]
+              - cell "Rp 726.574" [ref=e1889]
+              - cell "Detail" [ref=e1890]:
+                - link "Detail" [ref=e1892] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/106
+            - row "217 16/03/2025 22:00 Sehat Sentosa Rp 4.575.369 Detail" [ref=e1893]:
+              - cell "217" [ref=e1894]
+              - cell "16/03/2025 22:00" [ref=e1895]
+              - cell "Sehat Sentosa" [ref=e1896]
+              - cell "Rp 4.575.369" [ref=e1897]
+              - cell "Detail" [ref=e1898]:
+                - link "Detail" [ref=e1900] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/105
+            - row "218 16/03/2025 05:00 Pramuka Mandiri Rp 3.194.582 Detail" [ref=e1901]:
+              - cell "218" [ref=e1902]
+              - cell "16/03/2025 05:00" [ref=e1903]
+              - cell "Pramuka Mandiri" [ref=e1904]
+              - cell "Rp 3.194.582" [ref=e1905]
+              - cell "Detail" [ref=e1906]:
+                - link "Detail" [ref=e1908] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/104
+            - row "219 15/03/2025 11:00 Prima Office Stationery Rp 5.593.116 Detail" [ref=e1909]:
+              - cell "219" [ref=e1910]
+              - cell "15/03/2025 11:00" [ref=e1911]
+              - cell "Prima Office Stationery" [ref=e1912]
+              - cell "Rp 5.593.116" [ref=e1913]
+              - cell "Detail" [ref=e1914]:
+                - link "Detail" [ref=e1916] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/103
+            - row "220 14/03/2025 12:00 Lab Prima Sains Rp 4.863.255 Detail" [ref=e1917]:
+              - cell "220" [ref=e1918]
+              - cell "14/03/2025 12:00" [ref=e1919]
+              - cell "Lab Prima Sains" [ref=e1920]
+              - cell "Rp 4.863.255" [ref=e1921]
+              - cell "Detail" [ref=e1922]:
+                - link "Detail" [ref=e1924] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/102
+            - row "221 14/03/2025 06:00 Seni Kreatif Jaya Rp 2.635.694 Detail" [ref=e1925]:
+              - cell "221" [ref=e1926]
+              - cell "14/03/2025 06:00" [ref=e1927]
+              - cell "Seni Kreatif Jaya" [ref=e1928]
+              - cell "Rp 2.635.694" [ref=e1929]
+              - cell "Detail" [ref=e1930]:
+                - link "Detail" [ref=e1932] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/101
+            - row "222 13/03/2025 07:00 Sport Center Solo Rp 5.570.565 Detail" [ref=e1933]:
+              - cell "222" [ref=e1934]
+              - cell "13/03/2025 07:00" [ref=e1935]
+              - cell "Sport Center Solo" [ref=e1936]
+              - cell "Rp 5.570.565" [ref=e1937]
+              - cell "Detail" [ref=e1938]:
+                - link "Detail" [ref=e1940] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/100
+            - row "223 13/03/2025 01:00 Sentra Perpustakaan Rp 2.049.378 Detail" [ref=e1941]:
+              - cell "223" [ref=e1942]
+              - cell "13/03/2025 01:00" [ref=e1943]
+              - cell "Sentra Perpustakaan" [ref=e1944]
+              - cell "Rp 2.049.378" [ref=e1945]
+              - cell "Detail" [ref=e1946]:
+                - link "Detail" [ref=e1948] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/99
+            - row "224 12/03/2025 17:00 Toko Serba Sekolah Rp 3.532.829 Detail" [ref=e1949]:
+              - cell "224" [ref=e1950]
+              - cell "12/03/2025 17:00" [ref=e1951]
+              - cell "Toko Serba Sekolah" [ref=e1952]
+              - cell "Rp 3.532.829" [ref=e1953]
+              - cell "Detail" [ref=e1954]:
+                - link "Detail" [ref=e1956] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/98
+            - row "225 12/03/2025 03:00 Lab Prima Sains Rp 4.794.633 Detail" [ref=e1957]:
+              - cell "225" [ref=e1958]
+              - cell "12/03/2025 03:00" [ref=e1959]
+              - cell "Lab Prima Sains" [ref=e1960]
+              - cell "Rp 4.794.633" [ref=e1961]
+              - cell "Detail" [ref=e1962]:
+                - link "Detail" [ref=e1964] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/97
+            - row "226 11/03/2025 17:00 Sahabat Multimedia Rp 1.116.935 Detail" [ref=e1965]:
+              - cell "226" [ref=e1966]
+              - cell "11/03/2025 17:00" [ref=e1967]
+              - cell "Sahabat Multimedia" [ref=e1968]
+              - cell "Rp 1.116.935" [ref=e1969]
+              - cell "Detail" [ref=e1970]:
+                - link "Detail" [ref=e1972] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/96
+            - row "227 10/03/2025 21:00 Toko Serba Sekolah Rp 2.978.633 Detail" [ref=e1973]:
+              - cell "227" [ref=e1974]
+              - cell "10/03/2025 21:00" [ref=e1975]
+              - cell "Toko Serba Sekolah" [ref=e1976]
+              - cell "Rp 2.978.633" [ref=e1977]
+              - cell "Detail" [ref=e1978]:
+                - link "Detail" [ref=e1980] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/95
+            - row "228 10/03/2025 05:00 Surya Perkakas Rp 1.567.042 Detail" [ref=e1981]:
+              - cell "228" [ref=e1982]
+              - cell "10/03/2025 05:00" [ref=e1983]
+              - cell "Surya Perkakas" [ref=e1984]
+              - cell "Rp 1.567.042" [ref=e1985]
+              - cell "Detail" [ref=e1986]:
+                - link "Detail" [ref=e1988] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/94
+            - row "229 09/03/2025 06:00 Koperasi Pendidikan Rp 6.158.163 Detail" [ref=e1989]:
+              - cell "229" [ref=e1990]
+              - cell "09/03/2025 06:00" [ref=e1991]
+              - cell "Koperasi Pendidikan" [ref=e1992]
+              - cell "Rp 6.158.163" [ref=e1993]
+              - cell "Detail" [ref=e1994]:
+                - link "Detail" [ref=e1996] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/93
+            - row "230 08/03/2025 16:00 Koperasi Pendidikan Rp 1.318.846 Detail" [ref=e1997]:
+              - cell "230" [ref=e1998]
+              - cell "08/03/2025 16:00" [ref=e1999]
+              - cell "Koperasi Pendidikan" [ref=e2000]
+              - cell "Rp 1.318.846" [ref=e2001]
+              - cell "Detail" [ref=e2002]:
+                - link "Detail" [ref=e2004] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/92
+            - row "231 07/03/2025 20:00 Seni Kreatif Jaya Rp 6.467.276 Detail" [ref=e2005]:
+              - cell "231" [ref=e2006]
+              - cell "07/03/2025 20:00" [ref=e2007]
+              - cell "Seni Kreatif Jaya" [ref=e2008]
+              - cell "Rp 6.467.276" [ref=e2009]
+              - cell "Detail" [ref=e2010]:
+                - link "Detail" [ref=e2012] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/91
+            - row "232 06/03/2025 23:00 Seni Kreatif Jaya Cabang 5 Rp 3.181.923 Detail" [ref=e2013]:
+              - cell "232" [ref=e2014]
+              - cell "06/03/2025 23:00" [ref=e2015]
+              - cell "Seni Kreatif Jaya Cabang 5" [ref=e2016]
+              - cell "Rp 3.181.923" [ref=e2017]
+              - cell "Detail" [ref=e2018]:
+                - link "Detail" [ref=e2020] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/90
+            - row "233 06/03/2025 06:00 Global Tech Supply Cabang 4 Rp 3.719.619 Detail" [ref=e2021]:
+              - cell "233" [ref=e2022]
+              - cell "06/03/2025 06:00" [ref=e2023]
+              - cell "Global Tech Supply Cabang 4" [ref=e2024]
+              - cell "Rp 3.719.619" [ref=e2025]
+              - cell "Detail" [ref=e2026]:
+                - link "Detail" [ref=e2028] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/89
+            - row "234 05/03/2025 10:00 Prima Office Stationery Cabang 3 Rp 3.720.994 Detail" [ref=e2029]:
+              - cell "234" [ref=e2030]
+              - cell "05/03/2025 10:00" [ref=e2031]
+              - cell "Prima Office Stationery Cabang 3" [ref=e2032]
+              - cell "Rp 3.720.994" [ref=e2033]
+              - cell "Detail" [ref=e2034]:
+                - link "Detail" [ref=e2036] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/88
+            - row "235 04/03/2025 20:00 Media Kreasi Digital Cabang 2 Rp 6.057.506 Detail" [ref=e2037]:
+              - cell "235" [ref=e2038]
+              - cell "04/03/2025 20:00" [ref=e2039]
+              - cell "Media Kreasi Digital Cabang 2" [ref=e2040]
+              - cell "Rp 6.057.506" [ref=e2041]
+              - cell "Detail" [ref=e2042]:
+                - link "Detail" [ref=e2044] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/87
+            - row "236 04/03/2025 01:00 Sahabat Multimedia Cabang 1 Rp 728.811 Detail" [ref=e2045]:
+              - cell "236" [ref=e2046]
+              - cell "04/03/2025 01:00" [ref=e2047]
+              - cell "Sahabat Multimedia Cabang 1" [ref=e2048]
+              - cell "Rp 728.811" [ref=e2049]
+              - cell "Detail" [ref=e2050]:
+                - link "Detail" [ref=e2052] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/86
+            - row "237 03/03/2025 16:00 Surya Perkakas Cabang 5 Rp 4.814.991 Detail" [ref=e2053]:
+              - cell "237" [ref=e2054]
+              - cell "03/03/2025 16:00" [ref=e2055]
+              - cell "Surya Perkakas Cabang 5" [ref=e2056]
+              - cell "Rp 4.814.991" [ref=e2057]
+              - cell "Detail" [ref=e2058]:
+                - link "Detail" [ref=e2060] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/85
+            - row "238 02/03/2025 20:00 Seni Kreatif Jaya Cabang 4 Rp 3.794.818 Detail" [ref=e2061]:
+              - cell "238" [ref=e2062]
+              - cell "02/03/2025 20:00" [ref=e2063]
+              - cell "Seni Kreatif Jaya Cabang 4" [ref=e2064]
+              - cell "Rp 3.794.818" [ref=e2065]
+              - cell "Detail" [ref=e2066]:
+                - link "Detail" [ref=e2068] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/84
+            - row "239 02/03/2025 03:00 Seni Kreatif Jaya Cabang 3 Rp 5.029.805 Detail" [ref=e2069]:
+              - cell "239" [ref=e2070]
+              - cell "02/03/2025 03:00" [ref=e2071]
+              - cell "Seni Kreatif Jaya Cabang 3" [ref=e2072]
+              - cell "Rp 5.029.805" [ref=e2073]
+              - cell "Detail" [ref=e2074]:
+                - link "Detail" [ref=e2076] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/83
+            - row "240 01/03/2025 13:00 Prima Office Stationery Cabang 2 Rp 2.318.024 Detail" [ref=e2077]:
+              - cell "240" [ref=e2078]
+              - cell "01/03/2025 13:00" [ref=e2079]
+              - cell "Prima Office Stationery Cabang 2" [ref=e2080]
+              - cell "Rp 2.318.024" [ref=e2081]
+              - cell "Detail" [ref=e2082]:
+                - link "Detail" [ref=e2084] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/82
+            - row "241 01/03/2025 01:00 Prima Office Stationery Cabang 1 Rp 3.430.672 Detail" [ref=e2085]:
+              - cell "241" [ref=e2086]
+              - cell "01/03/2025 01:00" [ref=e2087]
+              - cell "Prima Office Stationery Cabang 1" [ref=e2088]
+              - cell "Rp 3.430.672" [ref=e2089]
+              - cell "Detail" [ref=e2090]:
+                - link "Detail" [ref=e2092] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/81
+            - row "242 28/02/2025 03:00 Pramuka Mandiri Cabang 5 Rp 4.843.365 Detail" [ref=e2093]:
+              - cell "242" [ref=e2094]
+              - cell "28/02/2025 03:00" [ref=e2095]
+              - cell "Pramuka Mandiri Cabang 5" [ref=e2096]
+              - cell "Rp 4.843.365" [ref=e2097]
+              - cell "Detail" [ref=e2098]:
+                - link "Detail" [ref=e2100] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/80
+            - row "243 27/02/2025 15:00 Pramuka Mandiri Cabang 4 Rp 4.637.945 Detail" [ref=e2101]:
+              - cell "243" [ref=e2102]
+              - cell "27/02/2025 15:00" [ref=e2103]
+              - cell "Pramuka Mandiri Cabang 4" [ref=e2104]
+              - cell "Rp 4.637.945" [ref=e2105]
+              - cell "Detail" [ref=e2106]:
+                - link "Detail" [ref=e2108] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/79
+            - row "244 27/02/2025 05:00 Prima Office Stationery Cabang 3 Rp 3.100.434 Detail" [ref=e2109]:
+              - cell "244" [ref=e2110]
+              - cell "27/02/2025 05:00" [ref=e2111]
+              - cell "Prima Office Stationery Cabang 3" [ref=e2112]
+              - cell "Rp 3.100.434" [ref=e2113]
+              - cell "Detail" [ref=e2114]:
+                - link "Detail" [ref=e2116] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/78
+            - row "245 26/02/2025 09:00 Toko Buku Pelajar Cabang 2 Rp 5.858.574 Detail" [ref=e2117]:
+              - cell "245" [ref=e2118]
+              - cell "26/02/2025 09:00" [ref=e2119]
+              - cell "Toko Buku Pelajar Cabang 2" [ref=e2120]
+              - cell "Rp 5.858.574" [ref=e2121]
+              - cell "Detail" [ref=e2122]:
+                - link "Detail" [ref=e2124] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/77
+            - row "246 25/02/2025 12:00 Sahabat Multimedia Cabang 1 Rp 2.621.526 Detail" [ref=e2125]:
+              - cell "246" [ref=e2126]
+              - cell "25/02/2025 12:00" [ref=e2127]
+              - cell "Sahabat Multimedia Cabang 1" [ref=e2128]
+              - cell "Rp 2.621.526" [ref=e2129]
+              - cell "Detail" [ref=e2130]:
+                - link "Detail" [ref=e2132] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/76
+            - row "247 25/02/2025 01:00 Toko Sinar Ilmu Cabang 5 Rp 1.107.592 Detail" [ref=e2133]:
+              - cell "247" [ref=e2134]
+              - cell "25/02/2025 01:00" [ref=e2135]
+              - cell "Toko Sinar Ilmu Cabang 5" [ref=e2136]
+              - cell "Rp 1.107.592" [ref=e2137]
+              - cell "Detail" [ref=e2138]:
+                - link "Detail" [ref=e2140] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/75
+            - row "248 24/02/2025 01:00 Pramuka Mandiri Cabang 4 Rp 3.647.348 Detail" [ref=e2141]:
+              - cell "248" [ref=e2142]
+              - cell "24/02/2025 01:00" [ref=e2143]
+              - cell "Pramuka Mandiri Cabang 4" [ref=e2144]
+              - cell "Rp 3.647.348" [ref=e2145]
+              - cell "Detail" [ref=e2146]:
+                - link "Detail" [ref=e2148] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/74
+            - row "249 23/02/2025 11:00 Bersih Jaya Cabang 3 Rp 3.328.467 Detail" [ref=e2149]:
+              - cell "249" [ref=e2150]
+              - cell "23/02/2025 11:00" [ref=e2151]
+              - cell "Bersih Jaya Cabang 3" [ref=e2152]
+              - cell "Rp 3.328.467" [ref=e2153]
+              - cell "Detail" [ref=e2154]:
+                - link "Detail" [ref=e2156] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/73
+            - row "250 22/02/2025 14:00 CV Mitra Kantor Cabang 2 Rp 6.335.094 Detail" [ref=e2157]:
+              - cell "250" [ref=e2158]
+              - cell "22/02/2025 14:00" [ref=e2159]
+              - cell "CV Mitra Kantor Cabang 2" [ref=e2160]
+              - cell "Rp 6.335.094" [ref=e2161]
+              - cell "Detail" [ref=e2162]:
+                - link "Detail" [ref=e2164] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/72
+            - row "251 21/02/2025 23:00 Sahabat Multimedia Cabang 1 Rp 1.926.228 Detail" [ref=e2165]:
+              - cell "251" [ref=e2166]
+              - cell "21/02/2025 23:00" [ref=e2167]
+              - cell "Sahabat Multimedia Cabang 1" [ref=e2168]
+              - cell "Rp 1.926.228" [ref=e2169]
+              - cell "Detail" [ref=e2170]:
+                - link "Detail" [ref=e2172] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/71
+            - row "252 20/02/2025 22:00 Media Kreasi Digital Cabang 5 Rp 1.331.895 Detail" [ref=e2173]:
+              - cell "252" [ref=e2174]
+              - cell "20/02/2025 22:00" [ref=e2175]
+              - cell "Media Kreasi Digital Cabang 5" [ref=e2176]
+              - cell "Rp 1.331.895" [ref=e2177]
+              - cell "Detail" [ref=e2178]:
+                - link "Detail" [ref=e2180] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/70
+            - row "253 20/02/2025 12:00 CV Mitra Kantor Cabang 4 Rp 4.099.351 Detail" [ref=e2181]:
+              - cell "253" [ref=e2182]
+              - cell "20/02/2025 12:00" [ref=e2183]
+              - cell "CV Mitra Kantor Cabang 4" [ref=e2184]
+              - cell "Rp 4.099.351" [ref=e2185]
+              - cell "Detail" [ref=e2186]:
+                - link "Detail" [ref=e2188] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/69
+            - row "254 20/02/2025 06:00 Seni Kreatif Jaya Cabang 3 Rp 2.562.035 Detail" [ref=e2189]:
+              - cell "254" [ref=e2190]
+              - cell "20/02/2025 06:00" [ref=e2191]
+              - cell "Seni Kreatif Jaya Cabang 3" [ref=e2192]
+              - cell "Rp 2.562.035" [ref=e2193]
+              - cell "Detail" [ref=e2194]:
+                - link "Detail" [ref=e2196] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/68
+            - row "255 19/02/2025 16:00 Sport Center Solo Cabang 2 Rp 2.187.603 Detail" [ref=e2197]:
+              - cell "255" [ref=e2198]
+              - cell "19/02/2025 16:00" [ref=e2199]
+              - cell "Sport Center Solo Cabang 2" [ref=e2200]
+              - cell "Rp 2.187.603" [ref=e2201]
+              - cell "Detail" [ref=e2202]:
+                - link "Detail" [ref=e2204] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/67
+            - row "256 19/02/2025 02:00 CV Mitra Kantor Cabang 1 Rp 4.840.257 Detail" [ref=e2205]:
+              - cell "256" [ref=e2206]
+              - cell "19/02/2025 02:00" [ref=e2207]
+              - cell "CV Mitra Kantor Cabang 1" [ref=e2208]
+              - cell "Rp 4.840.257" [ref=e2209]
+              - cell "Detail" [ref=e2210]:
+                - link "Detail" [ref=e2212] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/66
+            - row "257 18/02/2025 16:00 Global Tech Supply Cabang 5 Rp 5.020.280 Detail" [ref=e2213]:
+              - cell "257" [ref=e2214]
+              - cell "18/02/2025 16:00" [ref=e2215]
+              - cell "Global Tech Supply Cabang 5" [ref=e2216]
+              - cell "Rp 5.020.280" [ref=e2217]
+              - cell "Detail" [ref=e2218]:
+                - link "Detail" [ref=e2220] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/65
+            - row "258 18/02/2025 01:00 Sehat Sentosa Cabang 4 Rp 3.768.732 Detail" [ref=e2221]:
+              - cell "258" [ref=e2222]
+              - cell "18/02/2025 01:00" [ref=e2223]
+              - cell "Sehat Sentosa Cabang 4" [ref=e2224]
+              - cell "Rp 3.768.732" [ref=e2225]
+              - cell "Detail" [ref=e2226]:
+                - link "Detail" [ref=e2228] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/64
+            - row "259 17/02/2025 21:00 Koperasi Pendidikan Cabang 3 Rp 6.126.031 Detail" [ref=e2229]:
+              - cell "259" [ref=e2230]
+              - cell "17/02/2025 21:00" [ref=e2231]
+              - cell "Koperasi Pendidikan Cabang 3" [ref=e2232]
+              - cell "Rp 6.126.031" [ref=e2233]
+              - cell "Detail" [ref=e2234]:
+                - link "Detail" [ref=e2236] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/63
+            - row "260 17/02/2025 04:00 Toko Serba Sekolah Cabang 2 Rp 6.202.483 Detail" [ref=e2237]:
+              - cell "260" [ref=e2238]
+              - cell "17/02/2025 04:00" [ref=e2239]
+              - cell "Toko Serba Sekolah Cabang 2" [ref=e2240]
+              - cell "Rp 6.202.483" [ref=e2241]
+              - cell "Detail" [ref=e2242]:
+                - link "Detail" [ref=e2244] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/62
+            - row "261 16/02/2025 08:00 Sehat Sentosa Cabang 1 Rp 5.157.127 Detail" [ref=e2245]:
+              - cell "261" [ref=e2246]
+              - cell "16/02/2025 08:00" [ref=e2247]
+              - cell "Sehat Sentosa Cabang 1" [ref=e2248]
+              - cell "Rp 5.157.127" [ref=e2249]
+              - cell "Detail" [ref=e2250]:
+                - link "Detail" [ref=e2252] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/61
+            - row "262 15/02/2025 09:00 Bersih Jaya Cabang 5 Rp 5.946.985 Detail" [ref=e2253]:
+              - cell "262" [ref=e2254]
+              - cell "15/02/2025 09:00" [ref=e2255]
+              - cell "Bersih Jaya Cabang 5" [ref=e2256]
+              - cell "Rp 5.946.985" [ref=e2257]
+              - cell "Detail" [ref=e2258]:
+                - link "Detail" [ref=e2260] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/60
+            - row "263 15/02/2025 01:00 Prima Office Stationery Cabang 4 Rp 4.023.479 Detail" [ref=e2261]:
+              - cell "263" [ref=e2262]
+              - cell "15/02/2025 01:00" [ref=e2263]
+              - cell "Prima Office Stationery Cabang 4" [ref=e2264]
+              - cell "Rp 4.023.479" [ref=e2265]
+              - cell "Detail" [ref=e2266]:
+                - link "Detail" [ref=e2268] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/59
+            - row "264 14/02/2025 05:00 Bersih Jaya Cabang 3 Rp 6.525.245 Detail" [ref=e2269]:
+              - cell "264" [ref=e2270]
+              - cell "14/02/2025 05:00" [ref=e2271]
+              - cell "Bersih Jaya Cabang 3" [ref=e2272]
+              - cell "Rp 6.525.245" [ref=e2273]
+              - cell "Detail" [ref=e2274]:
+                - link "Detail" [ref=e2276] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/58
+            - row "265 13/02/2025 15:00 Toko Serba Sekolah Cabang 2 Rp 6.497.226 Detail" [ref=e2277]:
+              - cell "265" [ref=e2278]
+              - cell "13/02/2025 15:00" [ref=e2279]
+              - cell "Toko Serba Sekolah Cabang 2" [ref=e2280]
+              - cell "Rp 6.497.226" [ref=e2281]
+              - cell "Detail" [ref=e2282]:
+                - link "Detail" [ref=e2284] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/57
+            - row "266 12/02/2025 17:00 Lab Prima Sains Cabang 1 Rp 4.036.133 Detail" [ref=e2285]:
+              - cell "266" [ref=e2286]
+              - cell "12/02/2025 17:00" [ref=e2287]
+              - cell "Lab Prima Sains Cabang 1" [ref=e2288]
+              - cell "Rp 4.036.133" [ref=e2289]
+              - cell "Detail" [ref=e2290]:
+                - link "Detail" [ref=e2292] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/56
+            - row "267 12/02/2025 05:00 Toko Sinar Ilmu Cabang 5 Rp 5.092.856 Detail" [ref=e2293]:
+              - cell "267" [ref=e2294]
+              - cell "12/02/2025 05:00" [ref=e2295]
+              - cell "Toko Sinar Ilmu Cabang 5" [ref=e2296]
+              - cell "Rp 5.092.856" [ref=e2297]
+              - cell "Detail" [ref=e2298]:
+                - link "Detail" [ref=e2300] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/55
+            - row "268 11/02/2025 09:00 Sehat Sentosa Cabang 4 Rp 4.549.793 Detail" [ref=e2301]:
+              - cell "268" [ref=e2302]
+              - cell "11/02/2025 09:00" [ref=e2303]
+              - cell "Sehat Sentosa Cabang 4" [ref=e2304]
+              - cell "Rp 4.549.793" [ref=e2305]
+              - cell "Detail" [ref=e2306]:
+                - link "Detail" [ref=e2308] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/54
+            - row "269 10/02/2025 10:00 Sentra Perpustakaan Cabang 3 Rp 6.366.817 Detail" [ref=e2309]:
+              - cell "269" [ref=e2310]
+              - cell "10/02/2025 10:00" [ref=e2311]
+              - cell "Sentra Perpustakaan Cabang 3" [ref=e2312]
+              - cell "Rp 6.366.817" [ref=e2313]
+              - cell "Detail" [ref=e2314]:
+                - link "Detail" [ref=e2316] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/53
+            - row "270 10/02/2025 04:00 Media Kreasi Digital Cabang 2 Rp 784.087 Detail" [ref=e2317]:
+              - cell "270" [ref=e2318]
+              - cell "10/02/2025 04:00" [ref=e2319]
+              - cell "Media Kreasi Digital Cabang 2" [ref=e2320]
+              - cell "Rp 784.087" [ref=e2321]
+              - cell "Detail" [ref=e2322]:
+                - link "Detail" [ref=e2324] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/52
+            - row "271 09/02/2025 19:00 PT Edukasi Nusantara Cabang 1 Rp 5.687.798 Detail" [ref=e2325]:
+              - cell "271" [ref=e2326]
+              - cell "09/02/2025 19:00" [ref=e2327]
+              - cell "PT Edukasi Nusantara Cabang 1" [ref=e2328]
+              - cell "Rp 5.687.798" [ref=e2329]
+              - cell "Detail" [ref=e2330]:
+                - link "Detail" [ref=e2332] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/51
+            - row "272 08/02/2025 21:00 Sentra Perpustakaan Cabang 5 Rp 6.534.206 Detail" [ref=e2333]:
+              - cell "272" [ref=e2334]
+              - cell "08/02/2025 21:00" [ref=e2335]
+              - cell "Sentra Perpustakaan Cabang 5" [ref=e2336]
+              - cell "Rp 6.534.206" [ref=e2337]
+              - cell "Detail" [ref=e2338]:
+                - link "Detail" [ref=e2340] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/50
+            - row "273 08/02/2025 14:00 Pramuka Mandiri Cabang 4 Rp 2.169.876 Detail" [ref=e2341]:
+              - cell "273" [ref=e2342]
+              - cell "08/02/2025 14:00" [ref=e2343]
+              - cell "Pramuka Mandiri Cabang 4" [ref=e2344]
+              - cell "Rp 2.169.876" [ref=e2345]
+              - cell "Detail" [ref=e2346]:
+                - link "Detail" [ref=e2348] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/49
+            - row "274 07/02/2025 14:00 Bersih Jaya Cabang 3 Rp 3.626.859 Detail" [ref=e2349]:
+              - cell "274" [ref=e2350]
+              - cell "07/02/2025 14:00" [ref=e2351]
+              - cell "Bersih Jaya Cabang 3" [ref=e2352]
+              - cell "Rp 3.626.859" [ref=e2353]
+              - cell "Detail" [ref=e2354]:
+                - link "Detail" [ref=e2356] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/48
+            - row "275 07/02/2025 06:00 Seni Kreatif Jaya Cabang 2 Rp 4.102.801 Detail" [ref=e2357]:
+              - cell "275" [ref=e2358]
+              - cell "07/02/2025 06:00" [ref=e2359]
+              - cell "Seni Kreatif Jaya Cabang 2" [ref=e2360]
+              - cell "Rp 4.102.801" [ref=e2361]
+              - cell "Detail" [ref=e2362]:
+                - link "Detail" [ref=e2364] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/47
+            - row "276 06/02/2025 21:00 Sehat Sentosa Cabang 1 Rp 695.037 Detail" [ref=e2365]:
+              - cell "276" [ref=e2366]
+              - cell "06/02/2025 21:00" [ref=e2367]
+              - cell "Sehat Sentosa Cabang 1" [ref=e2368]
+              - cell "Rp 695.037" [ref=e2369]
+              - cell "Detail" [ref=e2370]:
+                - link "Detail" [ref=e2372] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/46
+            - row "277 06/02/2025 10:00 PT Edukasi Nusantara Cabang 5 Rp 628.826 Detail" [ref=e2373]:
+              - cell "277" [ref=e2374]
+              - cell "06/02/2025 10:00" [ref=e2375]
+              - cell "PT Edukasi Nusantara Cabang 5" [ref=e2376]
+              - cell "Rp 628.826" [ref=e2377]
+              - cell "Detail" [ref=e2378]:
+                - link "Detail" [ref=e2380] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/45
+            - row "278 05/02/2025 16:00 Koperasi Pendidikan Cabang 4 Rp 3.620.628 Detail" [ref=e2381]:
+              - cell "278" [ref=e2382]
+              - cell "05/02/2025 16:00" [ref=e2383]
+              - cell "Koperasi Pendidikan Cabang 4" [ref=e2384]
+              - cell "Rp 3.620.628" [ref=e2385]
+              - cell "Detail" [ref=e2386]:
+                - link "Detail" [ref=e2388] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/44
+            - row "279 05/02/2025 02:00 Lab Prima Sains Cabang 3 Rp 2.141.074 Detail" [ref=e2389]:
+              - cell "279" [ref=e2390]
+              - cell "05/02/2025 02:00" [ref=e2391]
+              - cell "Lab Prima Sains Cabang 3" [ref=e2392]
+              - cell "Rp 2.141.074" [ref=e2393]
+              - cell "Detail" [ref=e2394]:
+                - link "Detail" [ref=e2396] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/43
+            - row "280 04/02/2025 04:00 PT Edukasi Nusantara Cabang 2 Rp 3.180.283 Detail" [ref=e2397]:
+              - cell "280" [ref=e2398]
+              - cell "04/02/2025 04:00" [ref=e2399]
+              - cell "PT Edukasi Nusantara Cabang 2" [ref=e2400]
+              - cell "Rp 3.180.283" [ref=e2401]
+              - cell "Detail" [ref=e2402]:
+                - link "Detail" [ref=e2404] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/42
+            - row "281 03/02/2025 04:00 CV Mitra Kantor Cabang 1 Rp 955.733 Detail" [ref=e2405]:
+              - cell "281" [ref=e2406]
+              - cell "03/02/2025 04:00" [ref=e2407]
+              - cell "CV Mitra Kantor Cabang 1" [ref=e2408]
+              - cell "Rp 955.733" [ref=e2409]
+              - cell "Detail" [ref=e2410]:
+                - link "Detail" [ref=e2412] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/41
+            - row "282 02/02/2025 13:00 Seni Kreatif Jaya Cabang 5 Rp 2.040.981 Detail" [ref=e2413]:
+              - cell "282" [ref=e2414]
+              - cell "02/02/2025 13:00" [ref=e2415]
+              - cell "Seni Kreatif Jaya Cabang 5" [ref=e2416]
+              - cell "Rp 2.040.981" [ref=e2417]
+              - cell "Detail" [ref=e2418]:
+                - link "Detail" [ref=e2420] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/40
+            - row "283 01/02/2025 10:00 Bersih Jaya Cabang 4 Rp 4.045.817 Detail" [ref=e2421]:
+              - cell "283" [ref=e2422]
+              - cell "01/02/2025 10:00" [ref=e2423]
+              - cell "Bersih Jaya Cabang 4" [ref=e2424]
+              - cell "Rp 4.045.817" [ref=e2425]
+              - cell "Detail" [ref=e2426]:
+                - link "Detail" [ref=e2428] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/39
+            - row "284 31/01/2025 22:00 Koperasi Pendidikan Cabang 3 Rp 5.878.636 Detail" [ref=e2429]:
+              - cell "284" [ref=e2430]
+              - cell "31/01/2025 22:00" [ref=e2431]
+              - cell "Koperasi Pendidikan Cabang 3" [ref=e2432]
+              - cell "Rp 5.878.636" [ref=e2433]
+              - cell "Detail" [ref=e2434]:
+                - link "Detail" [ref=e2436] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/38
+            - row "285 31/01/2025 02:00 Sahabat Multimedia Cabang 2 Rp 1.770.546 Detail" [ref=e2437]:
+              - cell "285" [ref=e2438]
+              - cell "31/01/2025 02:00" [ref=e2439]
+              - cell "Sahabat Multimedia Cabang 2" [ref=e2440]
+              - cell "Rp 1.770.546" [ref=e2441]
+              - cell "Detail" [ref=e2442]:
+                - link "Detail" [ref=e2444] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/37
+            - row "286 30/01/2025 14:00 Prima Office Stationery Cabang 1 Rp 2.138.877 Detail" [ref=e2445]:
+              - cell "286" [ref=e2446]
+              - cell "30/01/2025 14:00" [ref=e2447]
+              - cell "Prima Office Stationery Cabang 1" [ref=e2448]
+              - cell "Rp 2.138.877" [ref=e2449]
+              - cell "Detail" [ref=e2450]:
+                - link "Detail" [ref=e2452] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/36
+            - row "287 30/01/2025 00:00 Seni Kreatif Jaya Cabang 5 Rp 5.598.486 Detail" [ref=e2453]:
+              - cell "287" [ref=e2454]
+              - cell "30/01/2025 00:00" [ref=e2455]
+              - cell "Seni Kreatif Jaya Cabang 5" [ref=e2456]
+              - cell "Rp 5.598.486" [ref=e2457]
+              - cell "Detail" [ref=e2458]:
+                - link "Detail" [ref=e2460] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/35
+            - row "288 29/01/2025 14:00 Sport Center Solo Cabang 4 Rp 4.824.181 Detail" [ref=e2461]:
+              - cell "288" [ref=e2462]
+              - cell "29/01/2025 14:00" [ref=e2463]
+              - cell "Sport Center Solo Cabang 4" [ref=e2464]
+              - cell "Rp 4.824.181" [ref=e2465]
+              - cell "Detail" [ref=e2466]:
+                - link "Detail" [ref=e2468] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/34
+            - row "289 29/01/2025 01:00 Media Kreasi Digital Cabang 3 Rp 2.894.023 Detail" [ref=e2469]:
+              - cell "289" [ref=e2470]
+              - cell "29/01/2025 01:00" [ref=e2471]
+              - cell "Media Kreasi Digital Cabang 3" [ref=e2472]
+              - cell "Rp 2.894.023" [ref=e2473]
+              - cell "Detail" [ref=e2474]:
+                - link "Detail" [ref=e2476] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/33
+            - row "290 28/01/2025 08:00 Sentra Perpustakaan Cabang 2 Rp 2.170.899 Detail" [ref=e2477]:
+              - cell "290" [ref=e2478]
+              - cell "28/01/2025 08:00" [ref=e2479]
+              - cell "Sentra Perpustakaan Cabang 2" [ref=e2480]
+              - cell "Rp 2.170.899" [ref=e2481]
+              - cell "Detail" [ref=e2482]:
+                - link "Detail" [ref=e2484] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/32
+            - row "291 27/01/2025 15:00 Sahabat Multimedia Cabang 1 Rp 1.075.805 Detail" [ref=e2485]:
+              - cell "291" [ref=e2486]
+              - cell "27/01/2025 15:00" [ref=e2487]
+              - cell "Sahabat Multimedia Cabang 1" [ref=e2488]
+              - cell "Rp 1.075.805" [ref=e2489]
+              - cell "Detail" [ref=e2490]:
+                - link "Detail" [ref=e2492] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/31
+            - row "292 27/01/2025 03:00 Sport Center Solo Cabang 5 Rp 1.305.611 Detail" [ref=e2493]:
+              - cell "292" [ref=e2494]
+              - cell "27/01/2025 03:00" [ref=e2495]
+              - cell "Sport Center Solo Cabang 5" [ref=e2496]
+              - cell "Rp 1.305.611" [ref=e2497]
+              - cell "Detail" [ref=e2498]:
+                - link "Detail" [ref=e2500] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/30
+            - row "293 26/01/2025 10:00 PT Edukasi Nusantara Cabang 4 Rp 3.642.273 Detail" [ref=e2501]:
+              - cell "293" [ref=e2502]
+              - cell "26/01/2025 10:00" [ref=e2503]
+              - cell "PT Edukasi Nusantara Cabang 4" [ref=e2504]
+              - cell "Rp 3.642.273" [ref=e2505]
+              - cell "Detail" [ref=e2506]:
+                - link "Detail" [ref=e2508] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/29
+            - row "294 25/01/2025 15:00 PT Edukasi Nusantara Cabang 3 Rp 5.059.150 Detail" [ref=e2509]:
+              - cell "294" [ref=e2510]
+              - cell "25/01/2025 15:00" [ref=e2511]
+              - cell "PT Edukasi Nusantara Cabang 3" [ref=e2512]
+              - cell "Rp 5.059.150" [ref=e2513]
+              - cell "Detail" [ref=e2514]:
+                - link "Detail" [ref=e2516] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/28
+            - row "295 25/01/2025 12:00 Koperasi Pendidikan Cabang 2 Rp 6.636.285 Detail" [ref=e2517]:
+              - cell "295" [ref=e2518]
+              - cell "25/01/2025 12:00" [ref=e2519]
+              - cell "Koperasi Pendidikan Cabang 2" [ref=e2520]
+              - cell "Rp 6.636.285" [ref=e2521]
+              - cell "Detail" [ref=e2522]:
+                - link "Detail" [ref=e2524] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/27
+            - row "296 24/01/2025 17:00 Prima Office Stationery Cabang 1 Rp 1.327.442 Detail" [ref=e2525]:
+              - cell "296" [ref=e2526]
+              - cell "24/01/2025 17:00" [ref=e2527]
+              - cell "Prima Office Stationery Cabang 1" [ref=e2528]
+              - cell "Rp 1.327.442" [ref=e2529]
+              - cell "Detail" [ref=e2530]:
+                - link "Detail" [ref=e2532] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/26
+            - row "297 24/01/2025 01:00 Bersih Jaya Cabang 5 Rp 561.180 Detail" [ref=e2533]:
+              - cell "297" [ref=e2534]
+              - cell "24/01/2025 01:00" [ref=e2535]
+              - cell "Bersih Jaya Cabang 5" [ref=e2536]
+              - cell "Rp 561.180" [ref=e2537]
+              - cell "Detail" [ref=e2538]:
+                - link "Detail" [ref=e2540] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/25
+            - row "298 23/01/2025 00:00 Media Kreasi Digital Cabang 4 Rp 4.938.796 Detail" [ref=e2541]:
+              - cell "298" [ref=e2542]
+              - cell "23/01/2025 00:00" [ref=e2543]
+              - cell "Media Kreasi Digital Cabang 4" [ref=e2544]
+              - cell "Rp 4.938.796" [ref=e2545]
+              - cell "Detail" [ref=e2546]:
+                - link "Detail" [ref=e2548] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/24
+            - row "299 22/01/2025 13:00 Prima Office Stationery Cabang 3 Rp 4.580.133 Detail" [ref=e2549]:
+              - cell "299" [ref=e2550]
+              - cell "22/01/2025 13:00" [ref=e2551]
+              - cell "Prima Office Stationery Cabang 3" [ref=e2552]
+              - cell "Rp 4.580.133" [ref=e2553]
+              - cell "Detail" [ref=e2554]:
+                - link "Detail" [ref=e2556] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/23
+            - row "300 21/01/2025 22:00 Sehat Sentosa Cabang 2 Rp 4.531.722 Detail" [ref=e2557]:
+              - cell "300" [ref=e2558]
+              - cell "21/01/2025 22:00" [ref=e2559]
+              - cell "Sehat Sentosa Cabang 2" [ref=e2560]
+              - cell "Rp 4.531.722" [ref=e2561]
+              - cell "Detail" [ref=e2562]:
+                - link "Detail" [ref=e2564] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/22
+            - row "301 20/01/2025 23:00 Pramuka Mandiri Cabang 1 Rp 4.538.543 Detail" [ref=e2565]:
+              - cell "301" [ref=e2566]
+              - cell "20/01/2025 23:00" [ref=e2567]
+              - cell "Pramuka Mandiri Cabang 1" [ref=e2568]
+              - cell "Rp 4.538.543" [ref=e2569]
+              - cell "Detail" [ref=e2570]:
+                - link "Detail" [ref=e2572] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/21
+            - row "302 20/01/2025 05:00 Prima Office Stationery Cabang 5 Rp 5.957.911 Detail" [ref=e2573]:
+              - cell "302" [ref=e2574]
+              - cell "20/01/2025 05:00" [ref=e2575]
+              - cell "Prima Office Stationery Cabang 5" [ref=e2576]
+              - cell "Rp 5.957.911" [ref=e2577]
+              - cell "Detail" [ref=e2578]:
+                - link "Detail" [ref=e2580] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/20
+            - row "303 19/01/2025 18:00 Pramuka Mandiri Cabang 4 Rp 6.524.008 Detail" [ref=e2581]:
+              - cell "303" [ref=e2582]
+              - cell "19/01/2025 18:00" [ref=e2583]
+              - cell "Pramuka Mandiri Cabang 4" [ref=e2584]
+              - cell "Rp 6.524.008" [ref=e2585]
+              - cell "Detail" [ref=e2586]:
+                - link "Detail" [ref=e2588] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/19
+            - row "304 19/01/2025 02:00 Media Kreasi Digital Cabang 3 Rp 3.640.457 Detail" [ref=e2589]:
+              - cell "304" [ref=e2590]
+              - cell "19/01/2025 02:00" [ref=e2591]
+              - cell "Media Kreasi Digital Cabang 3" [ref=e2592]
+              - cell "Rp 3.640.457" [ref=e2593]
+              - cell "Detail" [ref=e2594]:
+                - link "Detail" [ref=e2596] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/18
+            - row "305 18/01/2025 10:00 Sahabat Multimedia Cabang 2 Rp 978.471 Detail" [ref=e2597]:
+              - cell "305" [ref=e2598]
+              - cell "18/01/2025 10:00" [ref=e2599]
+              - cell "Sahabat Multimedia Cabang 2" [ref=e2600]
+              - cell "Rp 978.471" [ref=e2601]
+              - cell "Detail" [ref=e2602]:
+                - link "Detail" [ref=e2604] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/17
+            - row "306 17/01/2025 13:00 Prima Office Stationery Cabang 1 Rp 4.234.397 Detail" [ref=e2605]:
+              - cell "306" [ref=e2606]
+              - cell "17/01/2025 13:00" [ref=e2607]
+              - cell "Prima Office Stationery Cabang 1" [ref=e2608]
+              - cell "Rp 4.234.397" [ref=e2609]
+              - cell "Detail" [ref=e2610]:
+                - link "Detail" [ref=e2612] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/16
+            - row "307 17/01/2025 03:00 Koperasi Pendidikan Cabang 5 Rp 5.454.360 Detail" [ref=e2613]:
+              - cell "307" [ref=e2614]
+              - cell "17/01/2025 03:00" [ref=e2615]
+              - cell "Koperasi Pendidikan Cabang 5" [ref=e2616]
+              - cell "Rp 5.454.360" [ref=e2617]
+              - cell "Detail" [ref=e2618]:
+                - link "Detail" [ref=e2620] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/15
+            - row "308 16/01/2025 18:00 CV Mitra Kantor Cabang 4 Rp 1.893.710 Detail" [ref=e2621]:
+              - cell "308" [ref=e2622]
+              - cell "16/01/2025 18:00" [ref=e2623]
+              - cell "CV Mitra Kantor Cabang 4" [ref=e2624]
+              - cell "Rp 1.893.710" [ref=e2625]
+              - cell "Detail" [ref=e2626]:
+                - link "Detail" [ref=e2628] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/14
+            - row "309 16/01/2025 15:00 Surya Perkakas Cabang 3 Rp 4.540.453 Detail" [ref=e2629]:
+              - cell "309" [ref=e2630]
+              - cell "16/01/2025 15:00" [ref=e2631]
+              - cell "Surya Perkakas Cabang 3" [ref=e2632]
+              - cell "Rp 4.540.453" [ref=e2633]
+              - cell "Detail" [ref=e2634]:
+                - link "Detail" [ref=e2636] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/13
+            - row "310 15/01/2025 21:00 PT Edukasi Nusantara Cabang 2 Rp 4.329.496 Detail" [ref=e2637]:
+              - cell "310" [ref=e2638]
+              - cell "15/01/2025 21:00" [ref=e2639]
+              - cell "PT Edukasi Nusantara Cabang 2" [ref=e2640]
+              - cell "Rp 4.329.496" [ref=e2641]
+              - cell "Detail" [ref=e2642]:
+                - link "Detail" [ref=e2644] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/12
+            - row "311 15/01/2025 01:00 Toko Serba Sekolah Cabang 1 Rp 5.214.830 Detail" [ref=e2645]:
+              - cell "311" [ref=e2646]
+              - cell "15/01/2025 01:00" [ref=e2647]
+              - cell "Toko Serba Sekolah Cabang 1" [ref=e2648]
+              - cell "Rp 5.214.830" [ref=e2649]
+              - cell "Detail" [ref=e2650]:
+                - link "Detail" [ref=e2652] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/11
+            - row "312 14/01/2025 06:00 Lab Prima Sains Cabang 5 Rp 564.295 Detail" [ref=e2653]:
+              - cell "312" [ref=e2654]
+              - cell "14/01/2025 06:00" [ref=e2655]
+              - cell "Lab Prima Sains Cabang 5" [ref=e2656]
+              - cell "Rp 564.295" [ref=e2657]
+              - cell "Detail" [ref=e2658]:
+                - link "Detail" [ref=e2660] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/10
+            - row "313 13/01/2025 07:00 Sport Center Solo Cabang 4 Rp 4.563.140 Detail" [ref=e2661]:
+              - cell "313" [ref=e2662]
+              - cell "13/01/2025 07:00" [ref=e2663]
+              - cell "Sport Center Solo Cabang 4" [ref=e2664]
+              - cell "Rp 4.563.140" [ref=e2665]
+              - cell "Detail" [ref=e2666]:
+                - link "Detail" [ref=e2668] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/9
+            - row "314 12/01/2025 21:00 Sehat Sentosa Cabang 3 Rp 1.047.424 Detail" [ref=e2669]:
+              - cell "314" [ref=e2670]
+              - cell "12/01/2025 21:00" [ref=e2671]
+              - cell "Sehat Sentosa Cabang 3" [ref=e2672]
+              - cell "Rp 1.047.424" [ref=e2673]
+              - cell "Detail" [ref=e2674]:
+                - link "Detail" [ref=e2676] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/8
+            - row "315 12/01/2025 06:00 Surya Perkakas Cabang 2 Rp 5.855.344 Detail" [ref=e2677]:
+              - cell "315" [ref=e2678]
+              - cell "12/01/2025 06:00" [ref=e2679]
+              - cell "Surya Perkakas Cabang 2" [ref=e2680]
+              - cell "Rp 5.855.344" [ref=e2681]
+              - cell "Detail" [ref=e2682]:
+                - link "Detail" [ref=e2684] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/7
+            - row "316 11/01/2025 10:00 Media Kreasi Digital Cabang 1 Rp 5.609.589 Detail" [ref=e2685]:
+              - cell "316" [ref=e2686]
+              - cell "11/01/2025 10:00" [ref=e2687]
+              - cell "Media Kreasi Digital Cabang 1" [ref=e2688]
+              - cell "Rp 5.609.589" [ref=e2689]
+              - cell "Detail" [ref=e2690]:
+                - link "Detail" [ref=e2692] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/6
+            - row "317 10/01/2025 17:00 Seni Kreatif Jaya Cabang 5 Rp 2.069.112 Detail" [ref=e2693]:
+              - cell "317" [ref=e2694]
+              - cell "10/01/2025 17:00" [ref=e2695]
+              - cell "Seni Kreatif Jaya Cabang 5" [ref=e2696]
+              - cell "Rp 2.069.112" [ref=e2697]
+              - cell "Detail" [ref=e2698]:
+                - link "Detail" [ref=e2700] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/5
+            - row "318 10/01/2025 07:00 Prima Office Stationery Cabang 4 Rp 3.098.100 Detail" [ref=e2701]:
+              - cell "318" [ref=e2702]
+              - cell "10/01/2025 07:00" [ref=e2703]
+              - cell "Prima Office Stationery Cabang 4" [ref=e2704]
+              - cell "Rp 3.098.100" [ref=e2705]
+              - cell "Detail" [ref=e2706]:
+                - link "Detail" [ref=e2708] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/4
+            - row "319 09/01/2025 21:00 Pramuka Mandiri Cabang 3 Rp 1.844.373 Detail" [ref=e2709]:
+              - cell "319" [ref=e2710]
+              - cell "09/01/2025 21:00" [ref=e2711]
+              - cell "Pramuka Mandiri Cabang 3" [ref=e2712]
+              - cell "Rp 1.844.373" [ref=e2713]
+              - cell "Detail" [ref=e2714]:
+                - link "Detail" [ref=e2716] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/3
+            - row "320 09/01/2025 02:00 Global Tech Supply Cabang 2 Rp 818.498 Detail" [ref=e2717]:
+              - cell "320" [ref=e2718]
+              - cell "09/01/2025 02:00" [ref=e2719]
+              - cell "Global Tech Supply Cabang 2" [ref=e2720]
+              - cell "Rp 818.498" [ref=e2721]
+              - cell "Detail" [ref=e2722]:
+                - link "Detail" [ref=e2724] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/2
+            - row "321 08/01/2025 21:00 Toko Serba Sekolah Cabang 1 Rp 2.133.895 Detail" [ref=e2725]:
+              - cell "321" [ref=e2726]
+              - cell "08/01/2025 21:00" [ref=e2727]
+              - cell "Toko Serba Sekolah Cabang 1" [ref=e2728]
+              - cell "Rp 2.133.895" [ref=e2729]
+              - cell "Detail" [ref=e2730]:
+                - link "Detail" [ref=e2732] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-masuk/edit/1
+        - generic [ref=e2734]:
+          - button "Sebelumnya" [disabled] [ref=e2735]
+          - spinbutton "Jumlah baris per halaman" [ref=e2736]: "0"
+          - generic [ref=e2737]: 1 / 1
+          - button "Berikutnya" [disabled] [ref=e2738]

@@ -1,0 +1,161 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic "Gudang PH" [ref=e4]:
+      - img "Logo Website" [ref=e6]
+    - navigation "Navigasi utama" [ref=e7]:
+      - paragraph [ref=e8]: Utama
+      - link "Dasbor" [ref=e9] [cursor=pointer]:
+        - /url: http://localhost:8000/dasbor
+        - img [ref=e11]
+        - generic [ref=e16]: Dasbor
+      - paragraph [ref=e17]: Inventaris
+      - link "Kategori" [ref=e18] [cursor=pointer]:
+        - /url: http://localhost:8000/kategori
+        - img [ref=e20]
+        - generic [ref=e22]: Kategori
+      - link "Barang" [ref=e23] [cursor=pointer]:
+        - /url: http://localhost:8000/barang
+        - img [ref=e25]
+        - generic [ref=e28]: Barang
+      - link "Barang Masuk" [ref=e29] [cursor=pointer]:
+        - /url: http://localhost:8000/barang-masuk
+        - img [ref=e31]
+        - generic [ref=e34]: Barang Masuk
+      - link "Barang Keluar" [ref=e35] [cursor=pointer]:
+        - /url: http://localhost:8000/barang-keluar
+        - img [ref=e37]
+        - generic [ref=e40]: Barang Keluar
+      - link "Stok Opname" [ref=e41] [cursor=pointer]:
+        - /url: http://localhost:8000/stok-opname
+        - img [ref=e43]
+        - generic [ref=e47]: Stok Opname
+      - link "Permintaan Keluar" [ref=e48] [cursor=pointer]:
+        - /url: http://localhost:8000/barang-keluar/permintaan
+        - img [ref=e50]
+        - generic [ref=e53]: Permintaan Keluar
+      - paragraph [ref=e54]: Laporan
+      - link "Log Tambah" [ref=e55] [cursor=pointer]:
+        - /url: http://localhost:8000/log-tambah
+        - img [ref=e57]
+        - generic [ref=e60]: Log Tambah
+      - link "Log Edit" [ref=e61] [cursor=pointer]:
+        - /url: http://localhost:8000/log-edit
+        - img [ref=e63]
+        - generic [ref=e66]: Log Edit
+      - link "Log Hapus" [ref=e67] [cursor=pointer]:
+        - /url: http://localhost:8000/log-hapus
+        - img [ref=e69]
+        - generic [ref=e72]: Log Hapus
+      - paragraph [ref=e73]: ADMIN
+      - link "Akun" [ref=e74] [cursor=pointer]:
+        - /url: http://localhost:8000/akun
+        - img [ref=e76]
+        - generic [ref=e79]: Akun
+      - link "Log Reset Akun" [ref=e80] [cursor=pointer]:
+        - /url: http://localhost:8000/akun/log-reset
+        - img [ref=e82]
+        - generic [ref=e85]: Log Reset Akun
+      - link "Log Hapus Akun" [ref=e86] [cursor=pointer]:
+        - /url: http://localhost:8000/akun/log-hapus
+        - img [ref=e88]
+        - generic [ref=e91]: Log Hapus Akun
+  - generic [ref=e92]:
+    - banner [ref=e93]:
+      - generic [ref=e94]:
+        - heading "Detail Kategori" [level=1] [ref=e97]
+        - generic [ref=e98]:
+          - button "AI Chat" [ref=e99] [cursor=pointer]:
+            - img [ref=e100]
+            - text: AI Chat
+          - link "Kembali ke Daftar" [ref=e102] [cursor=pointer]:
+            - /url: http://localhost:8000/kategori
+          - button "admin Admin" [ref=e104] [cursor=pointer]:
+            - generic [ref=e105]:
+              - generic [ref=e106]: admin
+              - generic [ref=e107]: Admin
+            - img [ref=e108]
+    - main [ref=e110]:
+      - generic [ref=e112]:
+        - generic [ref=e113]:
+          - heading "Detail Kategori" [level=2] [ref=e115]
+          - generic [ref=e116]:
+            - generic [ref=e117]:
+              - generic [ref=e118]: Nama Kategori
+              - textbox "Nama Kategori" [ref=e119]:
+                - /placeholder: "Contoh: ATK"
+                - text: test123
+            - generic [ref=e120]:
+              - generic [ref=e121]: Tanggal
+              - textbox "Tanggal" [ref=e122]:
+                - /placeholder: YYYY-MM-DD HH:MM
+                - text: 2026-04-30 11:37
+            - generic [ref=e123]:
+              - generic [ref=e124]:
+                - generic [ref=e125]: Jumlah Barang
+                - generic [ref=e126]: "1"
+              - generic [ref=e127]:
+                - generic [ref=e128]: Barang Masuk Terkait
+                - generic [ref=e129]: "0"
+              - generic [ref=e130]:
+                - generic [ref=e131]: Barang Keluar Terkait
+                - generic [ref=e132]: "0"
+            - button "Update Kategori" [ref=e134] [cursor=pointer]
+          - button "Hapus Kategori" [ref=e136] [cursor=pointer]
+        - generic [ref=e137]:
+          - generic [ref=e138]:
+            - heading "Barang dalam Kategori Ini" [level=3] [ref=e140]
+            - table [ref=e142]:
+              - rowgroup [ref=e143]:
+                - row "Nama Barang Stok Baik Kurang Baik Rusak" [ref=e144]:
+                  - columnheader "Nama Barang" [ref=e145]
+                  - columnheader "Stok Baik" [ref=e146]
+                  - columnheader "Kurang Baik" [ref=e147]
+                  - columnheader "Rusak" [ref=e148]
+              - rowgroup [ref=e149]:
+                - row "test123 0 0 0" [ref=e150]:
+                  - cell "test123" [ref=e151]
+                  - cell "0" [ref=e152]
+                  - cell "0" [ref=e153]
+                  - cell "0" [ref=e154]
+            - generic [ref=e156]:
+              - button "Sebelumnya" [disabled] [ref=e157]
+              - spinbutton "Jumlah baris per halaman" [ref=e158]: "0"
+              - generic [ref=e159]: 1 / 1
+              - button "Berikutnya" [disabled] [ref=e160]
+          - generic [ref=e161]:
+            - heading "Barang Masuk Terkait" [level=3] [ref=e163]
+            - table [ref=e165]:
+              - rowgroup [ref=e166]:
+                - row "Tanggal Sumber Barang Total Qty Aksi" [ref=e167]:
+                  - columnheader "Tanggal" [ref=e168]
+                  - columnheader "Sumber" [ref=e169]
+                  - columnheader "Barang" [ref=e170]
+                  - columnheader "Total Qty" [ref=e171]
+                  - columnheader "Aksi" [ref=e172]
+              - rowgroup [ref=e173]:
+                - row "Belum ada barang masuk terkait kategori ini." [ref=e174]:
+                  - cell "Belum ada barang masuk terkait kategori ini." [ref=e175]
+            - generic [ref=e177]:
+              - button "Sebelumnya" [disabled] [ref=e178]
+              - spinbutton "Jumlah baris per halaman" [ref=e179]: "0"
+              - generic [ref=e180]: 1 / 1
+              - button "Berikutnya" [disabled] [ref=e181]
+          - generic [ref=e182]:
+            - heading "Barang Keluar Terkait" [level=3] [ref=e184]
+            - table [ref=e186]:
+              - rowgroup [ref=e187]:
+                - row "Tanggal Status Barang Total Qty Ulasan Aksi" [ref=e188]:
+                  - columnheader "Tanggal" [ref=e189]
+                  - columnheader "Status" [ref=e190]
+                  - columnheader "Barang" [ref=e191]
+                  - columnheader "Total Qty" [ref=e192]
+                  - columnheader "Ulasan" [ref=e193]
+                  - columnheader "Aksi" [ref=e194]
+              - rowgroup [ref=e195]:
+                - row "Belum ada barang keluar terkait kategori ini." [ref=e196]:
+                  - cell "Belum ada barang keluar terkait kategori ini." [ref=e197]
+            - generic [ref=e199]:
+              - button "Sebelumnya" [disabled] [ref=e200]
+              - spinbutton "Jumlah baris per halaman" [ref=e201]: "0"
+              - generic [ref=e202]: 1 / 1
+              - button "Berikutnya" [disabled] [ref=e203]

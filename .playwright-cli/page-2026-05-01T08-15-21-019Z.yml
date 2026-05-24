@@ -1,0 +1,3194 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic "Gudang PH" [ref=e4]:
+      - img "Logo Website" [ref=e6]
+    - navigation "Navigasi utama" [ref=e7]:
+      - paragraph [ref=e8]: Utama
+      - link "Dasbor" [ref=e9] [cursor=pointer]:
+        - /url: http://localhost:8000/dasbor
+        - img [ref=e11]
+        - generic [ref=e16]: Dasbor
+      - paragraph [ref=e17]: Inventaris
+      - link "Kategori" [ref=e18] [cursor=pointer]:
+        - /url: http://localhost:8000/kategori
+        - img [ref=e20]
+        - generic [ref=e22]: Kategori
+      - link "Barang" [ref=e23] [cursor=pointer]:
+        - /url: http://localhost:8000/barang
+        - img [ref=e25]
+        - generic [ref=e28]: Barang
+      - link "Barang Masuk" [ref=e29] [cursor=pointer]:
+        - /url: http://localhost:8000/barang-masuk
+        - img [ref=e31]
+        - generic [ref=e34]: Barang Masuk
+      - link "Barang Keluar" [ref=e35] [cursor=pointer]:
+        - /url: http://localhost:8000/barang-keluar
+        - img [ref=e37]
+        - generic [ref=e40]: Barang Keluar
+      - link "Stok Opname" [ref=e41] [cursor=pointer]:
+        - /url: http://localhost:8000/stok-opname
+        - img [ref=e43]
+        - generic [ref=e47]: Stok Opname
+      - link "Permintaan Keluar" [ref=e48] [cursor=pointer]:
+        - /url: http://localhost:8000/barang-keluar/permintaan
+        - img [ref=e50]
+        - generic [ref=e53]: Permintaan Keluar
+      - paragraph [ref=e54]: Laporan
+      - link "Log Tambah" [ref=e55] [cursor=pointer]:
+        - /url: http://localhost:8000/log-tambah
+        - img [ref=e57]
+        - generic [ref=e60]: Log Tambah
+      - link "Log Edit" [ref=e61] [cursor=pointer]:
+        - /url: http://localhost:8000/log-edit
+        - img [ref=e63]
+        - generic [ref=e66]: Log Edit
+      - link "Log Hapus" [ref=e67] [cursor=pointer]:
+        - /url: http://localhost:8000/log-hapus
+        - img [ref=e69]
+        - generic [ref=e72]: Log Hapus
+      - paragraph [ref=e73]: ADMIN
+      - link "Akun" [ref=e74] [cursor=pointer]:
+        - /url: http://localhost:8000/akun
+        - img [ref=e76]
+        - generic [ref=e79]: Akun
+      - link "Log Reset Akun" [ref=e80] [cursor=pointer]:
+        - /url: http://localhost:8000/akun/log-reset
+        - img [ref=e82]
+        - generic [ref=e85]: Log Reset Akun
+      - link "Log Hapus Akun" [ref=e86] [cursor=pointer]:
+        - /url: http://localhost:8000/akun/log-hapus
+        - img [ref=e88]
+        - generic [ref=e91]: Log Hapus Akun
+  - generic [ref=e92]:
+    - banner [ref=e93]:
+      - generic [ref=e94]:
+        - heading "Barang Keluar" [level=1] [ref=e97]
+        - generic [ref=e98]:
+          - button "AI Chat" [ref=e99] [cursor=pointer]:
+            - img [ref=e100]
+            - text: AI Chat
+          - button "admin Admin" [ref=e103] [cursor=pointer]:
+            - generic [ref=e104]:
+              - generic [ref=e105]: admin
+              - generic [ref=e106]: Admin
+            - img [ref=e107]
+    - main [ref=e109]:
+      - generic [ref=e111]:
+        - generic [ref=e112]:
+          - heading "Riwayat Barang Keluar" [level=2] [ref=e114]
+          - generic [ref=e115]:
+            - link "Export DOCX" [ref=e116] [cursor=pointer]:
+              - /url: http://localhost:8000/barang-keluar/export/docx
+            - link "Export PDF" [ref=e117] [cursor=pointer]:
+              - /url: http://localhost:8000/barang-keluar/export/pdf
+            - link "Tambah Barang Keluar" [ref=e118] [cursor=pointer]:
+              - /url: http://localhost:8000/barang-keluar/tambah
+        - generic [ref=e120]:
+          - generic [ref=e121]:
+            - generic [ref=e122]:
+              - generic [ref=e123]: Cari Barang
+              - generic [ref=e124]:
+                - img
+                - combobox "Cari Barang Cari barang dengan suara" [ref=e125]
+                - button "Cari barang dengan suara" [ref=e126] [cursor=pointer]:
+                  - img [ref=e127]
+            - generic [ref=e130]:
+              - generic [ref=e131]: Nama Guru
+              - generic [ref=e132]:
+                - img
+                - combobox "Nama Guru Cari guru dengan suara" [ref=e133]
+                - button "Cari guru dengan suara" [ref=e134] [cursor=pointer]:
+                  - img [ref=e135]
+          - generic [ref=e138]:
+            - generic [ref=e139]:
+              - generic [ref=e140]: Kategori
+              - generic [ref=e141]:
+                - img
+                - combobox "Kategori Cari kategori dengan suara" [ref=e142]
+                - button "Cari kategori dengan suara" [ref=e143] [cursor=pointer]:
+                  - img [ref=e144]
+            - generic [ref=e147]:
+              - generic [ref=e148]: Filter Ulasan
+              - generic [ref=e149]:
+                - img
+                - textbox "Filter Ulasan Cari ulasan dengan suara" [ref=e150]:
+                  - /placeholder: Ketik ulasan barang keluar...
+                - button "Cari ulasan dengan suara" [ref=e151] [cursor=pointer]:
+                  - img [ref=e152]
+            - generic [ref=e155]:
+              - generic [ref=e156]: Filter Ulasan
+              - generic [ref=e157]:
+                - img
+                - textbox "Filter Ulasan Cari ulasan dengan suara" [ref=e158]:
+                  - /placeholder: Ketik ulasan barang keluar...
+                - button "Cari ulasan dengan suara" [ref=e159] [cursor=pointer]:
+                  - img [ref=e160]
+            - generic [ref=e163]:
+              - generic [ref=e164]: Ditinjau Oleh
+              - generic [ref=e165]:
+                - img
+                - combobox "Ditinjau Oleh Cari peninjau dengan suara" [ref=e166]
+                - button "Cari peninjau dengan suara" [ref=e167] [cursor=pointer]:
+                  - img [ref=e168]
+          - generic [ref=e171]:
+            - generic [ref=e172]: Status
+            - generic [ref=e173]:
+              - generic [ref=e174]:
+                - checkbox "Pending" [ref=e175]
+                - generic [ref=e176]: Pending
+              - generic [ref=e177]:
+                - checkbox "Disetujui" [ref=e178]
+                - generic [ref=e179]: Disetujui
+              - generic [ref=e180]:
+                - checkbox "Ditolak" [ref=e181]
+                - generic [ref=e182]: Ditolak
+          - generic [ref=e183]:
+            - generic [ref=e184]:
+              - generic [ref=e185]: Mulai
+              - textbox "Mulai" [ref=e186]
+            - generic [ref=e187]:
+              - generic [ref=e188]: Selesai
+              - textbox "Selesai" [ref=e189]
+            - link "Reset" [ref=e192] [cursor=pointer]:
+              - /url: http://localhost:8000/barang-keluar
+        - table [ref=e194]:
+          - rowgroup [ref=e195]:
+            - row "No Tanggal Status Pengaju Ditinjau Oleh Ulasan Jumlah Item Aksi" [ref=e196]:
+              - columnheader "No" [ref=e197]
+              - columnheader "Tanggal" [ref=e198]
+              - columnheader "Status" [ref=e199]
+              - columnheader "Pengaju" [ref=e200]
+              - columnheader "Ditinjau Oleh" [ref=e201]
+              - columnheader "Ulasan" [ref=e202]
+              - columnheader "Jumlah Item" [ref=e203]
+              - columnheader "Aksi" [ref=e204]
+          - rowgroup [ref=e205]:
+            - 'row "1 30/05/2025 23:30 Disetujui guru admin Distribusi aula #260 2 item Detail" [ref=e206]':
+              - cell "1" [ref=e207]
+              - cell "30/05/2025 23:30" [ref=e208]
+              - cell "Disetujui" [ref=e209]:
+                - generic [ref=e210]: Disetujui
+              - cell "guru" [ref=e211]
+              - cell "admin" [ref=e212]
+              - 'cell "Distribusi aula #260" [ref=e213]'
+              - cell "2 item" [ref=e214]
+              - cell "Detail" [ref=e215]:
+                - link "Detail" [ref=e217] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/260
+            - 'row "2 30/05/2025 10:30 Ditolak guru admin Kebutuhan UKS #259 4 item Detail" [ref=e218]':
+              - cell "2" [ref=e219]
+              - cell "30/05/2025 10:30" [ref=e220]
+              - cell "Ditolak" [ref=e221]:
+                - generic [ref=e222]: Ditolak
+              - cell "guru" [ref=e223]
+              - cell "admin" [ref=e224]
+              - 'cell "Kebutuhan UKS #259" [ref=e225]'
+              - cell "4 item" [ref=e226]
+              - cell "Detail" [ref=e227]:
+                - link "Detail" [ref=e229] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/259
+            - 'row "3 30/05/2025 06:30 Ditolak guru manager Pengadaan internal perpustakaan #258 5 item Detail" [ref=e230]':
+              - cell "3" [ref=e231]
+              - cell "30/05/2025 06:30" [ref=e232]
+              - cell "Ditolak" [ref=e233]:
+                - generic [ref=e234]: Ditolak
+              - cell "guru" [ref=e235]
+              - cell "manager" [ref=e236]
+              - 'cell "Pengadaan internal perpustakaan #258" [ref=e237]'
+              - cell "5 item" [ref=e238]
+              - cell "Detail" [ref=e239]:
+                - link "Detail" [ref=e241] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/258
+            - 'row "4 29/05/2025 15:30 Pending guru - Permintaan ruang guru #257 2 item Review" [ref=e242]':
+              - cell "4" [ref=e243]
+              - cell "29/05/2025 15:30" [ref=e244]
+              - cell "Pending" [ref=e245]:
+                - generic [ref=e246]: Pending
+              - cell "guru" [ref=e247]
+              - cell "-" [ref=e248]
+              - 'cell "Permintaan ruang guru #257" [ref=e249]'
+              - cell "2 item" [ref=e250]
+              - cell "Review" [ref=e251]:
+                - link "Review" [ref=e253] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/257
+            - 'row "5 29/05/2025 07:30 Pending guru - Persiapan administrasi #256 2 item Review" [ref=e254]':
+              - cell "5" [ref=e255]
+              - cell "29/05/2025 07:30" [ref=e256]
+              - cell "Pending" [ref=e257]:
+                - generic [ref=e258]: Pending
+              - cell "guru" [ref=e259]
+              - cell "-" [ref=e260]
+              - 'cell "Persiapan administrasi #256" [ref=e261]'
+              - cell "2 item" [ref=e262]
+              - cell "Review" [ref=e263]:
+                - link "Review" [ref=e265] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/256
+            - 'row "6 28/05/2025 18:30 Disetujui manager manager Pengadaan internal kelas #255 2 item Detail" [ref=e266]':
+              - cell "6" [ref=e267]
+              - cell "28/05/2025 18:30" [ref=e268]
+              - cell "Disetujui" [ref=e269]:
+                - generic [ref=e270]: Disetujui
+              - cell "manager" [ref=e271]
+              - cell "manager" [ref=e272]
+              - 'cell "Pengadaan internal kelas #255" [ref=e273]'
+              - cell "2 item" [ref=e274]
+              - cell "Detail" [ref=e275]:
+                - link "Detail" [ref=e277] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/255
+            - 'row "7 28/05/2025 12:30 Disetujui guru admin Kebutuhan perpustakaan #254 5 item Detail" [ref=e278]':
+              - cell "7" [ref=e279]
+              - cell "28/05/2025 12:30" [ref=e280]
+              - cell "Disetujui" [ref=e281]:
+                - generic [ref=e282]: Disetujui
+              - cell "guru" [ref=e283]
+              - cell "admin" [ref=e284]
+              - 'cell "Kebutuhan perpustakaan #254" [ref=e285]'
+              - cell "5 item" [ref=e286]
+              - cell "Detail" [ref=e287]:
+                - link "Detail" [ref=e289] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/254
+            - 'row "8 28/05/2025 04:30 Disetujui manager admin Kebutuhan kelas #253 4 item Detail" [ref=e290]':
+              - cell "8" [ref=e291]
+              - cell "28/05/2025 04:30" [ref=e292]
+              - cell "Disetujui" [ref=e293]:
+                - generic [ref=e294]: Disetujui
+              - cell "manager" [ref=e295]
+              - cell "admin" [ref=e296]
+              - 'cell "Kebutuhan kelas #253" [ref=e297]'
+              - cell "4 item" [ref=e298]
+              - cell "Detail" [ref=e299]:
+                - link "Detail" [ref=e301] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/253
+            - 'row "9 27/05/2025 22:30 Disetujui guru manager Persiapan ruang guru #252 4 item Detail" [ref=e302]':
+              - cell "9" [ref=e303]
+              - cell "27/05/2025 22:30" [ref=e304]
+              - cell "Disetujui" [ref=e305]:
+                - generic [ref=e306]: Disetujui
+              - cell "guru" [ref=e307]
+              - cell "manager" [ref=e308]
+              - 'cell "Persiapan ruang guru #252" [ref=e309]'
+              - cell "4 item" [ref=e310]
+              - cell "Detail" [ref=e311]:
+                - link "Detail" [ref=e313] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/252
+            - 'row "10 27/05/2025 10:30 Disetujui manager manager Permintaan perpustakaan #251 2 item Detail" [ref=e314]':
+              - cell "10" [ref=e315]
+              - cell "27/05/2025 10:30" [ref=e316]
+              - cell "Disetujui" [ref=e317]:
+                - generic [ref=e318]: Disetujui
+              - cell "manager" [ref=e319]
+              - cell "manager" [ref=e320]
+              - 'cell "Permintaan perpustakaan #251" [ref=e321]'
+              - cell "2 item" [ref=e322]
+              - cell "Detail" [ref=e323]:
+                - link "Detail" [ref=e325] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/251
+            - 'row "11 27/05/2025 04:30 Disetujui guru admin Distribusi UKS #250 4 item Detail" [ref=e326]':
+              - cell "11" [ref=e327]
+              - cell "27/05/2025 04:30" [ref=e328]
+              - cell "Disetujui" [ref=e329]:
+                - generic [ref=e330]: Disetujui
+              - cell "guru" [ref=e331]
+              - cell "admin" [ref=e332]
+              - 'cell "Distribusi UKS #250" [ref=e333]'
+              - cell "4 item" [ref=e334]
+              - cell "Detail" [ref=e335]:
+                - link "Detail" [ref=e337] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/250
+            - 'row "12 26/05/2025 21:30 Ditolak guru manager Pemakaian kelas #249 5 item Detail" [ref=e338]':
+              - cell "12" [ref=e339]
+              - cell "26/05/2025 21:30" [ref=e340]
+              - cell "Ditolak" [ref=e341]:
+                - generic [ref=e342]: Ditolak
+              - cell "guru" [ref=e343]
+              - cell "manager" [ref=e344]
+              - 'cell "Pemakaian kelas #249" [ref=e345]'
+              - cell "5 item" [ref=e346]
+              - cell "Detail" [ref=e347]:
+                - link "Detail" [ref=e349] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/249
+            - 'row "13 26/05/2025 13:30 Ditolak guru manager Distribusi ruang guru #248 2 item Detail" [ref=e350]':
+              - cell "13" [ref=e351]
+              - cell "26/05/2025 13:30" [ref=e352]
+              - cell "Ditolak" [ref=e353]:
+                - generic [ref=e354]: Ditolak
+              - cell "guru" [ref=e355]
+              - cell "manager" [ref=e356]
+              - 'cell "Distribusi ruang guru #248" [ref=e357]'
+              - cell "2 item" [ref=e358]
+              - cell "Detail" [ref=e359]:
+                - link "Detail" [ref=e361] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/248
+            - 'row "14 26/05/2025 07:30 Pending guru - Permintaan UKS #247 2 item Review" [ref=e362]':
+              - cell "14" [ref=e363]
+              - cell "26/05/2025 07:30" [ref=e364]
+              - cell "Pending" [ref=e365]:
+                - generic [ref=e366]: Pending
+              - cell "guru" [ref=e367]
+              - cell "-" [ref=e368]
+              - 'cell "Permintaan UKS #247" [ref=e369]'
+              - cell "2 item" [ref=e370]
+              - cell "Review" [ref=e371]:
+                - link "Review" [ref=e373] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/247
+            - 'row "15 25/05/2025 20:30 Pending guru - Pemakaian kelas #246 3 item Review" [ref=e374]':
+              - cell "15" [ref=e375]
+              - cell "25/05/2025 20:30" [ref=e376]
+              - cell "Pending" [ref=e377]:
+                - generic [ref=e378]: Pending
+              - cell "guru" [ref=e379]
+              - cell "-" [ref=e380]
+              - 'cell "Pemakaian kelas #246" [ref=e381]'
+              - cell "3 item" [ref=e382]
+              - cell "Review" [ref=e383]:
+                - link "Review" [ref=e385] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/246
+            - 'row "16 25/05/2025 03:30 Disetujui admin admin Kebutuhan administrasi #245 3 item Detail" [ref=e386]':
+              - cell "16" [ref=e387]
+              - cell "25/05/2025 03:30" [ref=e388]
+              - cell "Disetujui" [ref=e389]:
+                - generic [ref=e390]: Disetujui
+              - cell "admin" [ref=e391]
+              - cell "admin" [ref=e392]
+              - 'cell "Kebutuhan administrasi #245" [ref=e393]'
+              - cell "3 item" [ref=e394]
+              - cell "Detail" [ref=e395]:
+                - link "Detail" [ref=e397] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/245
+            - 'row "17 24/05/2025 15:30 Disetujui guru manager Pemakaian lab komputer #244 4 item Detail" [ref=e398]':
+              - cell "17" [ref=e399]
+              - cell "24/05/2025 15:30" [ref=e400]
+              - cell "Disetujui" [ref=e401]:
+                - generic [ref=e402]: Disetujui
+              - cell "guru" [ref=e403]
+              - cell "manager" [ref=e404]
+              - 'cell "Pemakaian lab komputer #244" [ref=e405]'
+              - cell "4 item" [ref=e406]
+              - cell "Detail" [ref=e407]:
+                - link "Detail" [ref=e409] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/244
+            - 'row "18 24/05/2025 00:30 Disetujui manager admin Persiapan lab komputer #243 4 item Detail" [ref=e410]':
+              - cell "18" [ref=e411]
+              - cell "24/05/2025 00:30" [ref=e412]
+              - cell "Disetujui" [ref=e413]:
+                - generic [ref=e414]: Disetujui
+              - cell "manager" [ref=e415]
+              - cell "admin" [ref=e416]
+              - 'cell "Persiapan lab komputer #243" [ref=e417]'
+              - cell "4 item" [ref=e418]
+              - cell "Detail" [ref=e419]:
+                - link "Detail" [ref=e421] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/243
+            - 'row "19 23/05/2025 08:30 Disetujui guru admin Kebutuhan administrasi #242 2 item Detail" [ref=e422]':
+              - cell "19" [ref=e423]
+              - cell "23/05/2025 08:30" [ref=e424]
+              - cell "Disetujui" [ref=e425]:
+                - generic [ref=e426]: Disetujui
+              - cell "guru" [ref=e427]
+              - cell "admin" [ref=e428]
+              - 'cell "Kebutuhan administrasi #242" [ref=e429]'
+              - cell "2 item" [ref=e430]
+              - cell "Detail" [ref=e431]:
+                - link "Detail" [ref=e433] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/242
+            - 'row "20 22/05/2025 16:30 Disetujui manager admin Permintaan aula #241 2 item Detail" [ref=e434]':
+              - cell "20" [ref=e435]
+              - cell "22/05/2025 16:30" [ref=e436]
+              - cell "Disetujui" [ref=e437]:
+                - generic [ref=e438]: Disetujui
+              - cell "manager" [ref=e439]
+              - cell "admin" [ref=e440]
+              - 'cell "Permintaan aula #241" [ref=e441]'
+              - cell "2 item" [ref=e442]
+              - cell "Detail" [ref=e443]:
+                - link "Detail" [ref=e445] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/241
+            - 'row "21 22/05/2025 05:30 Disetujui guru manager Kebutuhan kegiatan lomba #240 2 item Detail" [ref=e446]':
+              - cell "21" [ref=e447]
+              - cell "22/05/2025 05:30" [ref=e448]
+              - cell "Disetujui" [ref=e449]:
+                - generic [ref=e450]: Disetujui
+              - cell "guru" [ref=e451]
+              - cell "manager" [ref=e452]
+              - 'cell "Kebutuhan kegiatan lomba #240" [ref=e453]'
+              - cell "2 item" [ref=e454]
+              - cell "Detail" [ref=e455]:
+                - link "Detail" [ref=e457] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/240
+            - 'row "22 21/05/2025 18:30 Ditolak guru manager Kebutuhan perpustakaan #239 3 item Detail" [ref=e458]':
+              - cell "22" [ref=e459]
+              - cell "21/05/2025 18:30" [ref=e460]
+              - cell "Ditolak" [ref=e461]:
+                - generic [ref=e462]: Ditolak
+              - cell "guru" [ref=e463]
+              - cell "manager" [ref=e464]
+              - 'cell "Kebutuhan perpustakaan #239" [ref=e465]'
+              - cell "3 item" [ref=e466]
+              - cell "Detail" [ref=e467]:
+                - link "Detail" [ref=e469] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/239
+            - 'row "23 21/05/2025 12:30 Ditolak guru admin Persiapan administrasi #238 2 item Detail" [ref=e470]':
+              - cell "23" [ref=e471]
+              - cell "21/05/2025 12:30" [ref=e472]
+              - cell "Ditolak" [ref=e473]:
+                - generic [ref=e474]: Ditolak
+              - cell "guru" [ref=e475]
+              - cell "admin" [ref=e476]
+              - 'cell "Persiapan administrasi #238" [ref=e477]'
+              - cell "2 item" [ref=e478]
+              - cell "Detail" [ref=e479]:
+                - link "Detail" [ref=e481] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/238
+            - 'row "24 21/05/2025 05:30 Pending guru - Permintaan aula #237 5 item Review" [ref=e482]':
+              - cell "24" [ref=e483]
+              - cell "21/05/2025 05:30" [ref=e484]
+              - cell "Pending" [ref=e485]:
+                - generic [ref=e486]: Pending
+              - cell "guru" [ref=e487]
+              - cell "-" [ref=e488]
+              - 'cell "Permintaan aula #237" [ref=e489]'
+              - cell "5 item" [ref=e490]
+              - cell "Review" [ref=e491]:
+                - link "Review" [ref=e493] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/237
+            - 'row "25 20/05/2025 14:30 Pending guru - Pengadaan internal lab komputer #236 4 item Review" [ref=e494]':
+              - cell "25" [ref=e495]
+              - cell "20/05/2025 14:30" [ref=e496]
+              - cell "Pending" [ref=e497]:
+                - generic [ref=e498]: Pending
+              - cell "guru" [ref=e499]
+              - cell "-" [ref=e500]
+              - 'cell "Pengadaan internal lab komputer #236" [ref=e501]'
+              - cell "4 item" [ref=e502]
+              - cell "Review" [ref=e503]:
+                - link "Review" [ref=e505] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/236
+            - 'row "26 20/05/2025 03:30 Disetujui admin admin Pemakaian kelas #235 2 item Detail" [ref=e506]':
+              - cell "26" [ref=e507]
+              - cell "20/05/2025 03:30" [ref=e508]
+              - cell "Disetujui" [ref=e509]:
+                - generic [ref=e510]: Disetujui
+              - cell "admin" [ref=e511]
+              - cell "admin" [ref=e512]
+              - 'cell "Pemakaian kelas #235" [ref=e513]'
+              - cell "2 item" [ref=e514]
+              - cell "Detail" [ref=e515]:
+                - link "Detail" [ref=e517] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/235
+            - 'row "27 19/05/2025 23:30 Disetujui guru admin Permintaan perpustakaan #234 3 item Detail" [ref=e518]':
+              - cell "27" [ref=e519]
+              - cell "19/05/2025 23:30" [ref=e520]
+              - cell "Disetujui" [ref=e521]:
+                - generic [ref=e522]: Disetujui
+              - cell "guru" [ref=e523]
+              - cell "admin" [ref=e524]
+              - 'cell "Permintaan perpustakaan #234" [ref=e525]'
+              - cell "3 item" [ref=e526]
+              - cell "Detail" [ref=e527]:
+                - link "Detail" [ref=e529] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/234
+            - 'row "28 19/05/2025 18:30 Disetujui admin manager Kebutuhan lab komputer #233 2 item Detail" [ref=e530]':
+              - cell "28" [ref=e531]
+              - cell "19/05/2025 18:30" [ref=e532]
+              - cell "Disetujui" [ref=e533]:
+                - generic [ref=e534]: Disetujui
+              - cell "admin" [ref=e535]
+              - cell "manager" [ref=e536]
+              - 'cell "Kebutuhan lab komputer #233" [ref=e537]'
+              - cell "2 item" [ref=e538]
+              - cell "Detail" [ref=e539]:
+                - link "Detail" [ref=e541] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/233
+            - 'row "29 19/05/2025 01:30 Disetujui guru manager Pemakaian ruang guru #232 2 item Detail" [ref=e542]':
+              - cell "29" [ref=e543]
+              - cell "19/05/2025 01:30" [ref=e544]
+              - cell "Disetujui" [ref=e545]:
+                - generic [ref=e546]: Disetujui
+              - cell "guru" [ref=e547]
+              - cell "manager" [ref=e548]
+              - 'cell "Pemakaian ruang guru #232" [ref=e549]'
+              - cell "2 item" [ref=e550]
+              - cell "Detail" [ref=e551]:
+                - link "Detail" [ref=e553] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/232
+            - 'row "30 18/05/2025 14:30 Disetujui manager manager Pengadaan internal aula #231 3 item Detail" [ref=e554]':
+              - cell "30" [ref=e555]
+              - cell "18/05/2025 14:30" [ref=e556]
+              - cell "Disetujui" [ref=e557]:
+                - generic [ref=e558]: Disetujui
+              - cell "manager" [ref=e559]
+              - cell "manager" [ref=e560]
+              - 'cell "Pengadaan internal aula #231" [ref=e561]'
+              - cell "3 item" [ref=e562]
+              - cell "Detail" [ref=e563]:
+                - link "Detail" [ref=e565] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/231
+            - 'row "31 18/05/2025 09:30 Disetujui guru manager Persiapan UKS #230 4 item Detail" [ref=e566]':
+              - cell "31" [ref=e567]
+              - cell "18/05/2025 09:30" [ref=e568]
+              - cell "Disetujui" [ref=e569]:
+                - generic [ref=e570]: Disetujui
+              - cell "guru" [ref=e571]
+              - cell "manager" [ref=e572]
+              - 'cell "Persiapan UKS #230" [ref=e573]'
+              - cell "4 item" [ref=e574]
+              - cell "Detail" [ref=e575]:
+                - link "Detail" [ref=e577] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/230
+            - 'row "32 17/05/2025 19:30 Ditolak guru admin Persiapan administrasi #229 5 item Detail" [ref=e578]':
+              - cell "32" [ref=e579]
+              - cell "17/05/2025 19:30" [ref=e580]
+              - cell "Ditolak" [ref=e581]:
+                - generic [ref=e582]: Ditolak
+              - cell "guru" [ref=e583]
+              - cell "admin" [ref=e584]
+              - 'cell "Persiapan administrasi #229" [ref=e585]'
+              - cell "5 item" [ref=e586]
+              - cell "Detail" [ref=e587]:
+                - link "Detail" [ref=e589] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/229
+            - 'row "33 17/05/2025 04:30 Ditolak guru manager Distribusi kelas #228 5 item Detail" [ref=e590]':
+              - cell "33" [ref=e591]
+              - cell "17/05/2025 04:30" [ref=e592]
+              - cell "Ditolak" [ref=e593]:
+                - generic [ref=e594]: Ditolak
+              - cell "guru" [ref=e595]
+              - cell "manager" [ref=e596]
+              - 'cell "Distribusi kelas #228" [ref=e597]'
+              - cell "5 item" [ref=e598]
+              - cell "Detail" [ref=e599]:
+                - link "Detail" [ref=e601] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/228
+            - 'row "34 16/05/2025 15:30 Pending guru - Kebutuhan aula #227 2 item Review" [ref=e602]':
+              - cell "34" [ref=e603]
+              - cell "16/05/2025 15:30" [ref=e604]
+              - cell "Pending" [ref=e605]:
+                - generic [ref=e606]: Pending
+              - cell "guru" [ref=e607]
+              - cell "-" [ref=e608]
+              - 'cell "Kebutuhan aula #227" [ref=e609]'
+              - cell "2 item" [ref=e610]
+              - cell "Review" [ref=e611]:
+                - link "Review" [ref=e613] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/227
+            - 'row "35 16/05/2025 09:30 Pending guru - Pemakaian lab komputer #226 4 item Review" [ref=e614]':
+              - cell "35" [ref=e615]
+              - cell "16/05/2025 09:30" [ref=e616]
+              - cell "Pending" [ref=e617]:
+                - generic [ref=e618]: Pending
+              - cell "guru" [ref=e619]
+              - cell "-" [ref=e620]
+              - 'cell "Pemakaian lab komputer #226" [ref=e621]'
+              - cell "4 item" [ref=e622]
+              - cell "Review" [ref=e623]:
+                - link "Review" [ref=e625] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/226
+            - 'row "36 15/05/2025 20:30 Disetujui admin manager Persiapan kegiatan lomba #225 4 item Detail" [ref=e626]':
+              - cell "36" [ref=e627]
+              - cell "15/05/2025 20:30" [ref=e628]
+              - cell "Disetujui" [ref=e629]:
+                - generic [ref=e630]: Disetujui
+              - cell "admin" [ref=e631]
+              - cell "manager" [ref=e632]
+              - 'cell "Persiapan kegiatan lomba #225" [ref=e633]'
+              - cell "4 item" [ref=e634]
+              - cell "Detail" [ref=e635]:
+                - link "Detail" [ref=e637] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/225
+            - 'row "37 15/05/2025 10:30 Disetujui guru admin Persiapan lab komputer #224 4 item Detail" [ref=e638]':
+              - cell "37" [ref=e639]
+              - cell "15/05/2025 10:30" [ref=e640]
+              - cell "Disetujui" [ref=e641]:
+                - generic [ref=e642]: Disetujui
+              - cell "guru" [ref=e643]
+              - cell "admin" [ref=e644]
+              - 'cell "Persiapan lab komputer #224" [ref=e645]'
+              - cell "4 item" [ref=e646]
+              - cell "Detail" [ref=e647]:
+                - link "Detail" [ref=e649] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/224
+            - 'row "38 14/05/2025 21:30 Disetujui manager admin Kebutuhan administrasi #223 3 item Detail" [ref=e650]':
+              - cell "38" [ref=e651]
+              - cell "14/05/2025 21:30" [ref=e652]
+              - cell "Disetujui" [ref=e653]:
+                - generic [ref=e654]: Disetujui
+              - cell "manager" [ref=e655]
+              - cell "admin" [ref=e656]
+              - 'cell "Kebutuhan administrasi #223" [ref=e657]'
+              - cell "3 item" [ref=e658]
+              - cell "Detail" [ref=e659]:
+                - link "Detail" [ref=e661] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/223
+            - 'row "39 14/05/2025 15:30 Disetujui guru admin Pengadaan internal administrasi #222 4 item Detail" [ref=e662]':
+              - cell "39" [ref=e663]
+              - cell "14/05/2025 15:30" [ref=e664]
+              - cell "Disetujui" [ref=e665]:
+                - generic [ref=e666]: Disetujui
+              - cell "guru" [ref=e667]
+              - cell "admin" [ref=e668]
+              - 'cell "Pengadaan internal administrasi #222" [ref=e669]'
+              - cell "4 item" [ref=e670]
+              - cell "Detail" [ref=e671]:
+                - link "Detail" [ref=e673] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/222
+            - 'row "40 14/05/2025 05:30 Disetujui admin manager Pengadaan internal ruang guru #221 4 item Detail" [ref=e674]':
+              - cell "40" [ref=e675]
+              - cell "14/05/2025 05:30" [ref=e676]
+              - cell "Disetujui" [ref=e677]:
+                - generic [ref=e678]: Disetujui
+              - cell "admin" [ref=e679]
+              - cell "manager" [ref=e680]
+              - 'cell "Pengadaan internal ruang guru #221" [ref=e681]'
+              - cell "4 item" [ref=e682]
+              - cell "Detail" [ref=e683]:
+                - link "Detail" [ref=e685] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/221
+            - 'row "41 13/05/2025 16:30 Disetujui guru admin Permintaan perpustakaan #220 3 item Detail" [ref=e686]':
+              - cell "41" [ref=e687]
+              - cell "13/05/2025 16:30" [ref=e688]
+              - cell "Disetujui" [ref=e689]:
+                - generic [ref=e690]: Disetujui
+              - cell "guru" [ref=e691]
+              - cell "admin" [ref=e692]
+              - 'cell "Permintaan perpustakaan #220" [ref=e693]'
+              - cell "3 item" [ref=e694]
+              - cell "Detail" [ref=e695]:
+                - link "Detail" [ref=e697] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/220
+            - 'row "42 13/05/2025 03:30 Ditolak guru manager Permintaan lab komputer #219 4 item Detail" [ref=e698]':
+              - cell "42" [ref=e699]
+              - cell "13/05/2025 03:30" [ref=e700]
+              - cell "Ditolak" [ref=e701]:
+                - generic [ref=e702]: Ditolak
+              - cell "guru" [ref=e703]
+              - cell "manager" [ref=e704]
+              - 'cell "Permintaan lab komputer #219" [ref=e705]'
+              - cell "4 item" [ref=e706]
+              - cell "Detail" [ref=e707]:
+                - link "Detail" [ref=e709] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/219
+            - 'row "43 12/05/2025 20:30 Ditolak guru manager Pengadaan internal kegiatan lomba #218 3 item Detail" [ref=e710]':
+              - cell "43" [ref=e711]
+              - cell "12/05/2025 20:30" [ref=e712]
+              - cell "Ditolak" [ref=e713]:
+                - generic [ref=e714]: Ditolak
+              - cell "guru" [ref=e715]
+              - cell "manager" [ref=e716]
+              - 'cell "Pengadaan internal kegiatan lomba #218" [ref=e717]'
+              - cell "3 item" [ref=e718]
+              - cell "Detail" [ref=e719]:
+                - link "Detail" [ref=e721] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/218
+            - 'row "44 12/05/2025 12:30 Pending guru - Persiapan ruang guru #217 3 item Review" [ref=e722]':
+              - cell "44" [ref=e723]
+              - cell "12/05/2025 12:30" [ref=e724]
+              - cell "Pending" [ref=e725]:
+                - generic [ref=e726]: Pending
+              - cell "guru" [ref=e727]
+              - cell "-" [ref=e728]
+              - 'cell "Persiapan ruang guru #217" [ref=e729]'
+              - cell "3 item" [ref=e730]
+              - cell "Review" [ref=e731]:
+                - link "Review" [ref=e733] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/217
+            - 'row "45 12/05/2025 03:30 Pending guru - Pengadaan internal kegiatan lomba #216 3 item Review" [ref=e734]':
+              - cell "45" [ref=e735]
+              - cell "12/05/2025 03:30" [ref=e736]
+              - cell "Pending" [ref=e737]:
+                - generic [ref=e738]: Pending
+              - cell "guru" [ref=e739]
+              - cell "-" [ref=e740]
+              - 'cell "Pengadaan internal kegiatan lomba #216" [ref=e741]'
+              - cell "3 item" [ref=e742]
+              - cell "Review" [ref=e743]:
+                - link "Review" [ref=e745] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/216
+            - 'row "46 11/05/2025 09:30 Disetujui manager admin Permintaan lab komputer #215 2 item Detail" [ref=e746]':
+              - cell "46" [ref=e747]
+              - cell "11/05/2025 09:30" [ref=e748]
+              - cell "Disetujui" [ref=e749]:
+                - generic [ref=e750]: Disetujui
+              - cell "manager" [ref=e751]
+              - cell "admin" [ref=e752]
+              - 'cell "Permintaan lab komputer #215" [ref=e753]'
+              - cell "2 item" [ref=e754]
+              - cell "Detail" [ref=e755]:
+                - link "Detail" [ref=e757] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/215
+            - 'row "47 10/05/2025 18:30 Disetujui guru admin Distribusi kelas #214 3 item Detail" [ref=e758]':
+              - cell "47" [ref=e759]
+              - cell "10/05/2025 18:30" [ref=e760]
+              - cell "Disetujui" [ref=e761]:
+                - generic [ref=e762]: Disetujui
+              - cell "guru" [ref=e763]
+              - cell "admin" [ref=e764]
+              - 'cell "Distribusi kelas #214" [ref=e765]'
+              - cell "3 item" [ref=e766]
+              - cell "Detail" [ref=e767]:
+                - link "Detail" [ref=e769] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/214
+            - 'row "48 10/05/2025 05:30 Disetujui manager admin Kebutuhan UKS #213 3 item Detail" [ref=e770]':
+              - cell "48" [ref=e771]
+              - cell "10/05/2025 05:30" [ref=e772]
+              - cell "Disetujui" [ref=e773]:
+                - generic [ref=e774]: Disetujui
+              - cell "manager" [ref=e775]
+              - cell "admin" [ref=e776]
+              - 'cell "Kebutuhan UKS #213" [ref=e777]'
+              - cell "3 item" [ref=e778]
+              - cell "Detail" [ref=e779]:
+                - link "Detail" [ref=e781] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/213
+            - 'row "49 09/05/2025 18:30 Disetujui guru manager Pengadaan internal lab komputer #212 2 item Detail" [ref=e782]':
+              - cell "49" [ref=e783]
+              - cell "09/05/2025 18:30" [ref=e784]
+              - cell "Disetujui" [ref=e785]:
+                - generic [ref=e786]: Disetujui
+              - cell "guru" [ref=e787]
+              - cell "manager" [ref=e788]
+              - 'cell "Pengadaan internal lab komputer #212" [ref=e789]'
+              - cell "2 item" [ref=e790]
+              - cell "Detail" [ref=e791]:
+                - link "Detail" [ref=e793] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/212
+            - 'row "50 09/05/2025 03:30 Disetujui manager manager Permintaan UKS #211 2 item Detail" [ref=e794]':
+              - cell "50" [ref=e795]
+              - cell "09/05/2025 03:30" [ref=e796]
+              - cell "Disetujui" [ref=e797]:
+                - generic [ref=e798]: Disetujui
+              - cell "manager" [ref=e799]
+              - cell "manager" [ref=e800]
+              - 'cell "Permintaan UKS #211" [ref=e801]'
+              - cell "2 item" [ref=e802]
+              - cell "Detail" [ref=e803]:
+                - link "Detail" [ref=e805] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/211
+            - 'row "51 08/05/2025 18:30 Disetujui guru admin Permintaan aula #210 4 item Detail" [ref=e806]':
+              - cell "51" [ref=e807]
+              - cell "08/05/2025 18:30" [ref=e808]
+              - cell "Disetujui" [ref=e809]:
+                - generic [ref=e810]: Disetujui
+              - cell "guru" [ref=e811]
+              - cell "admin" [ref=e812]
+              - 'cell "Permintaan aula #210" [ref=e813]'
+              - cell "4 item" [ref=e814]
+              - cell "Detail" [ref=e815]:
+                - link "Detail" [ref=e817] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/210
+            - 'row "52 08/05/2025 13:30 Ditolak guru admin Pemakaian kelas #209 4 item Detail" [ref=e818]':
+              - cell "52" [ref=e819]
+              - cell "08/05/2025 13:30" [ref=e820]
+              - cell "Ditolak" [ref=e821]:
+                - generic [ref=e822]: Ditolak
+              - cell "guru" [ref=e823]
+              - cell "admin" [ref=e824]
+              - 'cell "Pemakaian kelas #209" [ref=e825]'
+              - cell "4 item" [ref=e826]
+              - cell "Detail" [ref=e827]:
+                - link "Detail" [ref=e829] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/209
+            - 'row "53 08/05/2025 02:30 Ditolak guru admin Distribusi kelas #208 4 item Detail" [ref=e830]':
+              - cell "53" [ref=e831]
+              - cell "08/05/2025 02:30" [ref=e832]
+              - cell "Ditolak" [ref=e833]:
+                - generic [ref=e834]: Ditolak
+              - cell "guru" [ref=e835]
+              - cell "admin" [ref=e836]
+              - 'cell "Distribusi kelas #208" [ref=e837]'
+              - cell "4 item" [ref=e838]
+              - cell "Detail" [ref=e839]:
+                - link "Detail" [ref=e841] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/208
+            - 'row "54 07/05/2025 17:30 Pending guru - Persiapan UKS #207 4 item Review" [ref=e842]':
+              - cell "54" [ref=e843]
+              - cell "07/05/2025 17:30" [ref=e844]
+              - cell "Pending" [ref=e845]:
+                - generic [ref=e846]: Pending
+              - cell "guru" [ref=e847]
+              - cell "-" [ref=e848]
+              - 'cell "Persiapan UKS #207" [ref=e849]'
+              - cell "4 item" [ref=e850]
+              - cell "Review" [ref=e851]:
+                - link "Review" [ref=e853] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/207
+            - 'row "55 07/05/2025 09:30 Pending guru - Persiapan kegiatan lomba #206 5 item Review" [ref=e854]':
+              - cell "55" [ref=e855]
+              - cell "07/05/2025 09:30" [ref=e856]
+              - cell "Pending" [ref=e857]:
+                - generic [ref=e858]: Pending
+              - cell "guru" [ref=e859]
+              - cell "-" [ref=e860]
+              - 'cell "Persiapan kegiatan lomba #206" [ref=e861]'
+              - cell "5 item" [ref=e862]
+              - cell "Review" [ref=e863]:
+                - link "Review" [ref=e865] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/206
+            - 'row "56 07/05/2025 03:30 Disetujui manager admin Distribusi perpustakaan #205 4 item Detail" [ref=e866]':
+              - cell "56" [ref=e867]
+              - cell "07/05/2025 03:30" [ref=e868]
+              - cell "Disetujui" [ref=e869]:
+                - generic [ref=e870]: Disetujui
+              - cell "manager" [ref=e871]
+              - cell "admin" [ref=e872]
+              - 'cell "Distribusi perpustakaan #205" [ref=e873]'
+              - cell "4 item" [ref=e874]
+              - cell "Detail" [ref=e875]:
+                - link "Detail" [ref=e877] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/205
+            - 'row "57 06/05/2025 09:30 Disetujui guru manager Distribusi ruang guru #204 4 item Detail" [ref=e878]':
+              - cell "57" [ref=e879]
+              - cell "06/05/2025 09:30" [ref=e880]
+              - cell "Disetujui" [ref=e881]:
+                - generic [ref=e882]: Disetujui
+              - cell "guru" [ref=e883]
+              - cell "manager" [ref=e884]
+              - 'cell "Distribusi ruang guru #204" [ref=e885]'
+              - cell "4 item" [ref=e886]
+              - cell "Detail" [ref=e887]:
+                - link "Detail" [ref=e889] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/204
+            - 'row "58 05/05/2025 23:30 Disetujui manager admin Persiapan UKS #203 4 item Detail" [ref=e890]':
+              - cell "58" [ref=e891]
+              - cell "05/05/2025 23:30" [ref=e892]
+              - cell "Disetujui" [ref=e893]:
+                - generic [ref=e894]: Disetujui
+              - cell "manager" [ref=e895]
+              - cell "admin" [ref=e896]
+              - 'cell "Persiapan UKS #203" [ref=e897]'
+              - cell "4 item" [ref=e898]
+              - cell "Detail" [ref=e899]:
+                - link "Detail" [ref=e901] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/203
+            - 'row "59 05/05/2025 16:30 Disetujui guru admin Permintaan kegiatan lomba #202 5 item Detail" [ref=e902]':
+              - cell "59" [ref=e903]
+              - cell "05/05/2025 16:30" [ref=e904]
+              - cell "Disetujui" [ref=e905]:
+                - generic [ref=e906]: Disetujui
+              - cell "guru" [ref=e907]
+              - cell "admin" [ref=e908]
+              - 'cell "Permintaan kegiatan lomba #202" [ref=e909]'
+              - cell "5 item" [ref=e910]
+              - cell "Detail" [ref=e911]:
+                - link "Detail" [ref=e913] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/202
+            - 'row "60 05/05/2025 01:30 Disetujui admin admin Distribusi perpustakaan #201 4 item Detail" [ref=e914]':
+              - cell "60" [ref=e915]
+              - cell "05/05/2025 01:30" [ref=e916]
+              - cell "Disetujui" [ref=e917]:
+                - generic [ref=e918]: Disetujui
+              - cell "admin" [ref=e919]
+              - cell "admin" [ref=e920]
+              - 'cell "Distribusi perpustakaan #201" [ref=e921]'
+              - cell "4 item" [ref=e922]
+              - cell "Detail" [ref=e923]:
+                - link "Detail" [ref=e925] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/201
+            - 'row "61 04/05/2025 10:30 Disetujui guru manager Pengadaan internal aula #200 5 item Detail" [ref=e926]':
+              - cell "61" [ref=e927]
+              - cell "04/05/2025 10:30" [ref=e928]
+              - cell "Disetujui" [ref=e929]:
+                - generic [ref=e930]: Disetujui
+              - cell "guru" [ref=e931]
+              - cell "manager" [ref=e932]
+              - 'cell "Pengadaan internal aula #200" [ref=e933]'
+              - cell "5 item" [ref=e934]
+              - cell "Detail" [ref=e935]:
+                - link "Detail" [ref=e937] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/200
+            - 'row "62 04/05/2025 00:30 Ditolak guru manager Pengadaan internal ruang guru #199 2 item Detail" [ref=e938]':
+              - cell "62" [ref=e939]
+              - cell "04/05/2025 00:30" [ref=e940]
+              - cell "Ditolak" [ref=e941]:
+                - generic [ref=e942]: Ditolak
+              - cell "guru" [ref=e943]
+              - cell "manager" [ref=e944]
+              - 'cell "Pengadaan internal ruang guru #199" [ref=e945]'
+              - cell "2 item" [ref=e946]
+              - cell "Detail" [ref=e947]:
+                - link "Detail" [ref=e949] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/199
+            - 'row "63 03/05/2025 16:30 Ditolak guru manager Permintaan kegiatan lomba #198 3 item Detail" [ref=e950]':
+              - cell "63" [ref=e951]
+              - cell "03/05/2025 16:30" [ref=e952]
+              - cell "Ditolak" [ref=e953]:
+                - generic [ref=e954]: Ditolak
+              - cell "guru" [ref=e955]
+              - cell "manager" [ref=e956]
+              - 'cell "Permintaan kegiatan lomba #198" [ref=e957]'
+              - cell "3 item" [ref=e958]
+              - cell "Detail" [ref=e959]:
+                - link "Detail" [ref=e961] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/198
+            - 'row "64 03/05/2025 00:30 Pending guru - Kebutuhan ruang guru #197 3 item Review" [ref=e962]':
+              - cell "64" [ref=e963]
+              - cell "03/05/2025 00:30" [ref=e964]
+              - cell "Pending" [ref=e965]:
+                - generic [ref=e966]: Pending
+              - cell "guru" [ref=e967]
+              - cell "-" [ref=e968]
+              - 'cell "Kebutuhan ruang guru #197" [ref=e969]'
+              - cell "3 item" [ref=e970]
+              - cell "Review" [ref=e971]:
+                - link "Review" [ref=e973] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/197
+            - 'row "65 02/05/2025 07:30 Pending guru - Persiapan administrasi #196 5 item Review" [ref=e974]':
+              - cell "65" [ref=e975]
+              - cell "02/05/2025 07:30" [ref=e976]
+              - cell "Pending" [ref=e977]:
+                - generic [ref=e978]: Pending
+              - cell "guru" [ref=e979]
+              - cell "-" [ref=e980]
+              - 'cell "Persiapan administrasi #196" [ref=e981]'
+              - cell "5 item" [ref=e982]
+              - cell "Review" [ref=e983]:
+                - link "Review" [ref=e985] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/196
+            - 'row "66 01/05/2025 16:30 Disetujui manager manager Distribusi lab komputer #195 5 item Detail" [ref=e986]':
+              - cell "66" [ref=e987]
+              - cell "01/05/2025 16:30" [ref=e988]
+              - cell "Disetujui" [ref=e989]:
+                - generic [ref=e990]: Disetujui
+              - cell "manager" [ref=e991]
+              - cell "manager" [ref=e992]
+              - 'cell "Distribusi lab komputer #195" [ref=e993]'
+              - cell "5 item" [ref=e994]
+              - cell "Detail" [ref=e995]:
+                - link "Detail" [ref=e997] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/195
+            - 'row "67 01/05/2025 00:30 Disetujui guru manager Kebutuhan UKS #194 2 item Detail" [ref=e998]':
+              - cell "67" [ref=e999]
+              - cell "01/05/2025 00:30" [ref=e1000]
+              - cell "Disetujui" [ref=e1001]:
+                - generic [ref=e1002]: Disetujui
+              - cell "guru" [ref=e1003]
+              - cell "manager" [ref=e1004]
+              - 'cell "Kebutuhan UKS #194" [ref=e1005]'
+              - cell "2 item" [ref=e1006]
+              - cell "Detail" [ref=e1007]:
+                - link "Detail" [ref=e1009] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/194
+            - 'row "68 30/04/2025 18:30 Disetujui manager admin Kebutuhan kegiatan lomba #193 2 item Detail" [ref=e1010]':
+              - cell "68" [ref=e1011]
+              - cell "30/04/2025 18:30" [ref=e1012]
+              - cell "Disetujui" [ref=e1013]:
+                - generic [ref=e1014]: Disetujui
+              - cell "manager" [ref=e1015]
+              - cell "admin" [ref=e1016]
+              - 'cell "Kebutuhan kegiatan lomba #193" [ref=e1017]'
+              - cell "2 item" [ref=e1018]
+              - cell "Detail" [ref=e1019]:
+                - link "Detail" [ref=e1021] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/193
+            - 'row "69 30/04/2025 07:30 Disetujui guru manager Distribusi aula #192 3 item Detail" [ref=e1022]':
+              - cell "69" [ref=e1023]
+              - cell "30/04/2025 07:30" [ref=e1024]
+              - cell "Disetujui" [ref=e1025]:
+                - generic [ref=e1026]: Disetujui
+              - cell "guru" [ref=e1027]
+              - cell "manager" [ref=e1028]
+              - 'cell "Distribusi aula #192" [ref=e1029]'
+              - cell "3 item" [ref=e1030]
+              - cell "Detail" [ref=e1031]:
+                - link "Detail" [ref=e1033] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/192
+            - 'row "70 29/04/2025 19:30 Disetujui manager manager Distribusi ruang guru #191 3 item Detail" [ref=e1034]':
+              - cell "70" [ref=e1035]
+              - cell "29/04/2025 19:30" [ref=e1036]
+              - cell "Disetujui" [ref=e1037]:
+                - generic [ref=e1038]: Disetujui
+              - cell "manager" [ref=e1039]
+              - cell "manager" [ref=e1040]
+              - 'cell "Distribusi ruang guru #191" [ref=e1041]'
+              - cell "3 item" [ref=e1042]
+              - cell "Detail" [ref=e1043]:
+                - link "Detail" [ref=e1045] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/191
+            - 'row "71 29/04/2025 04:30 Disetujui guru admin Distribusi administrasi #190 3 item Detail" [ref=e1046]':
+              - cell "71" [ref=e1047]
+              - cell "29/04/2025 04:30" [ref=e1048]
+              - cell "Disetujui" [ref=e1049]:
+                - generic [ref=e1050]: Disetujui
+              - cell "guru" [ref=e1051]
+              - cell "admin" [ref=e1052]
+              - 'cell "Distribusi administrasi #190" [ref=e1053]'
+              - cell "3 item" [ref=e1054]
+              - cell "Detail" [ref=e1055]:
+                - link "Detail" [ref=e1057] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/190
+            - 'row "72 28/04/2025 19:30 Ditolak guru admin Pemakaian UKS #189 4 item Detail" [ref=e1058]':
+              - cell "72" [ref=e1059]
+              - cell "28/04/2025 19:30" [ref=e1060]
+              - cell "Ditolak" [ref=e1061]:
+                - generic [ref=e1062]: Ditolak
+              - cell "guru" [ref=e1063]
+              - cell "admin" [ref=e1064]
+              - 'cell "Pemakaian UKS #189" [ref=e1065]'
+              - cell "4 item" [ref=e1066]
+              - cell "Detail" [ref=e1067]:
+                - link "Detail" [ref=e1069] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/189
+            - 'row "73 28/04/2025 09:30 Ditolak guru admin Pemakaian aula #188 5 item Detail" [ref=e1070]':
+              - cell "73" [ref=e1071]
+              - cell "28/04/2025 09:30" [ref=e1072]
+              - cell "Ditolak" [ref=e1073]:
+                - generic [ref=e1074]: Ditolak
+              - cell "guru" [ref=e1075]
+              - cell "admin" [ref=e1076]
+              - 'cell "Pemakaian aula #188" [ref=e1077]'
+              - cell "5 item" [ref=e1078]
+              - cell "Detail" [ref=e1079]:
+                - link "Detail" [ref=e1081] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/188
+            - 'row "74 27/04/2025 18:30 Pending guru - Distribusi kelas #187 2 item Review" [ref=e1082]':
+              - cell "74" [ref=e1083]
+              - cell "27/04/2025 18:30" [ref=e1084]
+              - cell "Pending" [ref=e1085]:
+                - generic [ref=e1086]: Pending
+              - cell "guru" [ref=e1087]
+              - cell "-" [ref=e1088]
+              - 'cell "Distribusi kelas #187" [ref=e1089]'
+              - cell "2 item" [ref=e1090]
+              - cell "Review" [ref=e1091]:
+                - link "Review" [ref=e1093] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/187
+            - 'row "75 27/04/2025 09:30 Pending guru - Distribusi perpustakaan #186 5 item Review" [ref=e1094]':
+              - cell "75" [ref=e1095]
+              - cell "27/04/2025 09:30" [ref=e1096]
+              - cell "Pending" [ref=e1097]:
+                - generic [ref=e1098]: Pending
+              - cell "guru" [ref=e1099]
+              - cell "-" [ref=e1100]
+              - 'cell "Distribusi perpustakaan #186" [ref=e1101]'
+              - cell "5 item" [ref=e1102]
+              - cell "Review" [ref=e1103]:
+                - link "Review" [ref=e1105] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/186
+            - 'row "76 27/04/2025 05:30 Disetujui manager admin Distribusi aula #185 4 item Detail" [ref=e1106]':
+              - cell "76" [ref=e1107]
+              - cell "27/04/2025 05:30" [ref=e1108]
+              - cell "Disetujui" [ref=e1109]:
+                - generic [ref=e1110]: Disetujui
+              - cell "manager" [ref=e1111]
+              - cell "admin" [ref=e1112]
+              - 'cell "Distribusi aula #185" [ref=e1113]'
+              - cell "4 item" [ref=e1114]
+              - cell "Detail" [ref=e1115]:
+                - link "Detail" [ref=e1117] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/185
+            - 'row "77 26/04/2025 15:30 Disetujui guru manager Pemakaian aula #184 3 item Detail" [ref=e1118]':
+              - cell "77" [ref=e1119]
+              - cell "26/04/2025 15:30" [ref=e1120]
+              - cell "Disetujui" [ref=e1121]:
+                - generic [ref=e1122]: Disetujui
+              - cell "guru" [ref=e1123]
+              - cell "manager" [ref=e1124]
+              - 'cell "Pemakaian aula #184" [ref=e1125]'
+              - cell "3 item" [ref=e1126]
+              - cell "Detail" [ref=e1127]:
+                - link "Detail" [ref=e1129] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/184
+            - 'row "78 26/04/2025 10:30 Disetujui manager manager Pengadaan internal kelas #183 4 item Detail" [ref=e1130]':
+              - cell "78" [ref=e1131]
+              - cell "26/04/2025 10:30" [ref=e1132]
+              - cell "Disetujui" [ref=e1133]:
+                - generic [ref=e1134]: Disetujui
+              - cell "manager" [ref=e1135]
+              - cell "manager" [ref=e1136]
+              - 'cell "Pengadaan internal kelas #183" [ref=e1137]'
+              - cell "4 item" [ref=e1138]
+              - cell "Detail" [ref=e1139]:
+                - link "Detail" [ref=e1141] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/183
+            - 'row "79 26/04/2025 01:30 Disetujui guru manager Persiapan kelas #182 4 item Detail" [ref=e1142]':
+              - cell "79" [ref=e1143]
+              - cell "26/04/2025 01:30" [ref=e1144]
+              - cell "Disetujui" [ref=e1145]:
+                - generic [ref=e1146]: Disetujui
+              - cell "guru" [ref=e1147]
+              - cell "manager" [ref=e1148]
+              - 'cell "Persiapan kelas #182" [ref=e1149]'
+              - cell "4 item" [ref=e1150]
+              - cell "Detail" [ref=e1151]:
+                - link "Detail" [ref=e1153] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/182
+            - 'row "80 25/04/2025 20:30 Disetujui admin admin Permintaan lab komputer #181 4 item Detail" [ref=e1154]':
+              - cell "80" [ref=e1155]
+              - cell "25/04/2025 20:30" [ref=e1156]
+              - cell "Disetujui" [ref=e1157]:
+                - generic [ref=e1158]: Disetujui
+              - cell "admin" [ref=e1159]
+              - cell "admin" [ref=e1160]
+              - 'cell "Permintaan lab komputer #181" [ref=e1161]'
+              - cell "4 item" [ref=e1162]
+              - cell "Detail" [ref=e1163]:
+                - link "Detail" [ref=e1165] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/181
+            - 'row "81 25/04/2025 11:30 Disetujui guru manager Distribusi lab komputer #180 4 item Detail" [ref=e1166]':
+              - cell "81" [ref=e1167]
+              - cell "25/04/2025 11:30" [ref=e1168]
+              - cell "Disetujui" [ref=e1169]:
+                - generic [ref=e1170]: Disetujui
+              - cell "guru" [ref=e1171]
+              - cell "manager" [ref=e1172]
+              - 'cell "Distribusi lab komputer #180" [ref=e1173]'
+              - cell "4 item" [ref=e1174]
+              - cell "Detail" [ref=e1175]:
+                - link "Detail" [ref=e1177] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/180
+            - 'row "82 25/04/2025 00:30 Ditolak guru admin Kebutuhan ruang guru #179 4 item Detail" [ref=e1178]':
+              - cell "82" [ref=e1179]
+              - cell "25/04/2025 00:30" [ref=e1180]
+              - cell "Ditolak" [ref=e1181]:
+                - generic [ref=e1182]: Ditolak
+              - cell "guru" [ref=e1183]
+              - cell "admin" [ref=e1184]
+              - 'cell "Kebutuhan ruang guru #179" [ref=e1185]'
+              - cell "4 item" [ref=e1186]
+              - cell "Detail" [ref=e1187]:
+                - link "Detail" [ref=e1189] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/179
+            - 'row "83 24/04/2025 16:30 Ditolak guru admin Permintaan perpustakaan #178 2 item Detail" [ref=e1190]':
+              - cell "83" [ref=e1191]
+              - cell "24/04/2025 16:30" [ref=e1192]
+              - cell "Ditolak" [ref=e1193]:
+                - generic [ref=e1194]: Ditolak
+              - cell "guru" [ref=e1195]
+              - cell "admin" [ref=e1196]
+              - 'cell "Permintaan perpustakaan #178" [ref=e1197]'
+              - cell "2 item" [ref=e1198]
+              - cell "Detail" [ref=e1199]:
+                - link "Detail" [ref=e1201] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/178
+            - 'row "84 24/04/2025 03:30 Pending guru - Pengadaan internal aula #177 5 item Review" [ref=e1202]':
+              - cell "84" [ref=e1203]
+              - cell "24/04/2025 03:30" [ref=e1204]
+              - cell "Pending" [ref=e1205]:
+                - generic [ref=e1206]: Pending
+              - cell "guru" [ref=e1207]
+              - cell "-" [ref=e1208]
+              - 'cell "Pengadaan internal aula #177" [ref=e1209]'
+              - cell "5 item" [ref=e1210]
+              - cell "Review" [ref=e1211]:
+                - link "Review" [ref=e1213] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/177
+            - 'row "85 23/04/2025 15:30 Pending guru - Pengadaan internal kelas #176 5 item Review" [ref=e1214]':
+              - cell "85" [ref=e1215]
+              - cell "23/04/2025 15:30" [ref=e1216]
+              - cell "Pending" [ref=e1217]:
+                - generic [ref=e1218]: Pending
+              - cell "guru" [ref=e1219]
+              - cell "-" [ref=e1220]
+              - 'cell "Pengadaan internal kelas #176" [ref=e1221]'
+              - cell "5 item" [ref=e1222]
+              - cell "Review" [ref=e1223]:
+                - link "Review" [ref=e1225] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/176
+            - 'row "86 23/04/2025 02:30 Disetujui admin manager Permintaan ruang guru #175 5 item Detail" [ref=e1226]':
+              - cell "86" [ref=e1227]
+              - cell "23/04/2025 02:30" [ref=e1228]
+              - cell "Disetujui" [ref=e1229]:
+                - generic [ref=e1230]: Disetujui
+              - cell "admin" [ref=e1231]
+              - cell "manager" [ref=e1232]
+              - 'cell "Permintaan ruang guru #175" [ref=e1233]'
+              - cell "5 item" [ref=e1234]
+              - cell "Detail" [ref=e1235]:
+                - link "Detail" [ref=e1237] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/175
+            - 'row "87 22/04/2025 18:30 Disetujui guru admin Permintaan UKS #174 3 item Detail" [ref=e1238]':
+              - cell "87" [ref=e1239]
+              - cell "22/04/2025 18:30" [ref=e1240]
+              - cell "Disetujui" [ref=e1241]:
+                - generic [ref=e1242]: Disetujui
+              - cell "guru" [ref=e1243]
+              - cell "admin" [ref=e1244]
+              - 'cell "Permintaan UKS #174" [ref=e1245]'
+              - cell "3 item" [ref=e1246]
+              - cell "Detail" [ref=e1247]:
+                - link "Detail" [ref=e1249] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/174
+            - 'row "88 22/04/2025 07:30 Disetujui admin admin Distribusi kelas #173 3 item Detail" [ref=e1250]':
+              - cell "88" [ref=e1251]
+              - cell "22/04/2025 07:30" [ref=e1252]
+              - cell "Disetujui" [ref=e1253]:
+                - generic [ref=e1254]: Disetujui
+              - cell "admin" [ref=e1255]
+              - cell "admin" [ref=e1256]
+              - 'cell "Distribusi kelas #173" [ref=e1257]'
+              - cell "3 item" [ref=e1258]
+              - cell "Detail" [ref=e1259]:
+                - link "Detail" [ref=e1261] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/173
+            - 'row "89 22/04/2025 02:30 Disetujui guru admin Distribusi kelas #172 3 item Detail" [ref=e1262]':
+              - cell "89" [ref=e1263]
+              - cell "22/04/2025 02:30" [ref=e1264]
+              - cell "Disetujui" [ref=e1265]:
+                - generic [ref=e1266]: Disetujui
+              - cell "guru" [ref=e1267]
+              - cell "admin" [ref=e1268]
+              - 'cell "Distribusi kelas #172" [ref=e1269]'
+              - cell "3 item" [ref=e1270]
+              - cell "Detail" [ref=e1271]:
+                - link "Detail" [ref=e1273] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/172
+            - 'row "90 21/04/2025 15:30 Disetujui admin manager Pengadaan internal aula #171 2 item Detail" [ref=e1274]':
+              - cell "90" [ref=e1275]
+              - cell "21/04/2025 15:30" [ref=e1276]
+              - cell "Disetujui" [ref=e1277]:
+                - generic [ref=e1278]: Disetujui
+              - cell "admin" [ref=e1279]
+              - cell "manager" [ref=e1280]
+              - 'cell "Pengadaan internal aula #171" [ref=e1281]'
+              - cell "2 item" [ref=e1282]
+              - cell "Detail" [ref=e1283]:
+                - link "Detail" [ref=e1285] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/171
+            - 'row "91 21/04/2025 05:30 Disetujui guru admin Distribusi kegiatan lomba #170 3 item Detail" [ref=e1286]':
+              - cell "91" [ref=e1287]
+              - cell "21/04/2025 05:30" [ref=e1288]
+              - cell "Disetujui" [ref=e1289]:
+                - generic [ref=e1290]: Disetujui
+              - cell "guru" [ref=e1291]
+              - cell "admin" [ref=e1292]
+              - 'cell "Distribusi kegiatan lomba #170" [ref=e1293]'
+              - cell "3 item" [ref=e1294]
+              - cell "Detail" [ref=e1295]:
+                - link "Detail" [ref=e1297] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/170
+            - 'row "92 20/04/2025 15:30 Ditolak guru admin Permintaan kegiatan lomba #169 5 item Detail" [ref=e1298]':
+              - cell "92" [ref=e1299]
+              - cell "20/04/2025 15:30" [ref=e1300]
+              - cell "Ditolak" [ref=e1301]:
+                - generic [ref=e1302]: Ditolak
+              - cell "guru" [ref=e1303]
+              - cell "admin" [ref=e1304]
+              - 'cell "Permintaan kegiatan lomba #169" [ref=e1305]'
+              - cell "5 item" [ref=e1306]
+              - cell "Detail" [ref=e1307]:
+                - link "Detail" [ref=e1309] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/169
+            - 'row "93 20/04/2025 03:30 Ditolak guru admin Persiapan kegiatan lomba #168 4 item Detail" [ref=e1310]':
+              - cell "93" [ref=e1311]
+              - cell "20/04/2025 03:30" [ref=e1312]
+              - cell "Ditolak" [ref=e1313]:
+                - generic [ref=e1314]: Ditolak
+              - cell "guru" [ref=e1315]
+              - cell "admin" [ref=e1316]
+              - 'cell "Persiapan kegiatan lomba #168" [ref=e1317]'
+              - cell "4 item" [ref=e1318]
+              - cell "Detail" [ref=e1319]:
+                - link "Detail" [ref=e1321] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/168
+            - 'row "94 19/04/2025 22:30 Pending guru - Persiapan ruang guru #167 2 item Review" [ref=e1322]':
+              - cell "94" [ref=e1323]
+              - cell "19/04/2025 22:30" [ref=e1324]
+              - cell "Pending" [ref=e1325]:
+                - generic [ref=e1326]: Pending
+              - cell "guru" [ref=e1327]
+              - cell "-" [ref=e1328]
+              - 'cell "Persiapan ruang guru #167" [ref=e1329]'
+              - cell "2 item" [ref=e1330]
+              - cell "Review" [ref=e1331]:
+                - link "Review" [ref=e1333] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/167
+            - 'row "95 19/04/2025 04:30 Pending guru - Pengadaan internal perpustakaan #166 5 item Review" [ref=e1334]':
+              - cell "95" [ref=e1335]
+              - cell "19/04/2025 04:30" [ref=e1336]
+              - cell "Pending" [ref=e1337]:
+                - generic [ref=e1338]: Pending
+              - cell "guru" [ref=e1339]
+              - cell "-" [ref=e1340]
+              - 'cell "Pengadaan internal perpustakaan #166" [ref=e1341]'
+              - cell "5 item" [ref=e1342]
+              - cell "Review" [ref=e1343]:
+                - link "Review" [ref=e1345] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/166
+            - 'row "96 18/04/2025 22:30 Disetujui manager manager Pemakaian kegiatan lomba #165 3 item Detail" [ref=e1346]':
+              - cell "96" [ref=e1347]
+              - cell "18/04/2025 22:30" [ref=e1348]
+              - cell "Disetujui" [ref=e1349]:
+                - generic [ref=e1350]: Disetujui
+              - cell "manager" [ref=e1351]
+              - cell "manager" [ref=e1352]
+              - 'cell "Pemakaian kegiatan lomba #165" [ref=e1353]'
+              - cell "3 item" [ref=e1354]
+              - cell "Detail" [ref=e1355]:
+                - link "Detail" [ref=e1357] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/165
+            - 'row "97 18/04/2025 07:30 Disetujui guru manager Pemakaian ruang guru #164 2 item Detail" [ref=e1358]':
+              - cell "97" [ref=e1359]
+              - cell "18/04/2025 07:30" [ref=e1360]
+              - cell "Disetujui" [ref=e1361]:
+                - generic [ref=e1362]: Disetujui
+              - cell "guru" [ref=e1363]
+              - cell "manager" [ref=e1364]
+              - 'cell "Pemakaian ruang guru #164" [ref=e1365]'
+              - cell "2 item" [ref=e1366]
+              - cell "Detail" [ref=e1367]:
+                - link "Detail" [ref=e1369] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/164
+            - 'row "98 18/04/2025 02:30 Disetujui manager admin Permintaan lab komputer #163 4 item Detail" [ref=e1370]':
+              - cell "98" [ref=e1371]
+              - cell "18/04/2025 02:30" [ref=e1372]
+              - cell "Disetujui" [ref=e1373]:
+                - generic [ref=e1374]: Disetujui
+              - cell "manager" [ref=e1375]
+              - cell "admin" [ref=e1376]
+              - 'cell "Permintaan lab komputer #163" [ref=e1377]'
+              - cell "4 item" [ref=e1378]
+              - cell "Detail" [ref=e1379]:
+                - link "Detail" [ref=e1381] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/163
+            - 'row "99 17/04/2025 19:30 Disetujui guru admin Kebutuhan UKS #162 5 item Detail" [ref=e1382]':
+              - cell "99" [ref=e1383]
+              - cell "17/04/2025 19:30" [ref=e1384]
+              - cell "Disetujui" [ref=e1385]:
+                - generic [ref=e1386]: Disetujui
+              - cell "guru" [ref=e1387]
+              - cell "admin" [ref=e1388]
+              - 'cell "Kebutuhan UKS #162" [ref=e1389]'
+              - cell "5 item" [ref=e1390]
+              - cell "Detail" [ref=e1391]:
+                - link "Detail" [ref=e1393] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/162
+            - 'row "100 17/04/2025 13:30 Disetujui manager admin Kebutuhan lab komputer #161 3 item Detail" [ref=e1394]':
+              - cell "100" [ref=e1395]
+              - cell "17/04/2025 13:30" [ref=e1396]
+              - cell "Disetujui" [ref=e1397]:
+                - generic [ref=e1398]: Disetujui
+              - cell "manager" [ref=e1399]
+              - cell "admin" [ref=e1400]
+              - 'cell "Kebutuhan lab komputer #161" [ref=e1401]'
+              - cell "3 item" [ref=e1402]
+              - cell "Detail" [ref=e1403]:
+                - link "Detail" [ref=e1405] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/161
+            - 'row "101 17/04/2025 07:30 Disetujui guru manager Kebutuhan administrasi #160 3 item Detail" [ref=e1406]':
+              - cell "101" [ref=e1407]
+              - cell "17/04/2025 07:30" [ref=e1408]
+              - cell "Disetujui" [ref=e1409]:
+                - generic [ref=e1410]: Disetujui
+              - cell "guru" [ref=e1411]
+              - cell "manager" [ref=e1412]
+              - 'cell "Kebutuhan administrasi #160" [ref=e1413]'
+              - cell "3 item" [ref=e1414]
+              - cell "Detail" [ref=e1415]:
+                - link "Detail" [ref=e1417] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/160
+            - 'row "102 16/04/2025 19:30 Ditolak guru manager Persiapan administrasi #159 5 item Detail" [ref=e1418]':
+              - cell "102" [ref=e1419]
+              - cell "16/04/2025 19:30" [ref=e1420]
+              - cell "Ditolak" [ref=e1421]:
+                - generic [ref=e1422]: Ditolak
+              - cell "guru" [ref=e1423]
+              - cell "manager" [ref=e1424]
+              - 'cell "Persiapan administrasi #159" [ref=e1425]'
+              - cell "5 item" [ref=e1426]
+              - cell "Detail" [ref=e1427]:
+                - link "Detail" [ref=e1429] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/159
+            - 'row "103 16/04/2025 12:30 Ditolak guru admin Permintaan ruang guru #158 4 item Detail" [ref=e1430]':
+              - cell "103" [ref=e1431]
+              - cell "16/04/2025 12:30" [ref=e1432]
+              - cell "Ditolak" [ref=e1433]:
+                - generic [ref=e1434]: Ditolak
+              - cell "guru" [ref=e1435]
+              - cell "admin" [ref=e1436]
+              - 'cell "Permintaan ruang guru #158" [ref=e1437]'
+              - cell "4 item" [ref=e1438]
+              - cell "Detail" [ref=e1439]:
+                - link "Detail" [ref=e1441] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/158
+            - 'row "104 15/04/2025 23:30 Pending guru - Distribusi ruang guru #157 4 item Review" [ref=e1442]':
+              - cell "104" [ref=e1443]
+              - cell "15/04/2025 23:30" [ref=e1444]
+              - cell "Pending" [ref=e1445]:
+                - generic [ref=e1446]: Pending
+              - cell "guru" [ref=e1447]
+              - cell "-" [ref=e1448]
+              - 'cell "Distribusi ruang guru #157" [ref=e1449]'
+              - cell "4 item" [ref=e1450]
+              - cell "Review" [ref=e1451]:
+                - link "Review" [ref=e1453] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/157
+            - 'row "105 15/04/2025 07:30 Pending guru - Distribusi kelas #156 5 item Review" [ref=e1454]':
+              - cell "105" [ref=e1455]
+              - cell "15/04/2025 07:30" [ref=e1456]
+              - cell "Pending" [ref=e1457]:
+                - generic [ref=e1458]: Pending
+              - cell "guru" [ref=e1459]
+              - cell "-" [ref=e1460]
+              - 'cell "Distribusi kelas #156" [ref=e1461]'
+              - cell "5 item" [ref=e1462]
+              - cell "Review" [ref=e1463]:
+                - link "Review" [ref=e1465] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/156
+            - 'row "106 15/04/2025 03:30 Disetujui manager manager Persiapan UKS #155 3 item Detail" [ref=e1466]':
+              - cell "106" [ref=e1467]
+              - cell "15/04/2025 03:30" [ref=e1468]
+              - cell "Disetujui" [ref=e1469]:
+                - generic [ref=e1470]: Disetujui
+              - cell "manager" [ref=e1471]
+              - cell "manager" [ref=e1472]
+              - 'cell "Persiapan UKS #155" [ref=e1473]'
+              - cell "3 item" [ref=e1474]
+              - cell "Detail" [ref=e1475]:
+                - link "Detail" [ref=e1477] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/155
+            - 'row "107 14/04/2025 18:30 Disetujui guru admin Pengadaan internal ruang guru #154 5 item Detail" [ref=e1478]':
+              - cell "107" [ref=e1479]
+              - cell "14/04/2025 18:30" [ref=e1480]
+              - cell "Disetujui" [ref=e1481]:
+                - generic [ref=e1482]: Disetujui
+              - cell "guru" [ref=e1483]
+              - cell "admin" [ref=e1484]
+              - 'cell "Pengadaan internal ruang guru #154" [ref=e1485]'
+              - cell "5 item" [ref=e1486]
+              - cell "Detail" [ref=e1487]:
+                - link "Detail" [ref=e1489] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/154
+            - 'row "108 14/04/2025 11:30 Disetujui manager admin Pemakaian lab komputer #153 3 item Detail" [ref=e1490]':
+              - cell "108" [ref=e1491]
+              - cell "14/04/2025 11:30" [ref=e1492]
+              - cell "Disetujui" [ref=e1493]:
+                - generic [ref=e1494]: Disetujui
+              - cell "manager" [ref=e1495]
+              - cell "admin" [ref=e1496]
+              - 'cell "Pemakaian lab komputer #153" [ref=e1497]'
+              - cell "3 item" [ref=e1498]
+              - cell "Detail" [ref=e1499]:
+                - link "Detail" [ref=e1501] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/153
+            - 'row "109 14/04/2025 01:30 Disetujui guru manager Pemakaian aula #152 3 item Detail" [ref=e1502]':
+              - cell "109" [ref=e1503]
+              - cell "14/04/2025 01:30" [ref=e1504]
+              - cell "Disetujui" [ref=e1505]:
+                - generic [ref=e1506]: Disetujui
+              - cell "guru" [ref=e1507]
+              - cell "manager" [ref=e1508]
+              - 'cell "Pemakaian aula #152" [ref=e1509]'
+              - cell "3 item" [ref=e1510]
+              - cell "Detail" [ref=e1511]:
+                - link "Detail" [ref=e1513] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/152
+            - 'row "110 13/04/2025 11:30 Disetujui manager manager Distribusi administrasi #151 5 item Detail" [ref=e1514]':
+              - cell "110" [ref=e1515]
+              - cell "13/04/2025 11:30" [ref=e1516]
+              - cell "Disetujui" [ref=e1517]:
+                - generic [ref=e1518]: Disetujui
+              - cell "manager" [ref=e1519]
+              - cell "manager" [ref=e1520]
+              - 'cell "Distribusi administrasi #151" [ref=e1521]'
+              - cell "5 item" [ref=e1522]
+              - cell "Detail" [ref=e1523]:
+                - link "Detail" [ref=e1525] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/151
+            - 'row "111 12/04/2025 17:30 Disetujui guru admin Persiapan kelas #150 5 item Detail" [ref=e1526]':
+              - cell "111" [ref=e1527]
+              - cell "12/04/2025 17:30" [ref=e1528]
+              - cell "Disetujui" [ref=e1529]:
+                - generic [ref=e1530]: Disetujui
+              - cell "guru" [ref=e1531]
+              - cell "admin" [ref=e1532]
+              - 'cell "Persiapan kelas #150" [ref=e1533]'
+              - cell "5 item" [ref=e1534]
+              - cell "Detail" [ref=e1535]:
+                - link "Detail" [ref=e1537] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/150
+            - 'row "112 12/04/2025 05:30 Ditolak guru manager Distribusi kegiatan lomba #149 5 item Detail" [ref=e1538]':
+              - cell "112" [ref=e1539]
+              - cell "12/04/2025 05:30" [ref=e1540]
+              - cell "Ditolak" [ref=e1541]:
+                - generic [ref=e1542]: Ditolak
+              - cell "guru" [ref=e1543]
+              - cell "manager" [ref=e1544]
+              - 'cell "Distribusi kegiatan lomba #149" [ref=e1545]'
+              - cell "5 item" [ref=e1546]
+              - cell "Detail" [ref=e1547]:
+                - link "Detail" [ref=e1549] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/149
+            - 'row "113 11/04/2025 20:30 Ditolak guru admin Pemakaian administrasi #148 2 item Detail" [ref=e1550]':
+              - cell "113" [ref=e1551]
+              - cell "11/04/2025 20:30" [ref=e1552]
+              - cell "Ditolak" [ref=e1553]:
+                - generic [ref=e1554]: Ditolak
+              - cell "guru" [ref=e1555]
+              - cell "admin" [ref=e1556]
+              - 'cell "Pemakaian administrasi #148" [ref=e1557]'
+              - cell "2 item" [ref=e1558]
+              - cell "Detail" [ref=e1559]:
+                - link "Detail" [ref=e1561] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/148
+            - 'row "114 11/04/2025 03:30 Pending guru - Pengadaan internal kelas #147 2 item Review" [ref=e1562]':
+              - cell "114" [ref=e1563]
+              - cell "11/04/2025 03:30" [ref=e1564]
+              - cell "Pending" [ref=e1565]:
+                - generic [ref=e1566]: Pending
+              - cell "guru" [ref=e1567]
+              - cell "-" [ref=e1568]
+              - 'cell "Pengadaan internal kelas #147" [ref=e1569]'
+              - cell "2 item" [ref=e1570]
+              - cell "Review" [ref=e1571]:
+                - link "Review" [ref=e1573] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/147
+            - 'row "115 10/04/2025 11:30 Pending guru - Persiapan administrasi #146 2 item Review" [ref=e1574]':
+              - cell "115" [ref=e1575]
+              - cell "10/04/2025 11:30" [ref=e1576]
+              - cell "Pending" [ref=e1577]:
+                - generic [ref=e1578]: Pending
+              - cell "guru" [ref=e1579]
+              - cell "-" [ref=e1580]
+              - 'cell "Persiapan administrasi #146" [ref=e1581]'
+              - cell "2 item" [ref=e1582]
+              - cell "Review" [ref=e1583]:
+                - link "Review" [ref=e1585] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/146
+            - 'row "116 09/04/2025 22:30 Disetujui admin manager Pengadaan internal aula #145 2 item Detail" [ref=e1586]':
+              - cell "116" [ref=e1587]
+              - cell "09/04/2025 22:30" [ref=e1588]
+              - cell "Disetujui" [ref=e1589]:
+                - generic [ref=e1590]: Disetujui
+              - cell "admin" [ref=e1591]
+              - cell "manager" [ref=e1592]
+              - 'cell "Pengadaan internal aula #145" [ref=e1593]'
+              - cell "2 item" [ref=e1594]
+              - cell "Detail" [ref=e1595]:
+                - link "Detail" [ref=e1597] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/145
+            - 'row "117 09/04/2025 17:30 Disetujui guru manager Kebutuhan lab komputer #144 2 item Detail" [ref=e1598]':
+              - cell "117" [ref=e1599]
+              - cell "09/04/2025 17:30" [ref=e1600]
+              - cell "Disetujui" [ref=e1601]:
+                - generic [ref=e1602]: Disetujui
+              - cell "guru" [ref=e1603]
+              - cell "manager" [ref=e1604]
+              - 'cell "Kebutuhan lab komputer #144" [ref=e1605]'
+              - cell "2 item" [ref=e1606]
+              - cell "Detail" [ref=e1607]:
+                - link "Detail" [ref=e1609] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/144
+            - 'row "118 09/04/2025 04:30 Disetujui manager admin Persiapan ruang guru #143 4 item Detail" [ref=e1610]':
+              - cell "118" [ref=e1611]
+              - cell "09/04/2025 04:30" [ref=e1612]
+              - cell "Disetujui" [ref=e1613]:
+                - generic [ref=e1614]: Disetujui
+              - cell "manager" [ref=e1615]
+              - cell "admin" [ref=e1616]
+              - 'cell "Persiapan ruang guru #143" [ref=e1617]'
+              - cell "4 item" [ref=e1618]
+              - cell "Detail" [ref=e1619]:
+                - link "Detail" [ref=e1621] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/143
+            - 'row "119 08/04/2025 17:30 Disetujui guru admin Pengadaan internal UKS #142 2 item Detail" [ref=e1622]':
+              - cell "119" [ref=e1623]
+              - cell "08/04/2025 17:30" [ref=e1624]
+              - cell "Disetujui" [ref=e1625]:
+                - generic [ref=e1626]: Disetujui
+              - cell "guru" [ref=e1627]
+              - cell "admin" [ref=e1628]
+              - 'cell "Pengadaan internal UKS #142" [ref=e1629]'
+              - cell "2 item" [ref=e1630]
+              - cell "Detail" [ref=e1631]:
+                - link "Detail" [ref=e1633] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/142
+            - 'row "120 08/04/2025 12:30 Disetujui admin manager Kebutuhan aula #141 5 item Detail" [ref=e1634]':
+              - cell "120" [ref=e1635]
+              - cell "08/04/2025 12:30" [ref=e1636]
+              - cell "Disetujui" [ref=e1637]:
+                - generic [ref=e1638]: Disetujui
+              - cell "admin" [ref=e1639]
+              - cell "manager" [ref=e1640]
+              - 'cell "Kebutuhan aula #141" [ref=e1641]'
+              - cell "5 item" [ref=e1642]
+              - cell "Detail" [ref=e1643]:
+                - link "Detail" [ref=e1645] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/141
+            - 'row "121 07/04/2025 20:30 Disetujui guru admin Persiapan administrasi #140 3 item Detail" [ref=e1646]':
+              - cell "121" [ref=e1647]
+              - cell "07/04/2025 20:30" [ref=e1648]
+              - cell "Disetujui" [ref=e1649]:
+                - generic [ref=e1650]: Disetujui
+              - cell "guru" [ref=e1651]
+              - cell "admin" [ref=e1652]
+              - 'cell "Persiapan administrasi #140" [ref=e1653]'
+              - cell "3 item" [ref=e1654]
+              - cell "Detail" [ref=e1655]:
+                - link "Detail" [ref=e1657] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/140
+            - 'row "122 07/04/2025 13:30 Ditolak guru admin Pemakaian UKS #139 5 item Detail" [ref=e1658]':
+              - cell "122" [ref=e1659]
+              - cell "07/04/2025 13:30" [ref=e1660]
+              - cell "Ditolak" [ref=e1661]:
+                - generic [ref=e1662]: Ditolak
+              - cell "guru" [ref=e1663]
+              - cell "admin" [ref=e1664]
+              - 'cell "Pemakaian UKS #139" [ref=e1665]'
+              - cell "5 item" [ref=e1666]
+              - cell "Detail" [ref=e1667]:
+                - link "Detail" [ref=e1669] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/139
+            - 'row "123 06/04/2025 19:30 Ditolak guru admin Permintaan UKS #138 4 item Detail" [ref=e1670]':
+              - cell "123" [ref=e1671]
+              - cell "06/04/2025 19:30" [ref=e1672]
+              - cell "Ditolak" [ref=e1673]:
+                - generic [ref=e1674]: Ditolak
+              - cell "guru" [ref=e1675]
+              - cell "admin" [ref=e1676]
+              - 'cell "Permintaan UKS #138" [ref=e1677]'
+              - cell "4 item" [ref=e1678]
+              - cell "Detail" [ref=e1679]:
+                - link "Detail" [ref=e1681] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/138
+            - 'row "124 06/04/2025 06:30 Pending guru - Persiapan lab komputer #137 3 item Review" [ref=e1682]':
+              - cell "124" [ref=e1683]
+              - cell "06/04/2025 06:30" [ref=e1684]
+              - cell "Pending" [ref=e1685]:
+                - generic [ref=e1686]: Pending
+              - cell "guru" [ref=e1687]
+              - cell "-" [ref=e1688]
+              - 'cell "Persiapan lab komputer #137" [ref=e1689]'
+              - cell "3 item" [ref=e1690]
+              - cell "Review" [ref=e1691]:
+                - link "Review" [ref=e1693] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/137
+            - 'row "125 05/04/2025 14:30 Pending guru - Kebutuhan UKS #136 3 item Review" [ref=e1694]':
+              - cell "125" [ref=e1695]
+              - cell "05/04/2025 14:30" [ref=e1696]
+              - cell "Pending" [ref=e1697]:
+                - generic [ref=e1698]: Pending
+              - cell "guru" [ref=e1699]
+              - cell "-" [ref=e1700]
+              - 'cell "Kebutuhan UKS #136" [ref=e1701]'
+              - cell "3 item" [ref=e1702]
+              - cell "Review" [ref=e1703]:
+                - link "Review" [ref=e1705] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/136
+            - 'row "126 05/04/2025 05:30 Disetujui admin admin Pengadaan internal ruang guru #135 5 item Detail" [ref=e1706]':
+              - cell "126" [ref=e1707]
+              - cell "05/04/2025 05:30" [ref=e1708]
+              - cell "Disetujui" [ref=e1709]:
+                - generic [ref=e1710]: Disetujui
+              - cell "admin" [ref=e1711]
+              - cell "admin" [ref=e1712]
+              - 'cell "Pengadaan internal ruang guru #135" [ref=e1713]'
+              - cell "5 item" [ref=e1714]
+              - cell "Detail" [ref=e1715]:
+                - link "Detail" [ref=e1717] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/135
+            - 'row "127 04/04/2025 23:30 Disetujui guru manager Kebutuhan lab komputer #134 5 item Detail" [ref=e1718]':
+              - cell "127" [ref=e1719]
+              - cell "04/04/2025 23:30" [ref=e1720]
+              - cell "Disetujui" [ref=e1721]:
+                - generic [ref=e1722]: Disetujui
+              - cell "guru" [ref=e1723]
+              - cell "manager" [ref=e1724]
+              - 'cell "Kebutuhan lab komputer #134" [ref=e1725]'
+              - cell "5 item" [ref=e1726]
+              - cell "Detail" [ref=e1727]:
+                - link "Detail" [ref=e1729] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/134
+            - 'row "128 04/04/2025 07:30 Disetujui manager manager Persiapan UKS #133 5 item Detail" [ref=e1730]':
+              - cell "128" [ref=e1731]
+              - cell "04/04/2025 07:30" [ref=e1732]
+              - cell "Disetujui" [ref=e1733]:
+                - generic [ref=e1734]: Disetujui
+              - cell "manager" [ref=e1735]
+              - cell "manager" [ref=e1736]
+              - 'cell "Persiapan UKS #133" [ref=e1737]'
+              - cell "5 item" [ref=e1738]
+              - cell "Detail" [ref=e1739]:
+                - link "Detail" [ref=e1741] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/133
+            - 'row "129 03/04/2025 14:30 Disetujui guru admin Kebutuhan kegiatan lomba #132 4 item Detail" [ref=e1742]':
+              - cell "129" [ref=e1743]
+              - cell "03/04/2025 14:30" [ref=e1744]
+              - cell "Disetujui" [ref=e1745]:
+                - generic [ref=e1746]: Disetujui
+              - cell "guru" [ref=e1747]
+              - cell "admin" [ref=e1748]
+              - 'cell "Kebutuhan kegiatan lomba #132" [ref=e1749]'
+              - cell "4 item" [ref=e1750]
+              - cell "Detail" [ref=e1751]:
+                - link "Detail" [ref=e1753] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/132
+            - 'row "130 03/04/2025 07:30 Disetujui manager admin Permintaan UKS #131 5 item Detail" [ref=e1754]':
+              - cell "130" [ref=e1755]
+              - cell "03/04/2025 07:30" [ref=e1756]
+              - cell "Disetujui" [ref=e1757]:
+                - generic [ref=e1758]: Disetujui
+              - cell "manager" [ref=e1759]
+              - cell "admin" [ref=e1760]
+              - 'cell "Permintaan UKS #131" [ref=e1761]'
+              - cell "5 item" [ref=e1762]
+              - cell "Detail" [ref=e1763]:
+                - link "Detail" [ref=e1765] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/131
+            - 'row "131 03/04/2025 01:30 Disetujui guru manager Permintaan ruang guru #130 2 item Detail" [ref=e1766]':
+              - cell "131" [ref=e1767]
+              - cell "03/04/2025 01:30" [ref=e1768]
+              - cell "Disetujui" [ref=e1769]:
+                - generic [ref=e1770]: Disetujui
+              - cell "guru" [ref=e1771]
+              - cell "manager" [ref=e1772]
+              - 'cell "Permintaan ruang guru #130" [ref=e1773]'
+              - cell "2 item" [ref=e1774]
+              - cell "Detail" [ref=e1775]:
+                - link "Detail" [ref=e1777] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/130
+            - 'row "132 02/04/2025 20:30 Ditolak guru admin Pemakaian kelas #129 3 item Detail" [ref=e1778]':
+              - cell "132" [ref=e1779]
+              - cell "02/04/2025 20:30" [ref=e1780]
+              - cell "Ditolak" [ref=e1781]:
+                - generic [ref=e1782]: Ditolak
+              - cell "guru" [ref=e1783]
+              - cell "admin" [ref=e1784]
+              - 'cell "Pemakaian kelas #129" [ref=e1785]'
+              - cell "3 item" [ref=e1786]
+              - cell "Detail" [ref=e1787]:
+                - link "Detail" [ref=e1789] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/129
+            - 'row "133 02/04/2025 12:30 Ditolak guru admin Pemakaian aula #128 4 item Detail" [ref=e1790]':
+              - cell "133" [ref=e1791]
+              - cell "02/04/2025 12:30" [ref=e1792]
+              - cell "Ditolak" [ref=e1793]:
+                - generic [ref=e1794]: Ditolak
+              - cell "guru" [ref=e1795]
+              - cell "admin" [ref=e1796]
+              - 'cell "Pemakaian aula #128" [ref=e1797]'
+              - cell "4 item" [ref=e1798]
+              - cell "Detail" [ref=e1799]:
+                - link "Detail" [ref=e1801] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/128
+            - 'row "134 02/04/2025 04:30 Pending guru - Persiapan lab komputer #127 2 item Review" [ref=e1802]':
+              - cell "134" [ref=e1803]
+              - cell "02/04/2025 04:30" [ref=e1804]
+              - cell "Pending" [ref=e1805]:
+                - generic [ref=e1806]: Pending
+              - cell "guru" [ref=e1807]
+              - cell "-" [ref=e1808]
+              - 'cell "Persiapan lab komputer #127" [ref=e1809]'
+              - cell "2 item" [ref=e1810]
+              - cell "Review" [ref=e1811]:
+                - link "Review" [ref=e1813] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/127
+            - 'row "135 01/04/2025 18:30 Pending guru - Permintaan perpustakaan #126 2 item Review" [ref=e1814]':
+              - cell "135" [ref=e1815]
+              - cell "01/04/2025 18:30" [ref=e1816]
+              - cell "Pending" [ref=e1817]:
+                - generic [ref=e1818]: Pending
+              - cell "guru" [ref=e1819]
+              - cell "-" [ref=e1820]
+              - 'cell "Permintaan perpustakaan #126" [ref=e1821]'
+              - cell "2 item" [ref=e1822]
+              - cell "Review" [ref=e1823]:
+                - link "Review" [ref=e1825] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/126
+            - 'row "136 01/04/2025 04:30 Disetujui admin manager Pemakaian lab komputer #125 2 item Detail" [ref=e1826]':
+              - cell "136" [ref=e1827]
+              - cell "01/04/2025 04:30" [ref=e1828]
+              - cell "Disetujui" [ref=e1829]:
+                - generic [ref=e1830]: Disetujui
+              - cell "admin" [ref=e1831]
+              - cell "manager" [ref=e1832]
+              - 'cell "Pemakaian lab komputer #125" [ref=e1833]'
+              - cell "2 item" [ref=e1834]
+              - cell "Detail" [ref=e1835]:
+                - link "Detail" [ref=e1837] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/125
+            - 'row "137 31/03/2025 18:30 Disetujui guru admin Pemakaian kegiatan lomba #124 5 item Detail" [ref=e1838]':
+              - cell "137" [ref=e1839]
+              - cell "31/03/2025 18:30" [ref=e1840]
+              - cell "Disetujui" [ref=e1841]:
+                - generic [ref=e1842]: Disetujui
+              - cell "guru" [ref=e1843]
+              - cell "admin" [ref=e1844]
+              - 'cell "Pemakaian kegiatan lomba #124" [ref=e1845]'
+              - cell "5 item" [ref=e1846]
+              - cell "Detail" [ref=e1847]:
+                - link "Detail" [ref=e1849] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/124
+            - 'row "138 31/03/2025 13:30 Disetujui admin admin Distribusi ruang guru #123 2 item Detail" [ref=e1850]':
+              - cell "138" [ref=e1851]
+              - cell "31/03/2025 13:30" [ref=e1852]
+              - cell "Disetujui" [ref=e1853]:
+                - generic [ref=e1854]: Disetujui
+              - cell "admin" [ref=e1855]
+              - cell "admin" [ref=e1856]
+              - 'cell "Distribusi ruang guru #123" [ref=e1857]'
+              - cell "2 item" [ref=e1858]
+              - cell "Detail" [ref=e1859]:
+                - link "Detail" [ref=e1861] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/123
+            - 'row "139 30/03/2025 22:30 Disetujui guru manager Pemakaian UKS #122 5 item Detail" [ref=e1862]':
+              - cell "139" [ref=e1863]
+              - cell "30/03/2025 22:30" [ref=e1864]
+              - cell "Disetujui" [ref=e1865]:
+                - generic [ref=e1866]: Disetujui
+              - cell "guru" [ref=e1867]
+              - cell "manager" [ref=e1868]
+              - 'cell "Pemakaian UKS #122" [ref=e1869]'
+              - cell "5 item" [ref=e1870]
+              - cell "Detail" [ref=e1871]:
+                - link "Detail" [ref=e1873] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/122
+            - 'row "140 30/03/2025 05:30 Disetujui manager admin Pengadaan internal administrasi #121 4 item Detail" [ref=e1874]':
+              - cell "140" [ref=e1875]
+              - cell "30/03/2025 05:30" [ref=e1876]
+              - cell "Disetujui" [ref=e1877]:
+                - generic [ref=e1878]: Disetujui
+              - cell "manager" [ref=e1879]
+              - cell "admin" [ref=e1880]
+              - 'cell "Pengadaan internal administrasi #121" [ref=e1881]'
+              - cell "4 item" [ref=e1882]
+              - cell "Detail" [ref=e1883]:
+                - link "Detail" [ref=e1885] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/121
+            - 'row "141 29/03/2025 15:30 Disetujui guru manager Persiapan UKS #120 5 item Detail" [ref=e1886]':
+              - cell "141" [ref=e1887]
+              - cell "29/03/2025 15:30" [ref=e1888]
+              - cell "Disetujui" [ref=e1889]:
+                - generic [ref=e1890]: Disetujui
+              - cell "guru" [ref=e1891]
+              - cell "manager" [ref=e1892]
+              - 'cell "Persiapan UKS #120" [ref=e1893]'
+              - cell "5 item" [ref=e1894]
+              - cell "Detail" [ref=e1895]:
+                - link "Detail" [ref=e1897] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/120
+            - 'row "142 29/03/2025 02:30 Ditolak guru manager Persiapan kegiatan lomba #119 5 item Detail" [ref=e1898]':
+              - cell "142" [ref=e1899]
+              - cell "29/03/2025 02:30" [ref=e1900]
+              - cell "Ditolak" [ref=e1901]:
+                - generic [ref=e1902]: Ditolak
+              - cell "guru" [ref=e1903]
+              - cell "manager" [ref=e1904]
+              - 'cell "Persiapan kegiatan lomba #119" [ref=e1905]'
+              - cell "5 item" [ref=e1906]
+              - cell "Detail" [ref=e1907]:
+                - link "Detail" [ref=e1909] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/119
+            - 'row "143 28/03/2025 16:30 Ditolak guru manager Pengadaan internal administrasi #118 5 item Detail" [ref=e1910]':
+              - cell "143" [ref=e1911]
+              - cell "28/03/2025 16:30" [ref=e1912]
+              - cell "Ditolak" [ref=e1913]:
+                - generic [ref=e1914]: Ditolak
+              - cell "guru" [ref=e1915]
+              - cell "manager" [ref=e1916]
+              - 'cell "Pengadaan internal administrasi #118" [ref=e1917]'
+              - cell "5 item" [ref=e1918]
+              - cell "Detail" [ref=e1919]:
+                - link "Detail" [ref=e1921] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/118
+            - 'row "144 27/03/2025 23:30 Pending guru - Persiapan lab komputer #117 5 item Review" [ref=e1922]':
+              - cell "144" [ref=e1923]
+              - cell "27/03/2025 23:30" [ref=e1924]
+              - cell "Pending" [ref=e1925]:
+                - generic [ref=e1926]: Pending
+              - cell "guru" [ref=e1927]
+              - cell "-" [ref=e1928]
+              - 'cell "Persiapan lab komputer #117" [ref=e1929]'
+              - cell "5 item" [ref=e1930]
+              - cell "Review" [ref=e1931]:
+                - link "Review" [ref=e1933] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/117
+            - 'row "145 27/03/2025 17:30 Pending guru - Persiapan UKS #116 5 item Review" [ref=e1934]':
+              - cell "145" [ref=e1935]
+              - cell "27/03/2025 17:30" [ref=e1936]
+              - cell "Pending" [ref=e1937]:
+                - generic [ref=e1938]: Pending
+              - cell "guru" [ref=e1939]
+              - cell "-" [ref=e1940]
+              - 'cell "Persiapan UKS #116" [ref=e1941]'
+              - cell "5 item" [ref=e1942]
+              - cell "Review" [ref=e1943]:
+                - link "Review" [ref=e1945] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/116
+            - 'row "146 27/03/2025 00:30 Disetujui manager manager Persiapan aula #115 4 item Detail" [ref=e1946]':
+              - cell "146" [ref=e1947]
+              - cell "27/03/2025 00:30" [ref=e1948]
+              - cell "Disetujui" [ref=e1949]:
+                - generic [ref=e1950]: Disetujui
+              - cell "manager" [ref=e1951]
+              - cell "manager" [ref=e1952]
+              - 'cell "Persiapan aula #115" [ref=e1953]'
+              - cell "4 item" [ref=e1954]
+              - cell "Detail" [ref=e1955]:
+                - link "Detail" [ref=e1957] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/115
+            - 'row "147 26/03/2025 08:30 Disetujui guru admin Pengadaan internal administrasi #114 3 item Detail" [ref=e1958]':
+              - cell "147" [ref=e1959]
+              - cell "26/03/2025 08:30" [ref=e1960]
+              - cell "Disetujui" [ref=e1961]:
+                - generic [ref=e1962]: Disetujui
+              - cell "guru" [ref=e1963]
+              - cell "admin" [ref=e1964]
+              - 'cell "Pengadaan internal administrasi #114" [ref=e1965]'
+              - cell "3 item" [ref=e1966]
+              - cell "Detail" [ref=e1967]:
+                - link "Detail" [ref=e1969] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/114
+            - 'row "148 25/03/2025 22:30 Disetujui manager admin Pemakaian kegiatan lomba #113 4 item Detail" [ref=e1970]':
+              - cell "148" [ref=e1971]
+              - cell "25/03/2025 22:30" [ref=e1972]
+              - cell "Disetujui" [ref=e1973]:
+                - generic [ref=e1974]: Disetujui
+              - cell "manager" [ref=e1975]
+              - cell "admin" [ref=e1976]
+              - 'cell "Pemakaian kegiatan lomba #113" [ref=e1977]'
+              - cell "4 item" [ref=e1978]
+              - cell "Detail" [ref=e1979]:
+                - link "Detail" [ref=e1981] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/113
+            - 'row "149 25/03/2025 12:30 Disetujui guru admin Distribusi lab komputer #112 2 item Detail" [ref=e1982]':
+              - cell "149" [ref=e1983]
+              - cell "25/03/2025 12:30" [ref=e1984]
+              - cell "Disetujui" [ref=e1985]:
+                - generic [ref=e1986]: Disetujui
+              - cell "guru" [ref=e1987]
+              - cell "admin" [ref=e1988]
+              - 'cell "Distribusi lab komputer #112" [ref=e1989]'
+              - cell "2 item" [ref=e1990]
+              - cell "Detail" [ref=e1991]:
+                - link "Detail" [ref=e1993] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/112
+            - 'row "150 24/03/2025 18:30 Disetujui manager admin Pemakaian kegiatan lomba #111 3 item Detail" [ref=e1994]':
+              - cell "150" [ref=e1995]
+              - cell "24/03/2025 18:30" [ref=e1996]
+              - cell "Disetujui" [ref=e1997]:
+                - generic [ref=e1998]: Disetujui
+              - cell "manager" [ref=e1999]
+              - cell "admin" [ref=e2000]
+              - 'cell "Pemakaian kegiatan lomba #111" [ref=e2001]'
+              - cell "3 item" [ref=e2002]
+              - cell "Detail" [ref=e2003]:
+                - link "Detail" [ref=e2005] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/111
+            - 'row "151 24/03/2025 09:30 Disetujui guru admin Permintaan ruang guru #110 2 item Detail" [ref=e2006]':
+              - cell "151" [ref=e2007]
+              - cell "24/03/2025 09:30" [ref=e2008]
+              - cell "Disetujui" [ref=e2009]:
+                - generic [ref=e2010]: Disetujui
+              - cell "guru" [ref=e2011]
+              - cell "admin" [ref=e2012]
+              - 'cell "Permintaan ruang guru #110" [ref=e2013]'
+              - cell "2 item" [ref=e2014]
+              - cell "Detail" [ref=e2015]:
+                - link "Detail" [ref=e2017] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/110
+            - 'row "152 24/03/2025 01:30 Ditolak guru admin Pengadaan internal kegiatan lomba #109 4 item Detail" [ref=e2018]':
+              - cell "152" [ref=e2019]
+              - cell "24/03/2025 01:30" [ref=e2020]
+              - cell "Ditolak" [ref=e2021]:
+                - generic [ref=e2022]: Ditolak
+              - cell "guru" [ref=e2023]
+              - cell "admin" [ref=e2024]
+              - 'cell "Pengadaan internal kegiatan lomba #109" [ref=e2025]'
+              - cell "4 item" [ref=e2026]
+              - cell "Detail" [ref=e2027]:
+                - link "Detail" [ref=e2029] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/109
+            - 'row "153 23/03/2025 09:30 Ditolak guru admin Kebutuhan aula #108 3 item Detail" [ref=e2030]':
+              - cell "153" [ref=e2031]
+              - cell "23/03/2025 09:30" [ref=e2032]
+              - cell "Ditolak" [ref=e2033]:
+                - generic [ref=e2034]: Ditolak
+              - cell "guru" [ref=e2035]
+              - cell "admin" [ref=e2036]
+              - 'cell "Kebutuhan aula #108" [ref=e2037]'
+              - cell "3 item" [ref=e2038]
+              - cell "Detail" [ref=e2039]:
+                - link "Detail" [ref=e2041] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/108
+            - 'row "154 22/03/2025 16:30 Pending guru - Kebutuhan aula #107 5 item Review" [ref=e2042]':
+              - cell "154" [ref=e2043]
+              - cell "22/03/2025 16:30" [ref=e2044]
+              - cell "Pending" [ref=e2045]:
+                - generic [ref=e2046]: Pending
+              - cell "guru" [ref=e2047]
+              - cell "-" [ref=e2048]
+              - 'cell "Kebutuhan aula #107" [ref=e2049]'
+              - cell "5 item" [ref=e2050]
+              - cell "Review" [ref=e2051]:
+                - link "Review" [ref=e2053] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/107
+            - 'row "155 22/03/2025 08:30 Pending guru - Pemakaian ruang guru #106 2 item Review" [ref=e2054]':
+              - cell "155" [ref=e2055]
+              - cell "22/03/2025 08:30" [ref=e2056]
+              - cell "Pending" [ref=e2057]:
+                - generic [ref=e2058]: Pending
+              - cell "guru" [ref=e2059]
+              - cell "-" [ref=e2060]
+              - 'cell "Pemakaian ruang guru #106" [ref=e2061]'
+              - cell "2 item" [ref=e2062]
+              - cell "Review" [ref=e2063]:
+                - link "Review" [ref=e2065] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/106
+            - 'row "156 21/03/2025 22:30 Disetujui admin manager Permintaan administrasi #105 5 item Detail" [ref=e2066]':
+              - cell "156" [ref=e2067]
+              - cell "21/03/2025 22:30" [ref=e2068]
+              - cell "Disetujui" [ref=e2069]:
+                - generic [ref=e2070]: Disetujui
+              - cell "admin" [ref=e2071]
+              - cell "manager" [ref=e2072]
+              - 'cell "Permintaan administrasi #105" [ref=e2073]'
+              - cell "5 item" [ref=e2074]
+              - cell "Detail" [ref=e2075]:
+                - link "Detail" [ref=e2077] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/105
+            - 'row "157 21/03/2025 04:30 Disetujui guru manager Persiapan lab komputer #104 2 item Detail" [ref=e2078]':
+              - cell "157" [ref=e2079]
+              - cell "21/03/2025 04:30" [ref=e2080]
+              - cell "Disetujui" [ref=e2081]:
+                - generic [ref=e2082]: Disetujui
+              - cell "guru" [ref=e2083]
+              - cell "manager" [ref=e2084]
+              - 'cell "Persiapan lab komputer #104" [ref=e2085]'
+              - cell "2 item" [ref=e2086]
+              - cell "Detail" [ref=e2087]:
+                - link "Detail" [ref=e2089] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/104
+            - 'row "158 20/03/2025 12:30 Disetujui manager admin Permintaan lab komputer #103 3 item Detail" [ref=e2090]':
+              - cell "158" [ref=e2091]
+              - cell "20/03/2025 12:30" [ref=e2092]
+              - cell "Disetujui" [ref=e2093]:
+                - generic [ref=e2094]: Disetujui
+              - cell "manager" [ref=e2095]
+              - cell "admin" [ref=e2096]
+              - 'cell "Permintaan lab komputer #103" [ref=e2097]'
+              - cell "3 item" [ref=e2098]
+              - cell "Detail" [ref=e2099]:
+                - link "Detail" [ref=e2101] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/103
+            - 'row "159 20/03/2025 08:30 Disetujui guru admin Distribusi UKS #102 4 item Detail" [ref=e2102]':
+              - cell "159" [ref=e2103]
+              - cell "20/03/2025 08:30" [ref=e2104]
+              - cell "Disetujui" [ref=e2105]:
+                - generic [ref=e2106]: Disetujui
+              - cell "guru" [ref=e2107]
+              - cell "admin" [ref=e2108]
+              - 'cell "Distribusi UKS #102" [ref=e2109]'
+              - cell "4 item" [ref=e2110]
+              - cell "Detail" [ref=e2111]:
+                - link "Detail" [ref=e2113] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/102
+            - 'row "160 20/03/2025 01:30 Disetujui manager admin Pemakaian ruang guru #101 2 item Detail" [ref=e2114]':
+              - cell "160" [ref=e2115]
+              - cell "20/03/2025 01:30" [ref=e2116]
+              - cell "Disetujui" [ref=e2117]:
+                - generic [ref=e2118]: Disetujui
+              - cell "manager" [ref=e2119]
+              - cell "admin" [ref=e2120]
+              - 'cell "Pemakaian ruang guru #101" [ref=e2121]'
+              - cell "2 item" [ref=e2122]
+              - cell "Detail" [ref=e2123]:
+                - link "Detail" [ref=e2125] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/101
+            - 'row "161 19/03/2025 20:30 Disetujui guru admin Pemakaian ruang guru #100 5 item Detail" [ref=e2126]':
+              - cell "161" [ref=e2127]
+              - cell "19/03/2025 20:30" [ref=e2128]
+              - cell "Disetujui" [ref=e2129]:
+                - generic [ref=e2130]: Disetujui
+              - cell "guru" [ref=e2131]
+              - cell "admin" [ref=e2132]
+              - 'cell "Pemakaian ruang guru #100" [ref=e2133]'
+              - cell "5 item" [ref=e2134]
+              - cell "Detail" [ref=e2135]:
+                - link "Detail" [ref=e2137] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/100
+            - 'row "162 19/03/2025 16:30 Ditolak guru manager Persiapan kegiatan lomba #099 5 item Detail" [ref=e2138]':
+              - cell "162" [ref=e2139]
+              - cell "19/03/2025 16:30" [ref=e2140]
+              - cell "Ditolak" [ref=e2141]:
+                - generic [ref=e2142]: Ditolak
+              - cell "guru" [ref=e2143]
+              - cell "manager" [ref=e2144]
+              - 'cell "Persiapan kegiatan lomba #099" [ref=e2145]'
+              - cell "5 item" [ref=e2146]
+              - cell "Detail" [ref=e2147]:
+                - link "Detail" [ref=e2149] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/99
+            - 'row "163 19/03/2025 06:30 Ditolak guru admin Kebutuhan kelas #098 5 item Detail" [ref=e2150]':
+              - cell "163" [ref=e2151]
+              - cell "19/03/2025 06:30" [ref=e2152]
+              - cell "Ditolak" [ref=e2153]:
+                - generic [ref=e2154]: Ditolak
+              - cell "guru" [ref=e2155]
+              - cell "admin" [ref=e2156]
+              - 'cell "Kebutuhan kelas #098" [ref=e2157]'
+              - cell "5 item" [ref=e2158]
+              - cell "Detail" [ref=e2159]:
+                - link "Detail" [ref=e2161] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/98
+            - 'row "164 18/03/2025 13:30 Pending guru - Pemakaian administrasi #097 4 item Review" [ref=e2162]':
+              - cell "164" [ref=e2163]
+              - cell "18/03/2025 13:30" [ref=e2164]
+              - cell "Pending" [ref=e2165]:
+                - generic [ref=e2166]: Pending
+              - cell "guru" [ref=e2167]
+              - cell "-" [ref=e2168]
+              - 'cell "Pemakaian administrasi #097" [ref=e2169]'
+              - cell "4 item" [ref=e2170]
+              - cell "Review" [ref=e2171]:
+                - link "Review" [ref=e2173] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/97
+            - 'row "165 18/03/2025 03:30 Pending guru - Kebutuhan kelas #096 3 item Review" [ref=e2174]':
+              - cell "165" [ref=e2175]
+              - cell "18/03/2025 03:30" [ref=e2176]
+              - cell "Pending" [ref=e2177]:
+                - generic [ref=e2178]: Pending
+              - cell "guru" [ref=e2179]
+              - cell "-" [ref=e2180]
+              - 'cell "Kebutuhan kelas #096" [ref=e2181]'
+              - cell "3 item" [ref=e2182]
+              - cell "Review" [ref=e2183]:
+                - link "Review" [ref=e2185] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/96
+            - 'row "166 17/03/2025 10:30 Disetujui manager manager Pemakaian perpustakaan #095 3 item Detail" [ref=e2186]':
+              - cell "166" [ref=e2187]
+              - cell "17/03/2025 10:30" [ref=e2188]
+              - cell "Disetujui" [ref=e2189]:
+                - generic [ref=e2190]: Disetujui
+              - cell "manager" [ref=e2191]
+              - cell "manager" [ref=e2192]
+              - 'cell "Pemakaian perpustakaan #095" [ref=e2193]'
+              - cell "3 item" [ref=e2194]
+              - cell "Detail" [ref=e2195]:
+                - link "Detail" [ref=e2197] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/95
+            - 'row "167 16/03/2025 19:30 Disetujui guru admin Permintaan perpustakaan #094 2 item Detail" [ref=e2198]':
+              - cell "167" [ref=e2199]
+              - cell "16/03/2025 19:30" [ref=e2200]
+              - cell "Disetujui" [ref=e2201]:
+                - generic [ref=e2202]: Disetujui
+              - cell "guru" [ref=e2203]
+              - cell "admin" [ref=e2204]
+              - 'cell "Permintaan perpustakaan #094" [ref=e2205]'
+              - cell "2 item" [ref=e2206]
+              - cell "Detail" [ref=e2207]:
+                - link "Detail" [ref=e2209] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/94
+            - 'row "168 16/03/2025 06:30 Disetujui manager admin Permintaan UKS #093 3 item Detail" [ref=e2210]':
+              - cell "168" [ref=e2211]
+              - cell "16/03/2025 06:30" [ref=e2212]
+              - cell "Disetujui" [ref=e2213]:
+                - generic [ref=e2214]: Disetujui
+              - cell "manager" [ref=e2215]
+              - cell "admin" [ref=e2216]
+              - 'cell "Permintaan UKS #093" [ref=e2217]'
+              - cell "3 item" [ref=e2218]
+              - cell "Detail" [ref=e2219]:
+                - link "Detail" [ref=e2221] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/93
+            - 'row "169 16/03/2025 01:30 Disetujui guru manager Distribusi kegiatan lomba #092 3 item Detail" [ref=e2222]':
+              - cell "169" [ref=e2223]
+              - cell "16/03/2025 01:30" [ref=e2224]
+              - cell "Disetujui" [ref=e2225]:
+                - generic [ref=e2226]: Disetujui
+              - cell "guru" [ref=e2227]
+              - cell "manager" [ref=e2228]
+              - 'cell "Distribusi kegiatan lomba #092" [ref=e2229]'
+              - cell "3 item" [ref=e2230]
+              - cell "Detail" [ref=e2231]:
+                - link "Detail" [ref=e2233] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/92
+            - 'row "170 15/03/2025 20:30 Disetujui manager admin Kebutuhan ruang guru #091 5 item Detail" [ref=e2234]':
+              - cell "170" [ref=e2235]
+              - cell "15/03/2025 20:30" [ref=e2236]
+              - cell "Disetujui" [ref=e2237]:
+                - generic [ref=e2238]: Disetujui
+              - cell "manager" [ref=e2239]
+              - cell "admin" [ref=e2240]
+              - 'cell "Kebutuhan ruang guru #091" [ref=e2241]'
+              - cell "5 item" [ref=e2242]
+              - cell "Detail" [ref=e2243]:
+                - link "Detail" [ref=e2245] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/91
+            - 'row "171 15/03/2025 20:30 Disetujui guru manager Pemakaian lab komputer #090 Revisi 2 3 item Detail" [ref=e2246]':
+              - cell "171" [ref=e2247]
+              - cell "15/03/2025 20:30" [ref=e2248]
+              - cell "Disetujui" [ref=e2249]:
+                - generic [ref=e2250]: Disetujui
+              - cell "guru" [ref=e2251]
+              - cell "manager" [ref=e2252]
+              - 'cell "Pemakaian lab komputer #090 Revisi 2" [ref=e2253]'
+              - cell "3 item" [ref=e2254]
+              - cell "Detail" [ref=e2255]:
+                - link "Detail" [ref=e2257] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/90
+            - 'row "172 15/03/2025 06:30 Ditolak guru manager Permintaan ruang guru #089 Revisi 1 4 item Detail" [ref=e2258]':
+              - cell "172" [ref=e2259]
+              - cell "15/03/2025 06:30" [ref=e2260]
+              - cell "Ditolak" [ref=e2261]:
+                - generic [ref=e2262]: Ditolak
+              - cell "guru" [ref=e2263]
+              - cell "manager" [ref=e2264]
+              - 'cell "Permintaan ruang guru #089 Revisi 1" [ref=e2265]'
+              - cell "4 item" [ref=e2266]
+              - cell "Detail" [ref=e2267]:
+                - link "Detail" [ref=e2269] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/89
+            - 'row "173 15/03/2025 01:30 Ditolak guru admin Kebutuhan lab komputer #088 Revisi 4 3 item Detail" [ref=e2270]':
+              - cell "173" [ref=e2271]
+              - cell "15/03/2025 01:30" [ref=e2272]
+              - cell "Ditolak" [ref=e2273]:
+                - generic [ref=e2274]: Ditolak
+              - cell "guru" [ref=e2275]
+              - cell "admin" [ref=e2276]
+              - 'cell "Kebutuhan lab komputer #088 Revisi 4" [ref=e2277]'
+              - cell "3 item" [ref=e2278]
+              - cell "Detail" [ref=e2279]:
+                - link "Detail" [ref=e2281] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/88
+            - 'row "174 14/03/2025 11:30 Pending guru - Permintaan perpustakaan #087 Revisi 3 2 item Review" [ref=e2282]':
+              - cell "174" [ref=e2283]
+              - cell "14/03/2025 11:30" [ref=e2284]
+              - cell "Pending" [ref=e2285]:
+                - generic [ref=e2286]: Pending
+              - cell "guru" [ref=e2287]
+              - cell "-" [ref=e2288]
+              - 'cell "Permintaan perpustakaan #087 Revisi 3" [ref=e2289]'
+              - cell "2 item" [ref=e2290]
+              - cell "Review" [ref=e2291]:
+                - link "Review" [ref=e2293] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/87
+            - 'row "175 13/03/2025 19:30 Pending guru - Pemakaian perpustakaan #086 Revisi 2 4 item Review" [ref=e2294]':
+              - cell "175" [ref=e2295]
+              - cell "13/03/2025 19:30" [ref=e2296]
+              - cell "Pending" [ref=e2297]:
+                - generic [ref=e2298]: Pending
+              - cell "guru" [ref=e2299]
+              - cell "-" [ref=e2300]
+              - 'cell "Pemakaian perpustakaan #086 Revisi 2" [ref=e2301]'
+              - cell "4 item" [ref=e2302]
+              - cell "Review" [ref=e2303]:
+                - link "Review" [ref=e2305] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/86
+            - 'row "176 13/03/2025 10:30 Disetujui manager admin Distribusi administrasi #085 Revisi 1 2 item Detail" [ref=e2306]':
+              - cell "176" [ref=e2307]
+              - cell "13/03/2025 10:30" [ref=e2308]
+              - cell "Disetujui" [ref=e2309]:
+                - generic [ref=e2310]: Disetujui
+              - cell "manager" [ref=e2311]
+              - cell "admin" [ref=e2312]
+              - 'cell "Distribusi administrasi #085 Revisi 1" [ref=e2313]'
+              - cell "2 item" [ref=e2314]
+              - cell "Detail" [ref=e2315]:
+                - link "Detail" [ref=e2317] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/85
+            - 'row "177 12/03/2025 18:30 Disetujui guru manager Permintaan kelas #084 Revisi 4 2 item Detail" [ref=e2318]':
+              - cell "177" [ref=e2319]
+              - cell "12/03/2025 18:30" [ref=e2320]
+              - cell "Disetujui" [ref=e2321]:
+                - generic [ref=e2322]: Disetujui
+              - cell "guru" [ref=e2323]
+              - cell "manager" [ref=e2324]
+              - 'cell "Permintaan kelas #084 Revisi 4" [ref=e2325]'
+              - cell "2 item" [ref=e2326]
+              - cell "Detail" [ref=e2327]:
+                - link "Detail" [ref=e2329] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/84
+            - 'row "178 12/03/2025 00:30 Disetujui admin admin Distribusi lab komputer #083 Revisi 3 2 item Detail" [ref=e2330]':
+              - cell "178" [ref=e2331]
+              - cell "12/03/2025 00:30" [ref=e2332]
+              - cell "Disetujui" [ref=e2333]:
+                - generic [ref=e2334]: Disetujui
+              - cell "admin" [ref=e2335]
+              - cell "admin" [ref=e2336]
+              - 'cell "Distribusi lab komputer #083 Revisi 3" [ref=e2337]'
+              - cell "2 item" [ref=e2338]
+              - cell "Detail" [ref=e2339]:
+                - link "Detail" [ref=e2341] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/83
+            - 'row "179 11/03/2025 11:30 Disetujui guru manager Pemakaian kegiatan lomba #082 Revisi 2 3 item Detail" [ref=e2342]':
+              - cell "179" [ref=e2343]
+              - cell "11/03/2025 11:30" [ref=e2344]
+              - cell "Disetujui" [ref=e2345]:
+                - generic [ref=e2346]: Disetujui
+              - cell "guru" [ref=e2347]
+              - cell "manager" [ref=e2348]
+              - 'cell "Pemakaian kegiatan lomba #082 Revisi 2" [ref=e2349]'
+              - cell "3 item" [ref=e2350]
+              - cell "Detail" [ref=e2351]:
+                - link "Detail" [ref=e2353] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/82
+            - 'row "180 10/03/2025 20:30 Disetujui manager admin Persiapan aula #081 Revisi 1 5 item Detail" [ref=e2354]':
+              - cell "180" [ref=e2355]
+              - cell "10/03/2025 20:30" [ref=e2356]
+              - cell "Disetujui" [ref=e2357]:
+                - generic [ref=e2358]: Disetujui
+              - cell "manager" [ref=e2359]
+              - cell "admin" [ref=e2360]
+              - 'cell "Persiapan aula #081 Revisi 1" [ref=e2361]'
+              - cell "5 item" [ref=e2362]
+              - cell "Detail" [ref=e2363]:
+                - link "Detail" [ref=e2365] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/81
+            - 'row "181 10/03/2025 10:30 Disetujui guru admin Kebutuhan ruang guru #080 Revisi 4 4 item Detail" [ref=e2366]':
+              - cell "181" [ref=e2367]
+              - cell "10/03/2025 10:30" [ref=e2368]
+              - cell "Disetujui" [ref=e2369]:
+                - generic [ref=e2370]: Disetujui
+              - cell "guru" [ref=e2371]
+              - cell "admin" [ref=e2372]
+              - 'cell "Kebutuhan ruang guru #080 Revisi 4" [ref=e2373]'
+              - cell "4 item" [ref=e2374]
+              - cell "Detail" [ref=e2375]:
+                - link "Detail" [ref=e2377] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/80
+            - 'row "182 09/03/2025 17:30 Ditolak guru admin Permintaan perpustakaan #079 Revisi 3 5 item Detail" [ref=e2378]':
+              - cell "182" [ref=e2379]
+              - cell "09/03/2025 17:30" [ref=e2380]
+              - cell "Ditolak" [ref=e2381]:
+                - generic [ref=e2382]: Ditolak
+              - cell "guru" [ref=e2383]
+              - cell "admin" [ref=e2384]
+              - 'cell "Permintaan perpustakaan #079 Revisi 3" [ref=e2385]'
+              - cell "5 item" [ref=e2386]
+              - cell "Detail" [ref=e2387]:
+                - link "Detail" [ref=e2389] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/79
+            - 'row "183 09/03/2025 10:30 Ditolak guru manager Kebutuhan kelas #078 Revisi 2 2 item Detail" [ref=e2390]':
+              - cell "183" [ref=e2391]
+              - cell "09/03/2025 10:30" [ref=e2392]
+              - cell "Ditolak" [ref=e2393]:
+                - generic [ref=e2394]: Ditolak
+              - cell "guru" [ref=e2395]
+              - cell "manager" [ref=e2396]
+              - 'cell "Kebutuhan kelas #078 Revisi 2" [ref=e2397]'
+              - cell "2 item" [ref=e2398]
+              - cell "Detail" [ref=e2399]:
+                - link "Detail" [ref=e2401] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/78
+            - 'row "184 08/03/2025 20:30 Pending guru - Pemakaian lab komputer #077 Revisi 1 5 item Review" [ref=e2402]':
+              - cell "184" [ref=e2403]
+              - cell "08/03/2025 20:30" [ref=e2404]
+              - cell "Pending" [ref=e2405]:
+                - generic [ref=e2406]: Pending
+              - cell "guru" [ref=e2407]
+              - cell "-" [ref=e2408]
+              - 'cell "Pemakaian lab komputer #077 Revisi 1" [ref=e2409]'
+              - cell "5 item" [ref=e2410]
+              - cell "Review" [ref=e2411]:
+                - link "Review" [ref=e2413] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/77
+            - 'row "185 08/03/2025 04:30 Pending guru - Pemakaian ruang guru #076 Revisi 4 4 item Review" [ref=e2414]':
+              - cell "185" [ref=e2415]
+              - cell "08/03/2025 04:30" [ref=e2416]
+              - cell "Pending" [ref=e2417]:
+                - generic [ref=e2418]: Pending
+              - cell "guru" [ref=e2419]
+              - cell "-" [ref=e2420]
+              - 'cell "Pemakaian ruang guru #076 Revisi 4" [ref=e2421]'
+              - cell "4 item" [ref=e2422]
+              - cell "Review" [ref=e2423]:
+                - link "Review" [ref=e2425] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/76
+            - 'row "186 07/03/2025 16:30 Disetujui manager manager Pemakaian UKS #075 Revisi 3 4 item Detail" [ref=e2426]':
+              - cell "186" [ref=e2427]
+              - cell "07/03/2025 16:30" [ref=e2428]
+              - cell "Disetujui" [ref=e2429]:
+                - generic [ref=e2430]: Disetujui
+              - cell "manager" [ref=e2431]
+              - cell "manager" [ref=e2432]
+              - 'cell "Pemakaian UKS #075 Revisi 3" [ref=e2433]'
+              - cell "4 item" [ref=e2434]
+              - cell "Detail" [ref=e2435]:
+                - link "Detail" [ref=e2437] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/75
+            - 'row "187 07/03/2025 14:30 Disetujui guru manager Persiapan kegiatan lomba #074 Revisi 2 4 item Detail" [ref=e2438]':
+              - cell "187" [ref=e2439]
+              - cell "07/03/2025 14:30" [ref=e2440]
+              - cell "Disetujui" [ref=e2441]:
+                - generic [ref=e2442]: Disetujui
+              - cell "guru" [ref=e2443]
+              - cell "manager" [ref=e2444]
+              - 'cell "Persiapan kegiatan lomba #074 Revisi 2" [ref=e2445]'
+              - cell "4 item" [ref=e2446]
+              - cell "Detail" [ref=e2447]:
+                - link "Detail" [ref=e2449] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/74
+            - 'row "188 07/03/2025 09:30 Disetujui manager admin Permintaan perpustakaan #073 Revisi 1 3 item Detail" [ref=e2450]':
+              - cell "188" [ref=e2451]
+              - cell "07/03/2025 09:30" [ref=e2452]
+              - cell "Disetujui" [ref=e2453]:
+                - generic [ref=e2454]: Disetujui
+              - cell "manager" [ref=e2455]
+              - cell "admin" [ref=e2456]
+              - 'cell "Permintaan perpustakaan #073 Revisi 1" [ref=e2457]'
+              - cell "3 item" [ref=e2458]
+              - cell "Detail" [ref=e2459]:
+                - link "Detail" [ref=e2461] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/73
+            - 'row "189 06/03/2025 22:30 Disetujui guru admin Pemakaian administrasi #072 Revisi 4 3 item Detail" [ref=e2462]':
+              - cell "189" [ref=e2463]
+              - cell "06/03/2025 22:30" [ref=e2464]
+              - cell "Disetujui" [ref=e2465]:
+                - generic [ref=e2466]: Disetujui
+              - cell "guru" [ref=e2467]
+              - cell "admin" [ref=e2468]
+              - 'cell "Pemakaian administrasi #072 Revisi 4" [ref=e2469]'
+              - cell "3 item" [ref=e2470]
+              - cell "Detail" [ref=e2471]:
+                - link "Detail" [ref=e2473] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/72
+            - 'row "190 06/03/2025 11:30 Disetujui admin manager Permintaan administrasi #071 Revisi 3 2 item Detail" [ref=e2474]':
+              - cell "190" [ref=e2475]
+              - cell "06/03/2025 11:30" [ref=e2476]
+              - cell "Disetujui" [ref=e2477]:
+                - generic [ref=e2478]: Disetujui
+              - cell "admin" [ref=e2479]
+              - cell "manager" [ref=e2480]
+              - 'cell "Permintaan administrasi #071 Revisi 3" [ref=e2481]'
+              - cell "2 item" [ref=e2482]
+              - cell "Detail" [ref=e2483]:
+                - link "Detail" [ref=e2485] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/71
+            - 'row "191 06/03/2025 06:30 Disetujui guru admin Pemakaian perpustakaan #070 Revisi 2 4 item Detail" [ref=e2486]':
+              - cell "191" [ref=e2487]
+              - cell "06/03/2025 06:30" [ref=e2488]
+              - cell "Disetujui" [ref=e2489]:
+                - generic [ref=e2490]: Disetujui
+              - cell "guru" [ref=e2491]
+              - cell "admin" [ref=e2492]
+              - 'cell "Pemakaian perpustakaan #070 Revisi 2" [ref=e2493]'
+              - cell "4 item" [ref=e2494]
+              - cell "Detail" [ref=e2495]:
+                - link "Detail" [ref=e2497] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/70
+            - 'row "192 05/03/2025 22:30 Ditolak guru manager Pemakaian administrasi #069 Revisi 1 5 item Detail" [ref=e2498]':
+              - cell "192" [ref=e2499]
+              - cell "05/03/2025 22:30" [ref=e2500]
+              - cell "Ditolak" [ref=e2501]:
+                - generic [ref=e2502]: Ditolak
+              - cell "guru" [ref=e2503]
+              - cell "manager" [ref=e2504]
+              - 'cell "Pemakaian administrasi #069 Revisi 1" [ref=e2505]'
+              - cell "5 item" [ref=e2506]
+              - cell "Detail" [ref=e2507]:
+                - link "Detail" [ref=e2509] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/69
+            - 'row "193 05/03/2025 22:30 Ditolak guru manager Permintaan UKS #068 Revisi 4 5 item Detail" [ref=e2510]':
+              - cell "193" [ref=e2511]
+              - cell "05/03/2025 22:30" [ref=e2512]
+              - cell "Ditolak" [ref=e2513]:
+                - generic [ref=e2514]: Ditolak
+              - cell "guru" [ref=e2515]
+              - cell "manager" [ref=e2516]
+              - 'cell "Permintaan UKS #068 Revisi 4" [ref=e2517]'
+              - cell "5 item" [ref=e2518]
+              - cell "Detail" [ref=e2519]:
+                - link "Detail" [ref=e2521] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/68
+            - 'row "194 05/03/2025 01:30 Pending guru - Pengadaan internal perpustakaan #067 Revisi 3 4 item Review" [ref=e2522]':
+              - cell "194" [ref=e2523]
+              - cell "05/03/2025 01:30" [ref=e2524]
+              - cell "Pending" [ref=e2525]:
+                - generic [ref=e2526]: Pending
+              - cell "guru" [ref=e2527]
+              - cell "-" [ref=e2528]
+              - 'cell "Pengadaan internal perpustakaan #067 Revisi 3" [ref=e2529]'
+              - cell "4 item" [ref=e2530]
+              - cell "Review" [ref=e2531]:
+                - link "Review" [ref=e2533] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/67
+            - 'row "195 04/03/2025 13:30 Pending guru - Kebutuhan administrasi #066 Revisi 2 2 item Review" [ref=e2534]':
+              - cell "195" [ref=e2535]
+              - cell "04/03/2025 13:30" [ref=e2536]
+              - cell "Pending" [ref=e2537]:
+                - generic [ref=e2538]: Pending
+              - cell "guru" [ref=e2539]
+              - cell "-" [ref=e2540]
+              - 'cell "Kebutuhan administrasi #066 Revisi 2" [ref=e2541]'
+              - cell "2 item" [ref=e2542]
+              - cell "Review" [ref=e2543]:
+                - link "Review" [ref=e2545] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/66
+            - 'row "196 04/03/2025 12:30 Disetujui manager manager Permintaan aula #065 Revisi 1 3 item Detail" [ref=e2546]':
+              - cell "196" [ref=e2547]
+              - cell "04/03/2025 12:30" [ref=e2548]
+              - cell "Disetujui" [ref=e2549]:
+                - generic [ref=e2550]: Disetujui
+              - cell "manager" [ref=e2551]
+              - cell "manager" [ref=e2552]
+              - 'cell "Permintaan aula #065 Revisi 1" [ref=e2553]'
+              - cell "3 item" [ref=e2554]
+              - cell "Detail" [ref=e2555]:
+                - link "Detail" [ref=e2557] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/65
+            - 'row "197 03/03/2025 18:30 Disetujui guru admin Permintaan perpustakaan #064 Revisi 4 2 item Detail" [ref=e2558]':
+              - cell "197" [ref=e2559]
+              - cell "03/03/2025 18:30" [ref=e2560]
+              - cell "Disetujui" [ref=e2561]:
+                - generic [ref=e2562]: Disetujui
+              - cell "guru" [ref=e2563]
+              - cell "admin" [ref=e2564]
+              - 'cell "Permintaan perpustakaan #064 Revisi 4" [ref=e2565]'
+              - cell "2 item" [ref=e2566]
+              - cell "Detail" [ref=e2567]:
+                - link "Detail" [ref=e2569] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/64
+            - 'row "198 03/03/2025 02:30 Disetujui admin manager Distribusi administrasi #063 Revisi 3 2 item Detail" [ref=e2570]':
+              - cell "198" [ref=e2571]
+              - cell "03/03/2025 02:30" [ref=e2572]
+              - cell "Disetujui" [ref=e2573]:
+                - generic [ref=e2574]: Disetujui
+              - cell "admin" [ref=e2575]
+              - cell "manager" [ref=e2576]
+              - 'cell "Distribusi administrasi #063 Revisi 3" [ref=e2577]'
+              - cell "2 item" [ref=e2578]
+              - cell "Detail" [ref=e2579]:
+                - link "Detail" [ref=e2581] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/63
+            - 'row "199 02/03/2025 16:30 Disetujui guru manager Pengadaan internal lab komputer #062 Revisi 2 5 item Detail" [ref=e2582]':
+              - cell "199" [ref=e2583]
+              - cell "02/03/2025 16:30" [ref=e2584]
+              - cell "Disetujui" [ref=e2585]:
+                - generic [ref=e2586]: Disetujui
+              - cell "guru" [ref=e2587]
+              - cell "manager" [ref=e2588]
+              - 'cell "Pengadaan internal lab komputer #062 Revisi 2" [ref=e2589]'
+              - cell "5 item" [ref=e2590]
+              - cell "Detail" [ref=e2591]:
+                - link "Detail" [ref=e2593] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/62
+            - 'row "200 02/03/2025 05:30 Disetujui admin manager Pemakaian perpustakaan #061 Revisi 1 4 item Detail" [ref=e2594]':
+              - cell "200" [ref=e2595]
+              - cell "02/03/2025 05:30" [ref=e2596]
+              - cell "Disetujui" [ref=e2597]:
+                - generic [ref=e2598]: Disetujui
+              - cell "admin" [ref=e2599]
+              - cell "manager" [ref=e2600]
+              - 'cell "Pemakaian perpustakaan #061 Revisi 1" [ref=e2601]'
+              - cell "4 item" [ref=e2602]
+              - cell "Detail" [ref=e2603]:
+                - link "Detail" [ref=e2605] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/61
+            - 'row "201 01/03/2025 18:30 Disetujui guru manager Pengadaan internal lab komputer #060 Revisi 4 2 item Detail" [ref=e2606]':
+              - cell "201" [ref=e2607]
+              - cell "01/03/2025 18:30" [ref=e2608]
+              - cell "Disetujui" [ref=e2609]:
+                - generic [ref=e2610]: Disetujui
+              - cell "guru" [ref=e2611]
+              - cell "manager" [ref=e2612]
+              - 'cell "Pengadaan internal lab komputer #060 Revisi 4" [ref=e2613]'
+              - cell "2 item" [ref=e2614]
+              - cell "Detail" [ref=e2615]:
+                - link "Detail" [ref=e2617] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/60
+            - 'row "202 01/03/2025 09:30 Ditolak guru manager Kebutuhan administrasi #059 Revisi 3 3 item Detail" [ref=e2618]':
+              - cell "202" [ref=e2619]
+              - cell "01/03/2025 09:30" [ref=e2620]
+              - cell "Ditolak" [ref=e2621]:
+                - generic [ref=e2622]: Ditolak
+              - cell "guru" [ref=e2623]
+              - cell "manager" [ref=e2624]
+              - 'cell "Kebutuhan administrasi #059 Revisi 3" [ref=e2625]'
+              - cell "3 item" [ref=e2626]
+              - cell "Detail" [ref=e2627]:
+                - link "Detail" [ref=e2629] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/59
+            - 'row "203 01/03/2025 03:30 Ditolak guru admin Pemakaian perpustakaan #058 Revisi 2 5 item Detail" [ref=e2630]':
+              - cell "203" [ref=e2631]
+              - cell "01/03/2025 03:30" [ref=e2632]
+              - cell "Ditolak" [ref=e2633]:
+                - generic [ref=e2634]: Ditolak
+              - cell "guru" [ref=e2635]
+              - cell "admin" [ref=e2636]
+              - 'cell "Pemakaian perpustakaan #058 Revisi 2" [ref=e2637]'
+              - cell "5 item" [ref=e2638]
+              - cell "Detail" [ref=e2639]:
+                - link "Detail" [ref=e2641] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/58
+            - 'row "204 28/02/2025 21:30 Pending guru - Permintaan perpustakaan #057 Revisi 1 5 item Review" [ref=e2642]':
+              - cell "204" [ref=e2643]
+              - cell "28/02/2025 21:30" [ref=e2644]
+              - cell "Pending" [ref=e2645]:
+                - generic [ref=e2646]: Pending
+              - cell "guru" [ref=e2647]
+              - cell "-" [ref=e2648]
+              - 'cell "Permintaan perpustakaan #057 Revisi 1" [ref=e2649]'
+              - cell "5 item" [ref=e2650]
+              - cell "Review" [ref=e2651]:
+                - link "Review" [ref=e2653] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/57
+            - 'row "205 28/02/2025 04:30 Pending guru - Pengadaan internal perpustakaan #056 Revisi 4 3 item Review" [ref=e2654]':
+              - cell "205" [ref=e2655]
+              - cell "28/02/2025 04:30" [ref=e2656]
+              - cell "Pending" [ref=e2657]:
+                - generic [ref=e2658]: Pending
+              - cell "guru" [ref=e2659]
+              - cell "-" [ref=e2660]
+              - 'cell "Pengadaan internal perpustakaan #056 Revisi 4" [ref=e2661]'
+              - cell "3 item" [ref=e2662]
+              - cell "Review" [ref=e2663]:
+                - link "Review" [ref=e2665] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/56
+            - 'row "206 27/02/2025 16:30 Disetujui admin manager Distribusi UKS #055 Revisi 3 3 item Detail" [ref=e2666]':
+              - cell "206" [ref=e2667]
+              - cell "27/02/2025 16:30" [ref=e2668]
+              - cell "Disetujui" [ref=e2669]:
+                - generic [ref=e2670]: Disetujui
+              - cell "admin" [ref=e2671]
+              - cell "manager" [ref=e2672]
+              - 'cell "Distribusi UKS #055 Revisi 3" [ref=e2673]'
+              - cell "3 item" [ref=e2674]
+              - cell "Detail" [ref=e2675]:
+                - link "Detail" [ref=e2677] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/55
+            - 'row "207 27/02/2025 08:30 Disetujui guru manager Persiapan ruang guru #054 Revisi 2 3 item Detail" [ref=e2678]':
+              - cell "207" [ref=e2679]
+              - cell "27/02/2025 08:30" [ref=e2680]
+              - cell "Disetujui" [ref=e2681]:
+                - generic [ref=e2682]: Disetujui
+              - cell "guru" [ref=e2683]
+              - cell "manager" [ref=e2684]
+              - 'cell "Persiapan ruang guru #054 Revisi 2" [ref=e2685]'
+              - cell "3 item" [ref=e2686]
+              - cell "Detail" [ref=e2687]:
+                - link "Detail" [ref=e2689] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/54
+            - 'row "208 26/02/2025 19:30 Disetujui manager manager Kebutuhan aula #053 Revisi 1 4 item Detail" [ref=e2690]':
+              - cell "208" [ref=e2691]
+              - cell "26/02/2025 19:30" [ref=e2692]
+              - cell "Disetujui" [ref=e2693]:
+                - generic [ref=e2694]: Disetujui
+              - cell "manager" [ref=e2695]
+              - cell "manager" [ref=e2696]
+              - 'cell "Kebutuhan aula #053 Revisi 1" [ref=e2697]'
+              - cell "4 item" [ref=e2698]
+              - cell "Detail" [ref=e2699]:
+                - link "Detail" [ref=e2701] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/53
+            - 'row "209 26/02/2025 10:30 Disetujui guru manager Pemakaian ruang guru #052 Revisi 4 3 item Detail" [ref=e2702]':
+              - cell "209" [ref=e2703]
+              - cell "26/02/2025 10:30" [ref=e2704]
+              - cell "Disetujui" [ref=e2705]:
+                - generic [ref=e2706]: Disetujui
+              - cell "guru" [ref=e2707]
+              - cell "manager" [ref=e2708]
+              - 'cell "Pemakaian ruang guru #052 Revisi 4" [ref=e2709]'
+              - cell "3 item" [ref=e2710]
+              - cell "Detail" [ref=e2711]:
+                - link "Detail" [ref=e2713] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/52
+            - 'row "210 25/02/2025 16:30 Disetujui admin admin Pemakaian kelas #051 Revisi 3 4 item Detail" [ref=e2714]':
+              - cell "210" [ref=e2715]
+              - cell "25/02/2025 16:30" [ref=e2716]
+              - cell "Disetujui" [ref=e2717]:
+                - generic [ref=e2718]: Disetujui
+              - cell "admin" [ref=e2719]
+              - cell "admin" [ref=e2720]
+              - 'cell "Pemakaian kelas #051 Revisi 3" [ref=e2721]'
+              - cell "4 item" [ref=e2722]
+              - cell "Detail" [ref=e2723]:
+                - link "Detail" [ref=e2725] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/51
+            - 'row "211 24/02/2025 22:30 Disetujui guru manager Pemakaian ruang guru #050 Revisi 2 5 item Detail" [ref=e2726]':
+              - cell "211" [ref=e2727]
+              - cell "24/02/2025 22:30" [ref=e2728]
+              - cell "Disetujui" [ref=e2729]:
+                - generic [ref=e2730]: Disetujui
+              - cell "guru" [ref=e2731]
+              - cell "manager" [ref=e2732]
+              - 'cell "Pemakaian ruang guru #050 Revisi 2" [ref=e2733]'
+              - cell "5 item" [ref=e2734]
+              - cell "Detail" [ref=e2735]:
+                - link "Detail" [ref=e2737] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/50
+            - 'row "212 24/02/2025 03:30 Ditolak guru admin Pemakaian lab komputer #049 Revisi 1 4 item Detail" [ref=e2738]':
+              - cell "212" [ref=e2739]
+              - cell "24/02/2025 03:30" [ref=e2740]
+              - cell "Ditolak" [ref=e2741]:
+                - generic [ref=e2742]: Ditolak
+              - cell "guru" [ref=e2743]
+              - cell "admin" [ref=e2744]
+              - 'cell "Pemakaian lab komputer #049 Revisi 1" [ref=e2745]'
+              - cell "4 item" [ref=e2746]
+              - cell "Detail" [ref=e2747]:
+                - link "Detail" [ref=e2749] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/49
+            - 'row "213 23/02/2025 22:30 Ditolak guru admin Kebutuhan lab komputer #048 Revisi 4 3 item Detail" [ref=e2750]':
+              - cell "213" [ref=e2751]
+              - cell "23/02/2025 22:30" [ref=e2752]
+              - cell "Ditolak" [ref=e2753]:
+                - generic [ref=e2754]: Ditolak
+              - cell "guru" [ref=e2755]
+              - cell "admin" [ref=e2756]
+              - 'cell "Kebutuhan lab komputer #048 Revisi 4" [ref=e2757]'
+              - cell "3 item" [ref=e2758]
+              - cell "Detail" [ref=e2759]:
+                - link "Detail" [ref=e2761] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/48
+            - 'row "214 23/02/2025 10:30 Pending guru - Pemakaian ruang guru #047 Revisi 3 4 item Review" [ref=e2762]':
+              - cell "214" [ref=e2763]
+              - cell "23/02/2025 10:30" [ref=e2764]
+              - cell "Pending" [ref=e2765]:
+                - generic [ref=e2766]: Pending
+              - cell "guru" [ref=e2767]
+              - cell "-" [ref=e2768]
+              - 'cell "Pemakaian ruang guru #047 Revisi 3" [ref=e2769]'
+              - cell "4 item" [ref=e2770]
+              - cell "Review" [ref=e2771]:
+                - link "Review" [ref=e2773] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/47
+            - 'row "215 22/02/2025 22:30 Pending guru - Permintaan administrasi #046 Revisi 2 2 item Review" [ref=e2774]':
+              - cell "215" [ref=e2775]
+              - cell "22/02/2025 22:30" [ref=e2776]
+              - cell "Pending" [ref=e2777]:
+                - generic [ref=e2778]: Pending
+              - cell "guru" [ref=e2779]
+              - cell "-" [ref=e2780]
+              - 'cell "Permintaan administrasi #046 Revisi 2" [ref=e2781]'
+              - cell "2 item" [ref=e2782]
+              - cell "Review" [ref=e2783]:
+                - link "Review" [ref=e2785] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/46
+            - 'row "216 22/02/2025 15:30 Disetujui admin manager Permintaan ruang guru #045 Revisi 1 3 item Detail" [ref=e2786]':
+              - cell "216" [ref=e2787]
+              - cell "22/02/2025 15:30" [ref=e2788]
+              - cell "Disetujui" [ref=e2789]:
+                - generic [ref=e2790]: Disetujui
+              - cell "admin" [ref=e2791]
+              - cell "manager" [ref=e2792]
+              - 'cell "Permintaan ruang guru #045 Revisi 1" [ref=e2793]'
+              - cell "3 item" [ref=e2794]
+              - cell "Detail" [ref=e2795]:
+                - link "Detail" [ref=e2797] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/45
+            - 'row "217 22/02/2025 00:30 Disetujui guru admin Pemakaian lab komputer #044 Revisi 4 4 item Detail" [ref=e2798]':
+              - cell "217" [ref=e2799]
+              - cell "22/02/2025 00:30" [ref=e2800]
+              - cell "Disetujui" [ref=e2801]:
+                - generic [ref=e2802]: Disetujui
+              - cell "guru" [ref=e2803]
+              - cell "admin" [ref=e2804]
+              - 'cell "Pemakaian lab komputer #044 Revisi 4" [ref=e2805]'
+              - cell "4 item" [ref=e2806]
+              - cell "Detail" [ref=e2807]:
+                - link "Detail" [ref=e2809] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/44
+            - 'row "218 21/02/2025 17:30 Disetujui manager manager Distribusi UKS #043 Revisi 3 2 item Detail" [ref=e2810]':
+              - cell "218" [ref=e2811]
+              - cell "21/02/2025 17:30" [ref=e2812]
+              - cell "Disetujui" [ref=e2813]:
+                - generic [ref=e2814]: Disetujui
+              - cell "manager" [ref=e2815]
+              - cell "manager" [ref=e2816]
+              - 'cell "Distribusi UKS #043 Revisi 3" [ref=e2817]'
+              - cell "2 item" [ref=e2818]
+              - cell "Detail" [ref=e2819]:
+                - link "Detail" [ref=e2821] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/43
+            - 'row "219 21/02/2025 06:30 Disetujui guru manager Distribusi UKS #042 Revisi 2 3 item Detail" [ref=e2822]':
+              - cell "219" [ref=e2823]
+              - cell "21/02/2025 06:30" [ref=e2824]
+              - cell "Disetujui" [ref=e2825]:
+                - generic [ref=e2826]: Disetujui
+              - cell "guru" [ref=e2827]
+              - cell "manager" [ref=e2828]
+              - 'cell "Distribusi UKS #042 Revisi 2" [ref=e2829]'
+              - cell "3 item" [ref=e2830]
+              - cell "Detail" [ref=e2831]:
+                - link "Detail" [ref=e2833] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/42
+            - 'row "220 21/02/2025 00:30 Disetujui admin manager Pemakaian administrasi #041 Revisi 1 5 item Detail" [ref=e2834]':
+              - cell "220" [ref=e2835]
+              - cell "21/02/2025 00:30" [ref=e2836]
+              - cell "Disetujui" [ref=e2837]:
+                - generic [ref=e2838]: Disetujui
+              - cell "admin" [ref=e2839]
+              - cell "manager" [ref=e2840]
+              - 'cell "Pemakaian administrasi #041 Revisi 1" [ref=e2841]'
+              - cell "5 item" [ref=e2842]
+              - cell "Detail" [ref=e2843]:
+                - link "Detail" [ref=e2845] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/41
+            - 'row "221 20/02/2025 17:30 Disetujui guru admin Distribusi kelas #040 Revisi 4 5 item Detail" [ref=e2846]':
+              - cell "221" [ref=e2847]
+              - cell "20/02/2025 17:30" [ref=e2848]
+              - cell "Disetujui" [ref=e2849]:
+                - generic [ref=e2850]: Disetujui
+              - cell "guru" [ref=e2851]
+              - cell "admin" [ref=e2852]
+              - 'cell "Distribusi kelas #040 Revisi 4" [ref=e2853]'
+              - cell "5 item" [ref=e2854]
+              - cell "Detail" [ref=e2855]:
+                - link "Detail" [ref=e2857] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/40
+            - 'row "222 20/02/2025 05:30 Ditolak guru manager Permintaan ruang guru #039 Revisi 3 2 item Detail" [ref=e2858]':
+              - cell "222" [ref=e2859]
+              - cell "20/02/2025 05:30" [ref=e2860]
+              - cell "Ditolak" [ref=e2861]:
+                - generic [ref=e2862]: Ditolak
+              - cell "guru" [ref=e2863]
+              - cell "manager" [ref=e2864]
+              - 'cell "Permintaan ruang guru #039 Revisi 3" [ref=e2865]'
+              - cell "2 item" [ref=e2866]
+              - cell "Detail" [ref=e2867]:
+                - link "Detail" [ref=e2869] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/39
+            - 'row "223 19/02/2025 16:30 Ditolak guru manager Persiapan administrasi #038 Revisi 2 2 item Detail" [ref=e2870]':
+              - cell "223" [ref=e2871]
+              - cell "19/02/2025 16:30" [ref=e2872]
+              - cell "Ditolak" [ref=e2873]:
+                - generic [ref=e2874]: Ditolak
+              - cell "guru" [ref=e2875]
+              - cell "manager" [ref=e2876]
+              - 'cell "Persiapan administrasi #038 Revisi 2" [ref=e2877]'
+              - cell "2 item" [ref=e2878]
+              - cell "Detail" [ref=e2879]:
+                - link "Detail" [ref=e2881] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/38
+            - 'row "224 18/02/2025 11:30 Disetujui manager admin Pengadaan internal kegiatan lomba #035 Revisi 3 5 item Detail" [ref=e2882]':
+              - cell "224" [ref=e2883]
+              - cell "18/02/2025 11:30" [ref=e2884]
+              - cell "Disetujui" [ref=e2885]:
+                - generic [ref=e2886]: Disetujui
+              - cell "manager" [ref=e2887]
+              - cell "admin" [ref=e2888]
+              - 'cell "Pengadaan internal kegiatan lomba #035 Revisi 3" [ref=e2889]'
+              - cell "5 item" [ref=e2890]
+              - cell "Detail" [ref=e2891]:
+                - link "Detail" [ref=e2893] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/35
+            - 'row "225 18/02/2025 01:30 Disetujui guru manager Pengadaan internal aula #034 Revisi 2 2 item Detail" [ref=e2894]':
+              - cell "225" [ref=e2895]
+              - cell "18/02/2025 01:30" [ref=e2896]
+              - cell "Disetujui" [ref=e2897]:
+                - generic [ref=e2898]: Disetujui
+              - cell "guru" [ref=e2899]
+              - cell "manager" [ref=e2900]
+              - 'cell "Pengadaan internal aula #034 Revisi 2" [ref=e2901]'
+              - cell "2 item" [ref=e2902]
+              - cell "Detail" [ref=e2903]:
+                - link "Detail" [ref=e2905] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/34
+            - 'row "226 17/02/2025 10:30 Disetujui admin admin Kebutuhan UKS #033 Revisi 1 5 item Detail" [ref=e2906]':
+              - cell "226" [ref=e2907]
+              - cell "17/02/2025 10:30" [ref=e2908]
+              - cell "Disetujui" [ref=e2909]:
+                - generic [ref=e2910]: Disetujui
+              - cell "admin" [ref=e2911]
+              - cell "admin" [ref=e2912]
+              - 'cell "Kebutuhan UKS #033 Revisi 1" [ref=e2913]'
+              - cell "5 item" [ref=e2914]
+              - cell "Detail" [ref=e2915]:
+                - link "Detail" [ref=e2917] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/33
+            - 'row "227 16/02/2025 19:30 Disetujui guru manager Persiapan kegiatan lomba #032 Revisi 4 5 item Detail" [ref=e2918]':
+              - cell "227" [ref=e2919]
+              - cell "16/02/2025 19:30" [ref=e2920]
+              - cell "Disetujui" [ref=e2921]:
+                - generic [ref=e2922]: Disetujui
+              - cell "guru" [ref=e2923]
+              - cell "manager" [ref=e2924]
+              - 'cell "Persiapan kegiatan lomba #032 Revisi 4" [ref=e2925]'
+              - cell "5 item" [ref=e2926]
+              - cell "Detail" [ref=e2927]:
+                - link "Detail" [ref=e2929] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/32
+            - 'row "228 16/02/2025 06:30 Disetujui manager manager Kebutuhan UKS #031 Revisi 3 4 item Detail" [ref=e2930]':
+              - cell "228" [ref=e2931]
+              - cell "16/02/2025 06:30" [ref=e2932]
+              - cell "Disetujui" [ref=e2933]:
+                - generic [ref=e2934]: Disetujui
+              - cell "manager" [ref=e2935]
+              - cell "manager" [ref=e2936]
+              - 'cell "Kebutuhan UKS #031 Revisi 3" [ref=e2937]'
+              - cell "4 item" [ref=e2938]
+              - cell "Detail" [ref=e2939]:
+                - link "Detail" [ref=e2941] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/31
+            - 'row "229 16/02/2025 00:30 Disetujui guru manager Distribusi lab komputer #030 Revisi 2 4 item Detail" [ref=e2942]':
+              - cell "229" [ref=e2943]
+              - cell "16/02/2025 00:30" [ref=e2944]
+              - cell "Disetujui" [ref=e2945]:
+                - generic [ref=e2946]: Disetujui
+              - cell "guru" [ref=e2947]
+              - cell "manager" [ref=e2948]
+              - 'cell "Distribusi lab komputer #030 Revisi 2" [ref=e2949]'
+              - cell "4 item" [ref=e2950]
+              - cell "Detail" [ref=e2951]:
+                - link "Detail" [ref=e2953] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/30
+            - 'row "230 15/02/2025 04:30 Ditolak guru manager Distribusi UKS #029 Revisi 1 4 item Detail" [ref=e2954]':
+              - cell "230" [ref=e2955]
+              - cell "15/02/2025 04:30" [ref=e2956]
+              - cell "Ditolak" [ref=e2957]:
+                - generic [ref=e2958]: Ditolak
+              - cell "guru" [ref=e2959]
+              - cell "manager" [ref=e2960]
+              - 'cell "Distribusi UKS #029 Revisi 1" [ref=e2961]'
+              - cell "4 item" [ref=e2962]
+              - cell "Detail" [ref=e2963]:
+                - link "Detail" [ref=e2965] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/29
+            - 'row "231 15/02/2025 00:30 Ditolak guru admin Pemakaian aula #028 Revisi 4 3 item Detail" [ref=e2966]':
+              - cell "231" [ref=e2967]
+              - cell "15/02/2025 00:30" [ref=e2968]
+              - cell "Ditolak" [ref=e2969]:
+                - generic [ref=e2970]: Ditolak
+              - cell "guru" [ref=e2971]
+              - cell "admin" [ref=e2972]
+              - 'cell "Pemakaian aula #028 Revisi 4" [ref=e2973]'
+              - cell "3 item" [ref=e2974]
+              - cell "Detail" [ref=e2975]:
+                - link "Detail" [ref=e2977] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/28
+            - 'row "232 13/02/2025 17:30 Disetujui manager admin Kebutuhan lab komputer #025 Revisi 1 4 item Detail" [ref=e2978]':
+              - cell "232" [ref=e2979]
+              - cell "13/02/2025 17:30" [ref=e2980]
+              - cell "Disetujui" [ref=e2981]:
+                - generic [ref=e2982]: Disetujui
+              - cell "manager" [ref=e2983]
+              - cell "admin" [ref=e2984]
+              - 'cell "Kebutuhan lab komputer #025 Revisi 1" [ref=e2985]'
+              - cell "4 item" [ref=e2986]
+              - cell "Detail" [ref=e2987]:
+                - link "Detail" [ref=e2989] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/25
+            - 'row "233 13/02/2025 03:30 Disetujui guru admin Persiapan administrasi #024 Revisi 4 5 item Detail" [ref=e2990]':
+              - cell "233" [ref=e2991]
+              - cell "13/02/2025 03:30" [ref=e2992]
+              - cell "Disetujui" [ref=e2993]:
+                - generic [ref=e2994]: Disetujui
+              - cell "guru" [ref=e2995]
+              - cell "admin" [ref=e2996]
+              - 'cell "Persiapan administrasi #024 Revisi 4" [ref=e2997]'
+              - cell "5 item" [ref=e2998]
+              - cell "Detail" [ref=e2999]:
+                - link "Detail" [ref=e3001] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/24
+            - 'row "234 12/02/2025 19:30 Disetujui admin admin Pengadaan internal administrasi #023 Revisi 3 5 item Detail" [ref=e3002]':
+              - cell "234" [ref=e3003]
+              - cell "12/02/2025 19:30" [ref=e3004]
+              - cell "Disetujui" [ref=e3005]:
+                - generic [ref=e3006]: Disetujui
+              - cell "admin" [ref=e3007]
+              - cell "admin" [ref=e3008]
+              - 'cell "Pengadaan internal administrasi #023 Revisi 3" [ref=e3009]'
+              - cell "5 item" [ref=e3010]
+              - cell "Detail" [ref=e3011]:
+                - link "Detail" [ref=e3013] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/23
+            - 'row "235 12/02/2025 04:30 Disetujui guru admin Persiapan perpustakaan #022 Revisi 2 4 item Detail" [ref=e3014]':
+              - cell "235" [ref=e3015]
+              - cell "12/02/2025 04:30" [ref=e3016]
+              - cell "Disetujui" [ref=e3017]:
+                - generic [ref=e3018]: Disetujui
+              - cell "guru" [ref=e3019]
+              - cell "admin" [ref=e3020]
+              - 'cell "Persiapan perpustakaan #022 Revisi 2" [ref=e3021]'
+              - cell "4 item" [ref=e3022]
+              - cell "Detail" [ref=e3023]:
+                - link "Detail" [ref=e3025] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/22
+            - 'row "236 11/02/2025 18:30 Disetujui admin manager Pengadaan internal aula #021 Revisi 1 4 item Detail" [ref=e3026]':
+              - cell "236" [ref=e3027]
+              - cell "11/02/2025 18:30" [ref=e3028]
+              - cell "Disetujui" [ref=e3029]:
+                - generic [ref=e3030]: Disetujui
+              - cell "admin" [ref=e3031]
+              - cell "manager" [ref=e3032]
+              - 'cell "Pengadaan internal aula #021 Revisi 1" [ref=e3033]'
+              - cell "4 item" [ref=e3034]
+              - cell "Detail" [ref=e3035]:
+                - link "Detail" [ref=e3037] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/21
+            - 'row "237 10/02/2025 23:30 Disetujui guru admin Distribusi UKS #020 Revisi 4 4 item Detail" [ref=e3038]':
+              - cell "237" [ref=e3039]
+              - cell "10/02/2025 23:30" [ref=e3040]
+              - cell "Disetujui" [ref=e3041]:
+                - generic [ref=e3042]: Disetujui
+              - cell "guru" [ref=e3043]
+              - cell "admin" [ref=e3044]
+              - 'cell "Distribusi UKS #020 Revisi 4" [ref=e3045]'
+              - cell "4 item" [ref=e3046]
+              - cell "Detail" [ref=e3047]:
+                - link "Detail" [ref=e3049] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/20
+            - 'row "238 10/02/2025 19:30 Ditolak guru manager Pengadaan internal administrasi #019 Revisi 3 4 item Detail" [ref=e3050]':
+              - cell "238" [ref=e3051]
+              - cell "10/02/2025 19:30" [ref=e3052]
+              - cell "Ditolak" [ref=e3053]:
+                - generic [ref=e3054]: Ditolak
+              - cell "guru" [ref=e3055]
+              - cell "manager" [ref=e3056]
+              - 'cell "Pengadaan internal administrasi #019 Revisi 3" [ref=e3057]'
+              - cell "4 item" [ref=e3058]
+              - cell "Detail" [ref=e3059]:
+                - link "Detail" [ref=e3061] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/19
+            - 'row "239 10/02/2025 00:30 Ditolak guru admin Distribusi perpustakaan #018 Revisi 2 2 item Detail" [ref=e3062]':
+              - cell "239" [ref=e3063]
+              - cell "10/02/2025 00:30" [ref=e3064]
+              - cell "Ditolak" [ref=e3065]:
+                - generic [ref=e3066]: Ditolak
+              - cell "guru" [ref=e3067]
+              - cell "admin" [ref=e3068]
+              - 'cell "Distribusi perpustakaan #018 Revisi 2" [ref=e3069]'
+              - cell "2 item" [ref=e3070]
+              - cell "Detail" [ref=e3071]:
+                - link "Detail" [ref=e3073] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/18
+            - 'row "240 08/02/2025 04:30 Disetujui manager manager Kebutuhan kegiatan lomba #015 Revisi 3 2 item Detail" [ref=e3074]':
+              - cell "240" [ref=e3075]
+              - cell "08/02/2025 04:30" [ref=e3076]
+              - cell "Disetujui" [ref=e3077]:
+                - generic [ref=e3078]: Disetujui
+              - cell "manager" [ref=e3079]
+              - cell "manager" [ref=e3080]
+              - 'cell "Kebutuhan kegiatan lomba #015 Revisi 3" [ref=e3081]'
+              - cell "2 item" [ref=e3082]
+              - cell "Detail" [ref=e3083]:
+                - link "Detail" [ref=e3085] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/15
+            - 'row "241 07/02/2025 17:30 Disetujui guru admin Distribusi ruang guru #014 Revisi 2 2 item Detail" [ref=e3086]':
+              - cell "241" [ref=e3087]
+              - cell "07/02/2025 17:30" [ref=e3088]
+              - cell "Disetujui" [ref=e3089]:
+                - generic [ref=e3090]: Disetujui
+              - cell "guru" [ref=e3091]
+              - cell "admin" [ref=e3092]
+              - 'cell "Distribusi ruang guru #014 Revisi 2" [ref=e3093]'
+              - cell "2 item" [ref=e3094]
+              - cell "Detail" [ref=e3095]:
+                - link "Detail" [ref=e3097] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/14
+            - 'row "242 07/02/2025 09:30 Disetujui manager admin Permintaan UKS #013 Revisi 1 3 item Detail" [ref=e3098]':
+              - cell "242" [ref=e3099]
+              - cell "07/02/2025 09:30" [ref=e3100]
+              - cell "Disetujui" [ref=e3101]:
+                - generic [ref=e3102]: Disetujui
+              - cell "manager" [ref=e3103]
+              - cell "admin" [ref=e3104]
+              - 'cell "Permintaan UKS #013 Revisi 1" [ref=e3105]'
+              - cell "3 item" [ref=e3106]
+              - cell "Detail" [ref=e3107]:
+                - link "Detail" [ref=e3109] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/13
+            - 'row "243 07/02/2025 04:30 Disetujui guru admin Persiapan aula #012 Revisi 4 4 item Detail" [ref=e3110]':
+              - cell "243" [ref=e3111]
+              - cell "07/02/2025 04:30" [ref=e3112]
+              - cell "Disetujui" [ref=e3113]:
+                - generic [ref=e3114]: Disetujui
+              - cell "guru" [ref=e3115]
+              - cell "admin" [ref=e3116]
+              - 'cell "Persiapan aula #012 Revisi 4" [ref=e3117]'
+              - cell "4 item" [ref=e3118]
+              - cell "Detail" [ref=e3119]:
+                - link "Detail" [ref=e3121] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/12
+            - 'row "244 06/02/2025 17:30 Disetujui manager admin Kebutuhan kelas #011 Revisi 3 4 item Detail" [ref=e3122]':
+              - cell "244" [ref=e3123]
+              - cell "06/02/2025 17:30" [ref=e3124]
+              - cell "Disetujui" [ref=e3125]:
+                - generic [ref=e3126]: Disetujui
+              - cell "manager" [ref=e3127]
+              - cell "admin" [ref=e3128]
+              - 'cell "Kebutuhan kelas #011 Revisi 3" [ref=e3129]'
+              - cell "4 item" [ref=e3130]
+              - cell "Detail" [ref=e3131]:
+                - link "Detail" [ref=e3133] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/11
+            - 'row "245 06/02/2025 16:30 Disetujui guru admin Permintaan aula #010 Revisi 2 4 item Detail" [ref=e3134]':
+              - cell "245" [ref=e3135]
+              - cell "06/02/2025 16:30" [ref=e3136]
+              - cell "Disetujui" [ref=e3137]:
+                - generic [ref=e3138]: Disetujui
+              - cell "guru" [ref=e3139]
+              - cell "admin" [ref=e3140]
+              - 'cell "Permintaan aula #010 Revisi 2" [ref=e3141]'
+              - cell "4 item" [ref=e3142]
+              - cell "Detail" [ref=e3143]:
+                - link "Detail" [ref=e3145] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/10
+            - 'row "246 05/02/2025 21:30 Ditolak guru admin Distribusi aula #009 Revisi 1 2 item Detail" [ref=e3146]':
+              - cell "246" [ref=e3147]
+              - cell "05/02/2025 21:30" [ref=e3148]
+              - cell "Ditolak" [ref=e3149]:
+                - generic [ref=e3150]: Ditolak
+              - cell "guru" [ref=e3151]
+              - cell "admin" [ref=e3152]
+              - 'cell "Distribusi aula #009 Revisi 1" [ref=e3153]'
+              - cell "2 item" [ref=e3154]
+              - cell "Detail" [ref=e3155]:
+                - link "Detail" [ref=e3157] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/9
+            - 'row "247 05/02/2025 08:30 Ditolak guru admin Distribusi aula #008 Revisi 4 3 item Detail" [ref=e3158]':
+              - cell "247" [ref=e3159]
+              - cell "05/02/2025 08:30" [ref=e3160]
+              - cell "Ditolak" [ref=e3161]:
+                - generic [ref=e3162]: Ditolak
+              - cell "guru" [ref=e3163]
+              - cell "admin" [ref=e3164]
+              - 'cell "Distribusi aula #008 Revisi 4" [ref=e3165]'
+              - cell "3 item" [ref=e3166]
+              - cell "Detail" [ref=e3167]:
+                - link "Detail" [ref=e3169] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/8
+            - 'row "248 04/02/2025 00:30 Disetujui admin manager Pengadaan internal UKS #005 Revisi 1 2 item Detail" [ref=e3170]':
+              - cell "248" [ref=e3171]
+              - cell "04/02/2025 00:30" [ref=e3172]
+              - cell "Disetujui" [ref=e3173]:
+                - generic [ref=e3174]: Disetujui
+              - cell "admin" [ref=e3175]
+              - cell "manager" [ref=e3176]
+              - 'cell "Pengadaan internal UKS #005 Revisi 1" [ref=e3177]'
+              - cell "2 item" [ref=e3178]
+              - cell "Detail" [ref=e3179]:
+                - link "Detail" [ref=e3181] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/5
+            - 'row "249 03/02/2025 08:30 Disetujui guru manager Persiapan administrasi #004 Revisi 4 5 item Detail" [ref=e3182]':
+              - cell "249" [ref=e3183]
+              - cell "03/02/2025 08:30" [ref=e3184]
+              - cell "Disetujui" [ref=e3185]:
+                - generic [ref=e3186]: Disetujui
+              - cell "guru" [ref=e3187]
+              - cell "manager" [ref=e3188]
+              - 'cell "Persiapan administrasi #004 Revisi 4" [ref=e3189]'
+              - cell "5 item" [ref=e3190]
+              - cell "Detail" [ref=e3191]:
+                - link "Detail" [ref=e3193] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/4
+            - 'row "250 03/02/2025 02:30 Disetujui manager manager Persiapan UKS #003 Revisi 3 3 item Detail" [ref=e3194]':
+              - cell "250" [ref=e3195]
+              - cell "03/02/2025 02:30" [ref=e3196]
+              - cell "Disetujui" [ref=e3197]:
+                - generic [ref=e3198]: Disetujui
+              - cell "manager" [ref=e3199]
+              - cell "manager" [ref=e3200]
+              - 'cell "Persiapan UKS #003 Revisi 3" [ref=e3201]'
+              - cell "3 item" [ref=e3202]
+              - cell "Detail" [ref=e3203]:
+                - link "Detail" [ref=e3205] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/3
+            - 'row "251 02/02/2025 11:30 Disetujui guru manager Kebutuhan ruang guru #002 Revisi 2 2 item Detail" [ref=e3206]':
+              - cell "251" [ref=e3207]
+              - cell "02/02/2025 11:30" [ref=e3208]
+              - cell "Disetujui" [ref=e3209]:
+                - generic [ref=e3210]: Disetujui
+              - cell "guru" [ref=e3211]
+              - cell "manager" [ref=e3212]
+              - 'cell "Kebutuhan ruang guru #002 Revisi 2" [ref=e3213]'
+              - cell "2 item" [ref=e3214]
+              - cell "Detail" [ref=e3215]:
+                - link "Detail" [ref=e3217] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/2
+            - 'row "252 02/02/2025 06:30 Disetujui admin manager Persiapan kegiatan lomba #001 Revisi 1 4 item Detail" [ref=e3218]':
+              - cell "252" [ref=e3219]
+              - cell "02/02/2025 06:30" [ref=e3220]
+              - cell "Disetujui" [ref=e3221]:
+                - generic [ref=e3222]: Disetujui
+              - cell "admin" [ref=e3223]
+              - cell "manager" [ref=e3224]
+              - 'cell "Persiapan kegiatan lomba #001 Revisi 1" [ref=e3225]'
+              - cell "4 item" [ref=e3226]
+              - cell "Detail" [ref=e3227]:
+                - link "Detail" [ref=e3229] [cursor=pointer]:
+                  - /url: http://localhost:8000/barang-keluar/edit/1
+        - generic [ref=e3231]:
+          - button "Sebelumnya" [disabled] [ref=e3232]
+          - spinbutton "Jumlah baris per halaman" [ref=e3233]: "0"
+          - generic [ref=e3234]: 1 / 1
+          - button "Berikutnya" [disabled] [ref=e3235]

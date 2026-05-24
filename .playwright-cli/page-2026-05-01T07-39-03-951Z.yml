@@ -1,0 +1,19 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - img "Logo Website" [ref=e5]
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]: Username
+        - textbox "Username" [active] [ref=e9]:
+          - /placeholder: Masukkan username
+      - generic [ref=e10]:
+        - generic [ref=e11]: Password
+        - textbox "Password" [ref=e12]:
+          - /placeholder: Masukkan password
+      - button "Login" [ref=e13] [cursor=pointer]
+    - generic [ref=e15]: Atau masuk dengan
+    - generic [ref=e16]:
+      - link "Login dengan OTP" [ref=e17] [cursor=pointer]:
+        - /url: http://localhost:8000/login/otp/request
+      - link "Login dengan Google" [ref=e18] [cursor=pointer]:
+        - /url: http://localhost:8000/auth/google

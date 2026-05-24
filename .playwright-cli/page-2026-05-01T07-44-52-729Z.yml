@@ -1,0 +1,329 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic "Gudang PH" [ref=e4]:
+      - img "Logo Website" [ref=e6]
+    - navigation "Navigasi utama" [ref=e7]:
+      - paragraph [ref=e8]: Utama
+      - link "Dasbor" [ref=e9] [cursor=pointer]:
+        - /url: http://localhost:8000/dasbor
+        - img [ref=e11]
+        - generic [ref=e16]: Dasbor
+      - paragraph [ref=e17]: Inventaris
+      - link "Kategori" [ref=e18] [cursor=pointer]:
+        - /url: http://localhost:8000/kategori
+        - img [ref=e20]
+        - generic [ref=e22]: Kategori
+      - link "Barang" [ref=e23] [cursor=pointer]:
+        - /url: http://localhost:8000/barang
+        - img [ref=e25]
+        - generic [ref=e28]: Barang
+      - link "Barang Masuk" [ref=e29] [cursor=pointer]:
+        - /url: http://localhost:8000/barang-masuk
+        - img [ref=e31]
+        - generic [ref=e34]: Barang Masuk
+      - link "Barang Keluar" [ref=e35] [cursor=pointer]:
+        - /url: http://localhost:8000/barang-keluar
+        - img [ref=e37]
+        - generic [ref=e40]: Barang Keluar
+      - link "Stok Opname" [ref=e41] [cursor=pointer]:
+        - /url: http://localhost:8000/stok-opname
+        - img [ref=e43]
+        - generic [ref=e47]: Stok Opname
+      - link "Permintaan Keluar" [ref=e48] [cursor=pointer]:
+        - /url: http://localhost:8000/barang-keluar/permintaan
+        - img [ref=e50]
+        - generic [ref=e53]: Permintaan Keluar
+      - paragraph [ref=e54]: Laporan
+      - link "Log Tambah" [ref=e55] [cursor=pointer]:
+        - /url: http://localhost:8000/log-tambah
+        - img [ref=e57]
+        - generic [ref=e60]: Log Tambah
+      - link "Log Edit" [ref=e61] [cursor=pointer]:
+        - /url: http://localhost:8000/log-edit
+        - img [ref=e63]
+        - generic [ref=e66]: Log Edit
+      - link "Log Hapus" [ref=e67] [cursor=pointer]:
+        - /url: http://localhost:8000/log-hapus
+        - img [ref=e69]
+        - generic [ref=e72]: Log Hapus
+      - paragraph [ref=e73]: ADMIN
+      - link "Akun" [ref=e74] [cursor=pointer]:
+        - /url: http://localhost:8000/akun
+        - img [ref=e76]
+        - generic [ref=e79]: Akun
+      - link "Log Reset Akun" [ref=e80] [cursor=pointer]:
+        - /url: http://localhost:8000/akun/log-reset
+        - img [ref=e82]
+        - generic [ref=e85]: Log Reset Akun
+      - link "Log Hapus Akun" [ref=e86] [cursor=pointer]:
+        - /url: http://localhost:8000/akun/log-hapus
+        - img [ref=e88]
+        - generic [ref=e91]: Log Hapus Akun
+  - generic [ref=e92]:
+    - banner [ref=e93]:
+      - generic [ref=e94]:
+        - heading "Pengaturan Sistem" [level=1] [ref=e97]
+        - generic [ref=e98]:
+          - button "AI Chat" [ref=e99] [cursor=pointer]:
+            - img [ref=e100]
+            - text: AI Chat
+          - button "admin Admin" [ref=e103] [cursor=pointer]:
+            - generic [ref=e104]:
+              - generic [ref=e105]: admin
+              - generic [ref=e106]: Admin
+            - img [ref=e107]
+    - main [ref=e109]:
+      - generic [ref=e111]:
+        - heading "Pengaturan Sistem" [level=2] [ref=e114]
+        - generic [ref=e115]:
+          - generic [ref=e116]:
+            - heading "Identitas Sistem" [level=3] [ref=e118]
+            - generic [ref=e119]:
+              - generic [ref=e120]:
+                - generic [ref=e121]: Nama Sistem
+                - textbox "Nama Sistem" [ref=e122]: Gudang PH
+              - generic [ref=e123]:
+                - generic [ref=e124]: Nama Sekolah / Unit
+                - textbox "Nama Sekolah / Unit" [ref=e125]: Sekolah Permata Harapan
+              - button "Simpan Identitas" [ref=e127] [cursor=pointer]
+          - generic [ref=e128]:
+            - heading "Logo Sistem" [level=3] [ref=e130]
+            - generic [ref=e131]:
+              - generic [ref=e132]:
+                - generic [ref=e133]: Preview Logo Saat Ini
+                - img "Logo sistem saat ini" [ref=e135]
+              - generic [ref=e136]:
+                - generic [ref=e137]: Upload Logo Baru
+                - 'button "Upload Logo Baru Format: JPG, JPEG, PNG, WebP. Maksimal 2 MB." [ref=e138]'
+                - generic [ref=e139]: "Format: JPG, JPEG, PNG, WebP. Maksimal 2 MB."
+              - button "Simpan Logo" [ref=e141] [cursor=pointer]
+        - generic [ref=e142]:
+          - generic [ref=e143]:
+            - heading "Fitur Sistem" [level=3] [ref=e145]
+            - generic [ref=e146]:
+              - generic [ref=e147]:
+                - generic [ref=e148]:
+                  - generic [ref=e149]: AI Chat
+                  - generic [ref=e150]: Tampilkan tombol dan fitur chat AI inventaris.
+                - checkbox "AI Chat Tampilkan tombol dan fitur chat AI inventaris." [checked] [ref=e151]
+              - generic [ref=e152]:
+                - generic [ref=e153]:
+                  - generic [ref=e154]: Google Login
+                  - generic [ref=e155]: Aktifkan login dan hubungkan akun Google.
+                - checkbox "Google Login Aktifkan login dan hubungkan akun Google." [checked] [ref=e156]
+              - generic [ref=e157]:
+                - generic [ref=e158]:
+                  - generic [ref=e159]: Login dengan OTP
+                  - generic [ref=e160]: Aktifkan tombol dan alur login OTP.
+                - checkbox "Login dengan OTP Aktifkan tombol dan alur login OTP." [checked] [ref=e161]
+              - button "Simpan Fitur" [ref=e163] [cursor=pointer]
+          - generic [ref=e165]:
+            - heading "Backup Database" [level=3] [ref=e166]
+            - link "Backup Database" [ref=e168] [cursor=pointer]:
+              - /url: http://localhost:8000/database/backup
+        - generic [ref=e169]:
+          - generic [ref=e170]:
+            - heading "Hak Akses per Role" [level=3] [ref=e172]
+            - button "Tambah Role" [ref=e173] [cursor=pointer]
+          - generic [ref=e174]:
+            - table [ref=e176]:
+              - rowgroup [ref=e177]:
+                - row "Hak Akses Admin Guru Manager" [ref=e178]:
+                  - columnheader "Hak Akses" [ref=e179]
+                  - columnheader "Admin" [ref=e180]
+                  - columnheader "Guru" [ref=e181]
+                  - columnheader "Manager" [ref=e182]
+              - rowgroup [ref=e183]:
+                - row "Lihat Dasbor" [ref=e184]:
+                  - cell "Lihat Dasbor" [ref=e185]
+                  - cell [ref=e186]:
+                    - checkbox [checked] [disabled] [ref=e187]
+                  - cell [ref=e188]:
+                    - checkbox [ref=e189]
+                  - cell [ref=e190]:
+                    - checkbox [checked] [ref=e191]
+                - row "Lihat Kategori" [ref=e192]:
+                  - cell "Lihat Kategori" [ref=e193]
+                  - cell [ref=e194]:
+                    - checkbox [checked] [disabled] [ref=e195]
+                  - cell [ref=e196]:
+                    - checkbox [checked] [ref=e197]
+                  - cell [ref=e198]:
+                    - checkbox [checked] [ref=e199]
+                - row "Kelola Kategori" [ref=e200]:
+                  - cell "Kelola Kategori" [ref=e201]
+                  - cell [ref=e202]:
+                    - checkbox [checked] [disabled] [ref=e203]
+                  - cell [ref=e204]:
+                    - checkbox [ref=e205]
+                  - cell [ref=e206]:
+                    - checkbox [checked] [ref=e207]
+                - row "Lihat Barang" [ref=e208]:
+                  - cell "Lihat Barang" [ref=e209]
+                  - cell [ref=e210]:
+                    - checkbox [checked] [disabled] [ref=e211]
+                  - cell [ref=e212]:
+                    - checkbox [checked] [ref=e213]
+                  - cell [ref=e214]:
+                    - checkbox [checked] [ref=e215]
+                - row "Kelola Barang" [ref=e216]:
+                  - cell "Kelola Barang" [ref=e217]
+                  - cell [ref=e218]:
+                    - checkbox [checked] [disabled] [ref=e219]
+                  - cell [ref=e220]:
+                    - checkbox [ref=e221]
+                  - cell [ref=e222]:
+                    - checkbox [checked] [ref=e223]
+                - row "Lihat Barang Masuk" [ref=e224]:
+                  - cell "Lihat Barang Masuk" [ref=e225]
+                  - cell [ref=e226]:
+                    - checkbox [checked] [disabled] [ref=e227]
+                  - cell [ref=e228]:
+                    - checkbox [checked] [ref=e229]
+                  - cell [ref=e230]:
+                    - checkbox [checked] [ref=e231]
+                - row "Kelola Barang Masuk" [ref=e232]:
+                  - cell "Kelola Barang Masuk" [ref=e233]
+                  - cell [ref=e234]:
+                    - checkbox [checked] [disabled] [ref=e235]
+                  - cell [ref=e236]:
+                    - checkbox [ref=e237]
+                  - cell [ref=e238]:
+                    - checkbox [checked] [ref=e239]
+                - row "Lihat Barang Keluar" [ref=e240]:
+                  - cell "Lihat Barang Keluar" [ref=e241]
+                  - cell [ref=e242]:
+                    - checkbox [checked] [disabled] [ref=e243]
+                  - cell [ref=e244]:
+                    - checkbox [checked] [ref=e245]
+                  - cell [ref=e246]:
+                    - checkbox [checked] [ref=e247]
+                - row "Kelola Barang Keluar" [ref=e248]:
+                  - cell "Kelola Barang Keluar" [ref=e249]
+                  - cell [ref=e250]:
+                    - checkbox [checked] [disabled] [ref=e251]
+                  - cell [ref=e252]:
+                    - checkbox [checked] [ref=e253]
+                  - cell [ref=e254]:
+                    - checkbox [checked] [ref=e255]
+                - row "Lihat Permintaan Keluar" [ref=e256]:
+                  - cell "Lihat Permintaan Keluar" [ref=e257]
+                  - cell [ref=e258]:
+                    - checkbox [checked] [disabled] [ref=e259]
+                  - cell [ref=e260]:
+                    - checkbox [ref=e261]
+                  - cell [ref=e262]:
+                    - checkbox [checked] [ref=e263]
+                - row "Setujui / Tolak Permintaan" [ref=e264]:
+                  - cell "Setujui / Tolak Permintaan" [ref=e265]
+                  - cell [ref=e266]:
+                    - checkbox [checked] [disabled] [ref=e267]
+                  - cell [ref=e268]:
+                    - checkbox [ref=e269]
+                  - cell [ref=e270]:
+                    - checkbox [checked] [ref=e271]
+                - row "Lihat Stok Opname" [ref=e272]:
+                  - cell "Lihat Stok Opname" [ref=e273]
+                  - cell [ref=e274]:
+                    - checkbox [checked] [disabled] [ref=e275]
+                  - cell [ref=e276]:
+                    - checkbox [checked] [ref=e277]
+                  - cell [ref=e278]:
+                    - checkbox [checked] [ref=e279]
+                - row "Kelola Stok Opname" [ref=e280]:
+                  - cell "Kelola Stok Opname" [ref=e281]
+                  - cell [ref=e282]:
+                    - checkbox [checked] [disabled] [ref=e283]
+                  - cell [ref=e284]:
+                    - checkbox [ref=e285]
+                  - cell [ref=e286]:
+                    - checkbox [checked] [ref=e287]
+                - row "Lihat Log Tambah" [ref=e288]:
+                  - cell "Lihat Log Tambah" [ref=e289]
+                  - cell [ref=e290]:
+                    - checkbox [checked] [disabled] [ref=e291]
+                  - cell [ref=e292]:
+                    - checkbox [ref=e293]
+                  - cell [ref=e294]:
+                    - checkbox [checked] [ref=e295]
+                - row "Lihat Log Edit" [ref=e296]:
+                  - cell "Lihat Log Edit" [ref=e297]
+                  - cell [ref=e298]:
+                    - checkbox [checked] [disabled] [ref=e299]
+                  - cell [ref=e300]:
+                    - checkbox [ref=e301]
+                  - cell [ref=e302]:
+                    - checkbox [checked] [ref=e303]
+                - row "Lihat Log Hapus" [ref=e304]:
+                  - cell "Lihat Log Hapus" [ref=e305]
+                  - cell [ref=e306]:
+                    - checkbox [checked] [disabled] [ref=e307]
+                  - cell [ref=e308]:
+                    - checkbox [ref=e309]
+                  - cell [ref=e310]:
+                    - checkbox [checked] [ref=e311]
+                - row "Kelola Akun" [ref=e312]:
+                  - cell "Kelola Akun" [ref=e313]
+                  - cell [ref=e314]:
+                    - checkbox [checked] [disabled] [ref=e315]
+                  - cell [ref=e316]:
+                    - checkbox [ref=e317]
+                  - cell [ref=e318]:
+                    - checkbox [ref=e319]
+                - row "Backup Database" [ref=e320]:
+                  - cell "Backup Database" [ref=e321]
+                  - cell [ref=e322]:
+                    - checkbox [checked] [disabled] [ref=e323]
+                  - cell [ref=e324]:
+                    - checkbox [ref=e325]
+                  - cell [ref=e326]:
+                    - checkbox [ref=e327]
+                - row "Pengaturan Sistem" [ref=e328]:
+                  - cell "Pengaturan Sistem" [ref=e329]
+                  - cell [ref=e330]:
+                    - checkbox [checked] [disabled] [ref=e331]
+                  - cell [ref=e332]:
+                    - checkbox [ref=e333]
+                  - cell [ref=e334]:
+                    - checkbox [ref=e335]
+                - row "Export DOCX" [ref=e336]:
+                  - cell "Export DOCX" [ref=e337]
+                  - cell [ref=e338]:
+                    - checkbox [checked] [disabled] [ref=e339]
+                  - cell [ref=e340]:
+                    - checkbox [checked] [ref=e341]
+                  - cell [ref=e342]:
+                    - checkbox [checked] [ref=e343]
+                - row "Export PDF" [ref=e344]:
+                  - cell "Export PDF" [ref=e345]
+                  - cell [ref=e346]:
+                    - checkbox [checked] [disabled] [ref=e347]
+                  - cell [ref=e348]:
+                    - checkbox [checked] [ref=e349]
+                  - cell [ref=e350]:
+                    - checkbox [checked] [ref=e351]
+                - row "Pakai AI Chat" [ref=e352]:
+                  - cell "Pakai AI Chat" [ref=e353]
+                  - cell [ref=e354]:
+                    - checkbox [checked] [disabled] [ref=e355]
+                  - cell [ref=e356]:
+                    - checkbox [checked] [ref=e357]
+                  - cell [ref=e358]:
+                    - checkbox [checked] [ref=e359]
+                - row "Google Login" [ref=e360]:
+                  - cell "Google Login" [ref=e361]
+                  - cell [ref=e362]:
+                    - checkbox [checked] [disabled] [ref=e363]
+                  - cell [ref=e364]:
+                    - checkbox [checked] [ref=e365]
+                  - cell [ref=e366]:
+                    - checkbox [checked] [ref=e367]
+                - row "Login dengan OTP" [ref=e368]:
+                  - cell "Login dengan OTP" [ref=e369]
+                  - cell [ref=e370]:
+                    - checkbox [checked] [disabled] [ref=e371]
+                  - cell [ref=e372]:
+                    - checkbox [checked] [ref=e373]
+                  - cell [ref=e374]:
+                    - checkbox [checked] [ref=e375]
+            - button "Simpan Hak Akses" [ref=e377] [cursor=pointer]
